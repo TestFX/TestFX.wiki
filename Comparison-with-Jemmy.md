@@ -52,7 +52,7 @@ public void hello() {
 ```java
 @Test
 public void hello() {
-	click( "#file-path-field" ).type( "testdata" ).type( ENTER );
+	click( "#address-field" ).type( "testdata" ).type( ENTER );
 	doubleClick( "folder1" );
 	click( ".combo-box" ).click( "Tests" );
 	click( "#back_btn" ).click( "file.txt" );
