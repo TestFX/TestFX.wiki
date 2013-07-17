@@ -1,5 +1,6 @@
-To compare TestFX with Jemmy, we are using the [sample project][1] from the Jemmy website.
+In this comparison we are using the [sample project][1] from the Jemmy website.
 
+### Jemmy example
 ```java
 @Test
 public void hello() {
@@ -47,6 +48,7 @@ public void hello() {
 }
 ```
 
+### TestFX example
 ```java
 @Test
 public void hello() {
