@@ -12,8 +12,14 @@ Clicking is done using the methods `click()`, `doubleClick()` or `rightClick()`.
   `click()`                        | Click at current cursor position |  
 
 ### Drag-n-drop
-Drag-n-drop is done using `drag( something ).to( somethingElse )`, and supports the same arguments as `click()`. 
+Drag-n-drop supports the same arguments as `click()` and can be done in these ways:
 
+| Example                      | Description                                      |
+| -----------------------------|:------------------------------------------------ |
+| `drag( a ).to( b )`          | Drag _a_ to _b_.                                 |
+  `drag( a ).via( b ).to( c )` | Drag _a_, via _b_, to _c_.                       | 
+  `drag( a ).by( 30, 55 )`     | Using a geometric vector (length and direction). |
+ 
 ## Controlling the Keyboard
 
 ## Verifying
