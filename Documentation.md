@@ -36,8 +36,8 @@ Drag-n-drop supports the same arguments as `click()` and can be done in these wa
 | `type( "Hello world" )` | Type _"Hello world"_.                     |
   `push( KeyCode.ENTER )` | Push the enter key.                       |
 
-## Verifying
-
+## Asserting
+TestFX provides a few Hamcrest matchers.
 
 ## Miscellaneous
 `find()`
