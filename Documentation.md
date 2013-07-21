@@ -37,7 +37,12 @@ Drag-n-drop supports the same arguments as `click()` and can be done in these wa
   `push( KeyCode.ENTER )` | Push the enter key.                       |
 
 ## Asserting
-TestFX provides a few Hamcrest matchers.
+TestFX provides a few Hamcrest matchers that can be used like this:
+
+| Example                 | Description                               |
+| ------------------------|:----------------------------------------- |
+| `assertThat( ... )` |                    |
+  `asserThat( ... )` |                       |
 
 ## Miscellaneous
 `find()`
