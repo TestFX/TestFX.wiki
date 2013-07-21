@@ -19,8 +19,19 @@ Drag-n-drop supports the same arguments as `click()` and can be done in these wa
 | `drag( a ).to( b )`          | Drag _a_ to _b_.                                 |
   `drag( a ).via( b ).to( c )` | Drag _a_, via _b_, to _c_.                       | 
   `drag( a ).by( 30, 55 )`     | Using a geometric vector (length and direction). |
- 
+
+### Scrolling
+Drag-n-drop supports the same arguments as `click()` and can be done in these ways:
+
+| Example                      | Description                                      |
+| -----------------------------|:------------------------------------------------ |
+| `scroll( Direction.UP )`     | Scroll the mouse-wheel up.                       |
+
 ## Controlling the Keyboard
+| Example                 | Description                               |
+| ------------------------|:----------------------------------------- |
+| `type( "Hello world" )` | Type _"Hello world"_.                     |
+  `push( KeyCode.ENTER )` | Push the enter key.                       |
 
 ## Verifying
 
