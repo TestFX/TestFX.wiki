@@ -50,8 +50,8 @@ TestFX provides a few Hamcrest matchers that can be used like this:
 ## Miscellaneous
 TestFX can find nodes for you. The method `findAll()` will return an `Iterable<Node>` and `find()` will return the first match. They both accept the following types of arguments:
 
-| Example                          | Description                      |
-| -------------                    |:---------------------------------|
-| `find( "Cancel" )`               | Text of a Labeled node                                          |
-  `find( ".tool-box #expander" )`  | CSS selector                                                    | 
-  `find( isYellow )`               | Node that conforms to a Guava Predicate<Node>  |
+| Example                                            | Description                      |
+| -------------                                      |:---------------------------------|
+| `Node cancelButton = find( "Cancel" )`             | Text of a Labeled node     |
+  `Node n =find( ".tool-box #expander" )`            | CSS selector             | 
+  `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a Guava Predicate<Node>  |
