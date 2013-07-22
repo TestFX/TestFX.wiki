@@ -1,5 +1,12 @@
 ## First things first
-To be able to use TestFX in your test, you have to either let your test class extend `GuiTest` or instantiate a `GuiTest` to a field or variable.
+To be able to use TestFX in your test, you have to either let your test class extend `GuiTest`:
+```java
+class MyTest extends GuiTest {
+  ...
+}
+```
+
+...or instantiate a `GuiTest` to a field or variable.
 
 ## Controlling the Mouse
 
