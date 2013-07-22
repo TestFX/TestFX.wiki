@@ -41,8 +41,10 @@ Drag-n-drop supports the same arguments as `click` and can be done in these ways
 ## Controlling the Keyboard
 | Example                 | Description                               |
 | ------------------------|:----------------------------------------- |
-| `type( "Hello world" )` | Type _"Hello world"_.                     |
-  `push( KeyCode.ENTER )` | Push the enter key.                       |
+| `type("Hello world")` | Type _"Hello world"_.                     |
+  `push(KeyCode.ENTER)` | Push the enter key.                       |
+  `hold(KeyCode.SHIFT)` |                        |
+  `release(KeyCode.SHIFT)` |                        |
 
 ## Assertions
 TestFX provides a few Hamcrest matchers that can be used like this:
