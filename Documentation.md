@@ -11,7 +11,7 @@ Clicking is done using the methods `click()`, `doubleClick()` or `rightClick()`.
 | `click( "Cancel" )`              | Text of a Labeled node           |
   `click( ".tool-box #expander" )` | CSS selector                     | 
   `click( myNode )`                | Any JavaFX Node                  |
-  `click( 90, 205 )`               | Click an X-Y coordinate          |  
+  `click( 90, 205 )`               | Click an X-Y coordinate          |
   `click()`                        | Click at current cursor position |  
 
 ### Moving
@@ -48,4 +48,10 @@ TestFX provides a few Hamcrest matchers that can be used like this:
   `assertThat( "#trash", hasLabel( "Recycle Bin" ) )` |                       |
 
 ## Miscellaneous
-`find()`
+TestFX can find nodes for you. The method `findAll()` will return an `Iterable<Node>` and `find()` will return the first match. They both accept the following types of arguments:
+
+| Example                          | Description                      |
+| -------------                    |:---------------------------------|
+| `find( "Cancel" )`               | Text of a Labeled node                                          |
+  `find( ".tool-box #expander" )`  | CSS selector                                                    | 
+  `find( isYellow )`               | Node that conforms to a Guava Predicate<Node>  |
