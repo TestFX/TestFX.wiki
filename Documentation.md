@@ -11,7 +11,7 @@ class MyTest extends GuiTest {
 ## Controlling the Mouse
 
 ### Clicking 
-Clicking is done using the methods `click()`, `doubleClick()` or `rightClick()`. All these methods can be used in the following ways:
+Clicking is done using the methods `click`, `doubleClick` or `rightClick`. All these methods can be used in the following ways:
 
 | Example                          | Description                      |
 | -------------                    |:---------------------------------|
@@ -25,7 +25,7 @@ Clicking is done using the methods `click()`, `doubleClick()` or `rightClick()`.
 Moving is done in the same way as clicking, but using the method `moveMouseTo()`.
 
 ### Drag-n-drop
-Drag-n-drop supports the same arguments as `click()` and can be done in these ways:
+Drag-n-drop supports the same arguments as `click` and can be done in these ways:
 
 | Example                      | Description                                      |
 | -----------------------------|:------------------------------------------------ |
@@ -34,8 +34,6 @@ Drag-n-drop supports the same arguments as `click()` and can be done in these wa
   `drag( a ).by( 30, 55 )`     | Using a geometric vector (length and direction). |
 
 ### Scrolling
-Drag-n-drop supports the same arguments as `click()` and can be done in these ways:
-
 | Example                      | Description                                      |
 | -----------------------------|:------------------------------------------------ |
 | `scroll( Direction.UP )`     | Scroll the mouse-wheel up.                       |
@@ -55,10 +53,12 @@ TestFX provides a few Hamcrest matchers that can be used like this:
   `assertThat( "#trash", hasLabel( "Recycle Bin" ) )` |                       |
 
 ## Miscellaneous
-TestFX can find nodes for you. The method `findAll()` will return an `Iterable<Node>` and `find()` will return the first match. They both accept the following types of arguments:
+TestFX can find nodes for you. The method `findAll` will return an `Iterable<Node>` and `find` will return the first match. They both accept the following types of arguments:
 
 | Example                                            | Description                      |
 | -------------                                      |:---------------------------------|
 | `Node cancelButton = find( "Cancel" )`             | Text of a Labeled node     |
   `Node n = find( ".tool-box #expander" )`            | CSS selector             | 
   `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a Guava Predicate<Node>  |
+
+There is also the `wait` method: `wait(5, Duration.SECONDS)`.
