@@ -1,4 +1,7 @@
 ## Controlling the Mouse
+To be able to use TestFX in your test, you have to either let your test class extend `GuiTest` or instantiate a `GuiTest` to a field or variable.
+
+## Controlling the Mouse
 
 ### Clicking 
 Clicking is done using the methods `click()`, `doubleClick()` or `rightClick()`. All these methods can be used in the following ways:
@@ -36,7 +39,7 @@ Drag-n-drop supports the same arguments as `click()` and can be done in these wa
 | `type( "Hello world" )` | Type _"Hello world"_.                     |
   `push( KeyCode.ENTER )` | Push the enter key.                       |
 
-## Asserting
+## Assertions
 TestFX provides a few Hamcrest matchers that can be used like this:
 
 | Example                                             | Description                               |
