@@ -39,10 +39,10 @@ Drag-n-drop supports the same arguments as `click()` and can be done in these wa
 ## Asserting
 TestFX provides a few Hamcrest matchers that can be used like this:
 
-| Example                 | Description                               |
-| ------------------------|:----------------------------------------- |
-| `assertThat( ... )` |                    |
-  `asserThat( ... )` |                       |
+| Example                                             | Description                               |
+| ----------------------------------------------------|:----------------------------------------- |
+| `assertThat( "My folder", contains( 3, ".file" ) )` |                    |
+  `assertThat( "#trash", hasLabel( "Recycle Bin" ) )` |                       |
 
 ## Miscellaneous
 `find()`
