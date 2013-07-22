@@ -15,7 +15,7 @@ Clicking is done using the methods `click()`, `doubleClick()` or `rightClick()`.
   `click()`                        | Click at current cursor position |  
 
 ### Moving
-Moving is done in the same way as clicking, but using the method `moveTo()`.
+Moving is done in the same way as clicking, but using the method `moveMouseTo()`.
 
 ### Drag-n-drop
 Drag-n-drop supports the same arguments as `click()` and can be done in these ways:
