@@ -55,6 +55,7 @@ TestFX provides a few Hamcrest matchers that can be used like this:
   `assertThat( "#trash", hasLabel( "Recycle Bin" ) )` |                       |
 
 ## Miscellaneous
+### Finding Nodes
 TestFX can find nodes for you. The method `findAll` will return an `Iterable<Node>` and `find` will return the first match. They both accept the following types of arguments:
 
 | Example                                            | Description                      |
@@ -63,9 +64,11 @@ TestFX can find nodes for you. The method `findAll` will return an `Iterable<Nod
   `Node n = find( ".tool-box #expander" )`            | CSS selector.             | 
   `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a Guava Predicate<Node>.  |
 
+### Waiting
 There are also the `wait` and `waitUntil` methods:
-| Example                                            | Description                      |
-| -------------                                      |:---------------------------------|
-| `wait(5, Duration.SECONDS)`            | Time duration.     |
-  `waitUntil("Task completed!")`            | Node Label or CSS selector.             | 
-  `waitUntil(allBottlesAreEmpty)`            | Guava Predicate.            | 
+
+| Example                         | Description                      |
+| --------------------------------|:---------------------------------|
+| `wait(5, Duration.SECONDS)`     | Time duration.                   |
+  `waitUntil("Task completed!")`  | Node Label or CSS selector.      | 
+  `waitUntil(allBottlesAreEmpty)` | Guava Predicate.                 | 
