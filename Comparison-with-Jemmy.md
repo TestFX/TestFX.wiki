@@ -59,7 +59,4 @@ public void hello() {
 }
 ```
 
-### Discussion
-Concurrency, etc.
-
 [1]: https://jemmy.java.net/JemmyFXGuide/jemmy-guide.html#sample "Jemmy sample project"
