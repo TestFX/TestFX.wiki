@@ -52,6 +52,7 @@ TestFX provides a few Hamcrest matchers that can be used like this:
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
 | `assertThat( "My folder", contains( 3, ".file" ) )` |                    |
+| `assertThat( "My folder", contains( "#back-button" ) )` |                    |
   `assertThat( "#trash", hasLabel( "Recycle Bin" ) )` |                       |
 
 ## Miscellaneous
