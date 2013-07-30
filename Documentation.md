@@ -53,7 +53,20 @@ TestFX provides a few Hamcrest matchers that can be used like this:
 | ----------------------------------------------------|:----------------------------------------- |
 | `assertThat( "My folder", contains( 3, ".file" ) )` |                    |
 | `assertThat( "My folder", contains( "#back-button" ) )` |                    |
-  `assertThat( "#trash", hasLabel( "Recycle Bin" ) )` |                       |
+
+There is also the `assertNodeExists` method:
+
+| Example                                             | Description                               |
+| ----------------------------------------------------|:----------------------------------------- |
+| `assertNodeExists( hasLabel( "Recycle Bin" ) )` | `assertNodeExists( Predicate<Node> )`         |
+| `assertNodeExists( hasLabel( endsWith("FX") ) )` |                       |
+
+And finally, there are some Predicates that can be useful:
+
+| Example                                             | Description                               |
+| ----------------------------------------------------|:----------------------------------------- |
+| `hasLabel( String )` |          |
+| `hasLabel( Matcher<String> )` | Hamcres Matcher       |
 
 ## Miscellaneous
 ### Finding Nodes
