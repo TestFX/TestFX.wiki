@@ -65,11 +65,11 @@ TestFX can find nodes for you. The method `findAll` will return an `Iterable<Nod
   `Node n = find( ".tool-box #expander" )`            | CSS selector.             | 
   `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a Guava Predicate<Node>.  |
 
-### Waiting
-There are also the `wait` and `waitUntil` methods:
+### Sleeping
+There are also the `sleep` and `sleepUntil` methods:
 
 | Example                         | Description                      |
 | --------------------------------|:---------------------------------|
-| `wait(5, Duration.SECONDS)`     | Time duration.                   |
-  `waitUntil("Task completed!")`  | Node Label or CSS selector.      | 
-  `waitUntil(allBottlesAreEmpty)` | Guava Predicate.                 | 
+| `sleep(5, Duration.SECONDS)`     | Time duration.                   |
+  `sleepUntil("Task completed!")`  | Node Label or CSS selector.      | 
+  `sleepUntil(allBottlesAreEmpty)` | Guava Predicate.                 | 
