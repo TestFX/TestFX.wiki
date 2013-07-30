@@ -70,7 +70,7 @@ TestFX can find nodes for you. The method `findAll` will return an `Iterable<Nod
 | -------------                                      |:---------------------------------|
 | `Node cancelButton = find( "Cancel" )`             | Text of a Labeled node.     |
   `Node n = find( ".tool-box #expander" )`            | CSS selector.             | 
-  `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a Guava Predicate<Node>.  |
+  `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a [Predicate](Predicates).  |
 
 ### Sleeping
 There are also the `sleep` and `sleepUntil` methods:
