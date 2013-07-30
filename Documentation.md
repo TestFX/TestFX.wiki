@@ -13,13 +13,14 @@ class MyTest extends GuiTest {
 ### Clicking 
 Clicking is done using the methods `click`, `doubleClick` or `rightClick`. All these methods can be used in the following ways:
 
-| Example                          | Description                      |
-| -------------                    |:---------------------------------|
-| `click( "Cancel" )`              | Text of a Labeled node           |
-  `click( ".tool-box #expander" )` | CSS selector                     | 
-  `click( myNode )`                | Any JavaFX Node                  |
-  `click( 90, 205 )`               | Click an X-Y coordinate          |
-  `click()`                        | Click at current cursor position |  
+| Example                          | Description                             |
+| -------------                    |:----------------------------------------|
+| `click( "Cancel" )`              | Text of a Labeled node                  |
+  `click( ".tool-box #expander" )` | CSS selector                            | 
+  `click( myNode )`                | Any JavaFX Node                         |
+  `click( 90, 205 )`               | Click an X-Y coordinate                 |
+  `click( aPredicate )`            | Click a node matching a Predicate<Node> |
+  `click()`                        | Click at current cursor position        |  
 
 ### Moving
 Moving is done in the same way as clicking, but using the method `moveMouseTo()`.
@@ -60,13 +61,6 @@ There is also the `assertNodeExists` method:
 | ----------------------------------------------------|:----------------------------------------- |
 | `assertNodeExists( hasLabel( "Recycle Bin" ) )` | `assertNodeExists( Predicate<Node> )`         |
 | `assertNodeExists( hasLabel( endsWith("FX") ) )` |                       |
-
-And finally, there are some Predicates that can be useful:
-
-| Example                                             | Description                               |
-| ----------------------------------------------------|:----------------------------------------- |
-| `hasLabel( String )` |          |
-| `hasLabel( Matcher<String> )` | Any [`org.hamcrest.Matcher<String>`](http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html)       |
 
 ## Miscellaneous
 ### Finding Nodes
