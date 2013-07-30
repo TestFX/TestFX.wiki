@@ -1,4 +1,4 @@
-And finally, there are some Predicates that can be useful:
+Some TestFX methods accepts a Guava `com.google.common.base.Predicate`. You can create your own predicates or use the predefines ones. There are the predefined ones:
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
