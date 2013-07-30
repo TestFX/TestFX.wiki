@@ -1,4 +1,4 @@
-Some TestFX methods accepts a Guava [`com.google.common.base.Predicate`](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/base/Predicate.html). You can create your own predicates or use the predefines ones. There are the predefined ones:
+Some TestFX methods accepts a Hamcrest [Matchers](http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html). A few JavaFX-specific matchers are bundled with TestFX; these are:
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
