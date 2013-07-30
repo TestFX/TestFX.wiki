@@ -66,7 +66,7 @@ And finally, there are some Predicates that can be useful:
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
 | `hasLabel( String )` |          |
-| `hasLabel( Matcher<String> )` | Any org.hamcrest.Matcher<String>       |
+| `hasLabel( Matcher<String> )` | Any `org.hamcrest.Matcher<String>`       |
 
 ## Miscellaneous
 ### Finding Nodes
