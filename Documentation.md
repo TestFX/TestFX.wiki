@@ -59,7 +59,7 @@ There is also the `assertNodeExists` method:
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
-| `assertNodeExists( hasLabel( "Recycle Bin" ) )` | `assertNodeExists( [Predicate<Node>](Predicates) )`         |
+| `assertNodeExists( hasLabel( "Recycle Bin" ) )` | assertNodeExists( [Predicate<Node>](Predicates) )         |
 | `assertNodeExists( hasLabel( endsWith("FX") ) )` |                       |
 
 ## Miscellaneous
