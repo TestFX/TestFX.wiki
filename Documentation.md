@@ -60,7 +60,7 @@ There is also the `assertNodeExists` method:
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
 | `assertNodeExists( hasLabel( "Recycle Bin" ) )` | assertNodeExists( [Matcher](Matchers) )         |
-| `assertNodeExists( hasLabel( endsWith("FX") ) )` |                       |
+| `assertNodeExists( hasLabel( endsWith("FX") ) )` | `hasLabel( Matcher<String> )`                     |
 
 ## Miscellaneous
 ### Finding Nodes
