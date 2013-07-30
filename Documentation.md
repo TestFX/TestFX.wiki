@@ -19,7 +19,7 @@ Clicking is done using the methods `click`, `doubleClick` or `rightClick`. All t
   `click( ".tool-box #expander" )` | CSS selector                            | 
   `click( myNode )`                | Any JavaFX Node                         |
   `click( 90, 205 )`               | Click an X-Y coordinate                 |
-  `click( aPredicate )`            | Click a node matching a Predicate<Node> |
+  `click( aPredicate )`            | Click a node matching a [Predicate](Predicates) |
   `click()`                        | Click at current cursor position        |  
 
 ### Moving
@@ -59,7 +59,7 @@ There is also the `assertNodeExists` method:
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
-| `assertNodeExists( hasLabel( "Recycle Bin" ) )` | `assertNodeExists( Predicate<Node> )`         |
+| `assertNodeExists( hasLabel( "Recycle Bin" ) )` | `assertNodeExists( [Predicate<Node>](Predicates) )`         |
 | `assertNodeExists( hasLabel( endsWith("FX") ) )` |                       |
 
 ## Miscellaneous
