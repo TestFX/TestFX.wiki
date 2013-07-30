@@ -19,7 +19,7 @@ Clicking is done using the methods `click`, `doubleClick` or `rightClick`. All t
   `click( ".tool-box #expander" )` | CSS selector                            | 
   `click( myNode )`                | Any JavaFX Node                         |
   `click( 90, 205 )`               | Click an X-Y coordinate                 |
-  `click( aPredicate )`            | Click a node matching a [Predicate](Predicates) |
+  `click( aMatcher)`               | Click a node matching a [Matcher](Matchers) |
   `click()`                        | Click at current cursor position        |  
 
 ### Moving
@@ -59,7 +59,7 @@ There is also the `assertNodeExists` method:
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
-| `assertNodeExists( hasLabel( "Recycle Bin" ) )` | assertNodeExists( [Predicate<Node>](Predicates) )         |
+| `assertNodeExists( hasLabel( "Recycle Bin" ) )` | assertNodeExists( [Matcher](Matchers) )         |
 | `assertNodeExists( hasLabel( endsWith("FX") ) )` |                       |
 
 ## Miscellaneous
@@ -70,7 +70,7 @@ TestFX can find nodes for you. The method `findAll` will return an `Iterable<Nod
 | -------------                                      |:---------------------------------|
 | `Node cancelButton = find( "Cancel" )`             | Text of a Labeled node.     |
   `Node n = find( ".tool-box #expander" )`            | CSS selector.             | 
-  `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a [Predicate](Predicates).  |
+  `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a [Matcher](Matchers).  |
 
 ### Sleeping
 There are also the `sleep` and `sleepUntil` methods:
@@ -79,4 +79,4 @@ There are also the `sleep` and `sleepUntil` methods:
 | --------------------------------|:---------------------------------|
 | `sleep(5, Duration.SECONDS)`     | Time duration.                   |
   `sleepUntil("Task completed!")`  | Node Label or CSS selector.      | 
-  `sleepUntil(allBottlesAreEmpty)` | [Predicate](Predicates).         | 
+  `sleepUntil(allBottlesAreEmpty)` | [Matcher](Matchers).         | 
