@@ -79,4 +79,4 @@ There are also the `sleep` and `sleepUntil` methods:
 | --------------------------------|:---------------------------------|
 | `sleep(5, Duration.SECONDS)`     | Time duration.                   |
   `sleepUntil("Task completed!")`  | Node Label or CSS selector.      | 
-  `sleepUntil(allBottlesAreEmpty)` | [Matcher](Matchers).         | 
+  `waitUntil(statusBar, hasLabel("Idle"))` | waitUntil(Node, [Matcher](Matchers)).         | 
