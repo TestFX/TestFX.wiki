@@ -80,4 +80,4 @@ There are also the `sleep` and `sleepUntil` methods:
 | `sleep(5, Duration.SECONDS)`     | Time duration.                   |
   `sleepUntil("Task completed!")`  | Node Label or CSS selector.      | 
   `waitUntil(statusBar, hasLabel("Idle"))` | waitUntil(Node, [Matcher](Matchers)).         | 
-  `waitUntil("#ok-button", is( visible() )` | Same as above.         | 
+  `waitUntil("#ok-button", is( visible() )` | waitUntil(String, [Matcher](Matchers)).         | 
