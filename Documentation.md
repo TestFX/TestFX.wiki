@@ -72,12 +72,14 @@ TestFX can find nodes for you. The method `findAll` will return an `Iterable<Nod
   `Node n = find( ".tool-box #expander" )`            | CSS selector.             | 
   `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a [Matcher](Matchers).  |
 
-### Sleeping
-There are also the `sleep` and `sleepUntil` methods:
+### Waiting
+There are also the `sleep` and `waitUntil` methods:
 
 | Example                         | Description                      |
 | --------------------------------|:---------------------------------|
 | `sleep(5, Duration.SECONDS)`     | Time duration.                   |
   `sleepUntil("Task completed!")`  | Node Label or CSS selector.      | 
   `waitUntil(statusBar, hasLabel("Idle"))` | waitUntil(Node, [Matcher](Matchers)).         | 
-  `waitUntil("#ok-button", is( visible() )` | waitUntil(String, [Matcher](Matchers)).         | 
+  `waitUntil("#ok-button", is( visible() )` | waitUntil(String, [Matcher](Matchers)).         |
+
+The `waitUntil` methods have an optional third timeout argument.
