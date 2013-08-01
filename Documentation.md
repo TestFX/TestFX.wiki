@@ -42,9 +42,12 @@ Drag-n-drop supports the same arguments as `click` and can be done in these ways
   `drag( a ).by( 30, 55 )`     | Using a geometric vector (length and direction). |
 
 ### Scrolling
+The `scroll` method takes a [`javafx.geometry.VerticalDirection`](http://docs.oracle.com/javafx/2/api/javafx/geometry/VerticalDirection.html) as first argument.
+
 | Example                      | Description                                      |
 | -----------------------------|:------------------------------------------------ |
-| `scroll( Direction.UP )`     | Scroll the mouse-wheel up.                       |
+| `scroll( UP )`          | Scroll the mouse-wheel up one "notch".                |
+| `scroll( DOWN, 3 )`     | Scroll down three "notches".                          |
 
 ## Controlling the Keyboard
 | Example                 | Description                               |
