@@ -1,12 +1,18 @@
 ## First things first
-To be able to use TestFX in your test, you have to either let your test class extend `GuiTest`:
+This is generally what you want to start from when creating a test in TestFX:
 ```java
 class MyTest extends GuiTest {
-  ...
+  @BeforeClass
+  public static void createWindow() {
+    showNodeInStage( nodeUnderTest );
+  }
+
+  @Test
+  public static void nodeUnderTest_should_behaveInAParticularWay() {
+    // Test logic goes here.
+  }
 }
 ```
-
-...or instantiate a `GuiTest` to a field or variable.
 
 ## Controlling the Mouse
 
