@@ -13,6 +13,7 @@ class MyTest extends GuiTest {
   }
 }
 ```
+For examples of real-world tests using TestFX, see [the GUI tests for LoadUI at Github][1].
 
 ## Controlling the Mouse
 
@@ -89,3 +90,5 @@ There are also the `sleep` and `waitUntil` methods:
   `waitUntil("#ok-button", is( visible() )` | waitUntil(String, [Matcher](Matchers)).         |
 
 The `waitUntil` methods have an optional third timeout argument.
+
+[1]: https://github.com/SmartBear/loadui/tree/master/loadui-project/loadui-fx-interface/src/test/java/com/eviware/loadui/ui/fx "GUI tests in LoadUI"
