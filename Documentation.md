@@ -3,7 +3,7 @@ This is generally what you want to start from when creating a test in TestFX:
 ```java
 class MyTest extends GuiTest {
   @BeforeClass
-  public static void createWindow() {
+  public static void createStage() {
     showNodeInStage( nodeUnderTest );
   }
 
