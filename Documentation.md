@@ -54,7 +54,7 @@ The `scroll` method takes a [`javafx.geometry.VerticalDirection`](http://docs.or
 | Example                 | Description                               |
 | ------------------------|:----------------------------------------- |
 | `type("Hello world")` | Type _"Hello world"_.                     |
-  `push(ENTER)` | Push the enter key ([`javafx.scene.input.KeyCode`][2]).                       |
+  `push(ENTER)` | Push the enter key ([`javafx.scene.input.KeyCode.ENTER`][2]).                       |
   `hold(SHIFT)` |                        |
   `release(SHIFT)` |                        |
 
@@ -96,4 +96,4 @@ There are also the `sleep` and `waitUntil` methods:
 The `waitUntil` methods have an optional third timeout argument.
 
 [1]: https://github.com/SmartBear/loadui/tree/master/loadui-project/loadui-fx-interface/src/test/java/com/eviware/loadui/ui/fx "GUI tests in LoadUI"
-[2]: http://docs.oracle.com/javafx/2/api/javafx/scene/input/KeyCode.html
+[2]: http://docs.oracle.com/javafx/2/api/javafx/scene/input/KeyCode.html#ENTER
