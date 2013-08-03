@@ -50,12 +50,13 @@ The `scroll` method takes a [`javafx.geometry.VerticalDirection`](http://docs.or
 | `scroll( DOWN, 3 )`     | Scroll down three "notches".                          |
 
 ## Controlling the Keyboard
+
 | Example                 | Description                               |
 | ------------------------|:----------------------------------------- |
 | `type("Hello world")` | Type _"Hello world"_.                     |
-  `push(KeyCode.ENTER)` | Push the enter key.                       |
-  `hold(KeyCode.SHIFT)` |                        |
-  `release(KeyCode.SHIFT)` |                        |
+  `push(ENTER)` | Push the enter key ([`javafx.scene.input.KeyCode`][2]).                       |
+  `hold(SHIFT)` |                        |
+  `release(SHIFT)` |                        |
 
 ## Assertions
 TestFX provides a few Hamcrest matchers that can be used like this:
@@ -95,3 +96,4 @@ There are also the `sleep` and `waitUntil` methods:
 The `waitUntil` methods have an optional third timeout argument.
 
 [1]: https://github.com/SmartBear/loadui/tree/master/loadui-project/loadui-fx-interface/src/test/java/com/eviware/loadui/ui/fx "GUI tests in LoadUI"
+[2]: http://docs.oracle.com/javafx/2/api/javafx/scene/input/KeyCode.html
