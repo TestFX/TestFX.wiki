@@ -92,6 +92,7 @@ There are also the `sleep` and `waitUntil` methods:
   `waitUntil("Task completed!")`  | Node Label or CSS selector.      | 
   `waitUntil(statusBar, hasLabel("Idle"))` | waitUntil(Node, [Matcher](Matchers)).         | 
   `waitUntil("#ok-button", is( visible() )` | waitUntil(String, [Matcher](Matchers)).         |
+  `waitUntil(numberOf(".player"), is( 3 )` | waitUntil(Callable, [Matcher](Matchers)).         |
 
 The `waitUntil` methods have an optional third timeout argument.
 
