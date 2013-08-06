@@ -55,6 +55,7 @@ The `scroll` method takes a [`javafx.geometry.VerticalDirection`](http://docs.or
 | ------------------------|:----------------------------------------- |
 | `type("Hello world")` | Type _"Hello world"_.                     |
   `push(ENTER)` | Push the enter key ([`javafx.scene.input.KeyCode.ENTER`][2]).                       |
+  `push(CONTROL, A)` | Push Ctrl+A.                   |
   `hold(SHIFT)` |                        |
   `release(SHIFT)` |                        |
 
