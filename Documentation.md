@@ -68,8 +68,11 @@ TestFX provides a few Hamcrest matchers that can be used like this:
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
-| `assertThat( "My folder", contains( 3, ".file" ) )` |                    |
-| `assertThat( "My folder", contains( "#back-button" ) )` |                    |
+| `verifyThat( "My folder", contains( 3, ".file" ) )` |                    |
+| `verifyThat( "My folder", contains( "#back-button" ) )` |                    |
+
+The method `verifyThat` is identical to JUnit's `assertThat`, except that `verifyThat` documents a failed test with a screenshot.
+
 
 There is also the `assertNodeExists` method:
 
