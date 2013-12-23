@@ -2,7 +2,7 @@
 
  * Getting started
  * Mouse control
- * Keyboard control
+ * [Keyboard control](Keyboard_Control)
  * [Assertions](Assertions)
  * [Waiting](Waiting)
  * Specific controls
@@ -63,16 +63,6 @@ The `scroll` method takes a [`javafx.geometry.VerticalDirection`](http://docs.or
 | -----------------------------|:------------------------------------------------ |
 | `scroll( UP )`          | Scroll the mouse-wheel up one "notch".                |
 | `scroll( DOWN, 3 )`     | Scroll down three "notches".                          |
-
-## Controlling the Keyboard
-
-| Example                 | Description                               |
-| ------------------------|:----------------------------------------- |
-| `type("Hello world")` | Type _"Hello world"_.                     |
-  `push(ENTER)` | Push the enter key ([`javafx.scene.input.KeyCode.ENTER`][2]).                       |
-  `push(CONTROL, A)` | Push Ctrl+A.                   |
-  `hold(SHIFT)` |                        |
-  `release(SHIFT)` |                        |
 
 ## Miscellaneous
 ### Finding Nodes
