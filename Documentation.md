@@ -69,8 +69,9 @@ TestFX provides a few Hamcrest matchers that can be used like this:
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
-| `verifyThat( "My folder", contains( 3, ".file" ) )` |                    |
-| `verifyThat( myNode, contains( "#back-button" ) )` |                    |
+| `verifyThat( "My folder", contains( 3, ".file" ) )` | Hamcrest Matcher |
+| `verifyThat( myNode, contains( "#back-button" ) )` | Hamcrest Matcher |
+| `verifyThat( ".dialog .button", (Button b) -> b.isDefaultButton() )` |  Lambda expression         |
 
 The method `verifyThat` is identical to JUnit's `assertThat`, except that `verifyThat` documents a failed test with a screenshot.
 
