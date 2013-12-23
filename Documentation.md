@@ -31,14 +31,14 @@ Clicking is done using the methods `click`, `doubleClick` or `rightClick`. All t
   `click()`                                   | Click at current cursor position        |  
 
 ### Moving
-Moving is done in the same way as clicking, but using the `move` keyword instead. In addition, you can use `moveBy`:
+Moving is done in the same way as [clicking](Documentation#clicking), but using the `move` keyword instead. In addition, you can use `moveBy`:
 
 | Example                          | Description                             |
 | -------------                    |:----------------------------------------|
 | `moveBy( 15, -70 )`              | Move the cursor by an X-Y amount (starting from its current position).       |
 
 ### Drag-n-drop
-Drag-n-drop supports the same arguments as `click` and can be done in these ways:
+Drag-n-drop supports the same arguments as [click](Documentation#clicking) and can be done in these ways:
 
 | Example                      | Description                                      |
 | -----------------------------|:------------------------------------------------ |
