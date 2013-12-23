@@ -91,7 +91,7 @@ TestFX can find nodes for you. The method `findAll` will return an `Set<Node>` a
 | -------------                                      |:---------------------------------|
 | `Node cancelButton = find( "Cancel" )`             | Text of a Labeled node.     |
   `Node n = find( ".tool-box #expander" )`           | CSS selector.             | 
-  `ListView l = find( (ListView l) -> l.getItems().size() > 5` | Lambda expression.  |
+  `ListView l = find( (ListView l) -> l.getItems().size() > 5 )` | Lambda expression.  |
   `Set<Node> yellowNodes = findAll( isYellow )` | Node that conforms to a [Matcher](Matchers).  |
 
 ### Waiting
@@ -99,11 +99,12 @@ There are also the `sleep` and `waitUntil` methods:
 
 | Example                         | Description                      |
 | --------------------------------|:---------------------------------|
-| `sleep(5, Duration.SECONDS)`     | Time duration.                   |
-  `waitUntil("Task completed!")`  | Node Label or CSS selector.      | 
-  `waitUntil(statusBar, hasLabel("Idle"))` | waitUntil(Node, [Matcher](Matchers)).         | 
-  `waitUntil("#ok-button", is( visible() )` | waitUntil(String, [Matcher](Matchers)).         |
-  `waitUntil(numberOf(".player"), is( 3 )` | waitUntil(Callable, [Matcher](Matchers)).         |
+| `sleep(5, SECONDS)`     | [TimeUnit](http://docs.oracle.com/javase/7/docs/api/java/util/concurrent/TimeUnit.html)                   |
+  `waitUntil("Task completed!")`  | Node Label or CSS selector      | 
+  `waitUntil(statusBar, hasText("Idle"))` | waitUntil(Node, [Matcher](Matchers))         | 
+  `waitUntil("#ok-button", is( visible() )` | waitUntil(String, [Matcher](Matchers))         |
+  `waitUntil(numberOf(".player"), is( 3 )` | waitUntil(Callable, [Matcher](Matchers))         |
+  `waitUntil(myTextField, (TextField t) -> !t.isDisabled()` | waitUntil(Node, Predicate)         |
 
 The `waitUntil` methods have an optional third timeout argument.
 
