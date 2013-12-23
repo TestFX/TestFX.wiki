@@ -4,7 +4,7 @@
  * Mouse control
  * Keyboard control
  * Assertions
- * Waiting
+ * [Waiting](Waiting)
  * Specific controls
    * [TableViews](https://github.com/SmartBear/TestFX/blob/master/src/test/java/org/loadui/testfx/TableViewsTest.java)
    * [ListViews](https://github.com/SmartBear/TestFX/blob/master/src/test/java/org/loadui/testfx/ListViewsTest.java)
@@ -103,20 +103,6 @@ TestFX can find nodes for you. The method `findAll` will return an `Set<Node>` a
   `Node n = find( ".tool-box #expander" )`           | CSS selector.             | 
   `ListView l = find( (ListView l) -> l.getItems().size() > 5 )` | Lambda expression.  |
   `Set<Node> yellowNodes = findAll( isYellow )` | Node that conforms to a [Matcher](Matchers).  |
-
-### Waiting
-There are also the `sleep` and `waitUntil` methods:
-
-| Example                         | Description                      |
-| --------------------------------|:---------------------------------|
-| `sleep(5, SECONDS)`     | [TimeUnit](http://docs.oracle.com/javase/7/docs/api/java/util/concurrent/TimeUnit.html)                   |
-  `waitUntil("Task completed!")`  | Node Label or CSS selector      | 
-  `waitUntil(statusBar, hasText("Idle"))` | waitUntil(Node, [Matcher](Matchers))         | 
-  `waitUntil("#ok-button", is( visible() )` | waitUntil(String, [Matcher](Matchers))         |
-  `waitUntil(numberOf(".player"), is( 3 )` | waitUntil(Callable, [Matcher](Matchers))         |
-  `waitUntil(myTextField, (TextField t) -> !t.isDisabled()` | waitUntil(Node, Predicate)         |
-
-The `waitUntil` methods have an optional third timeout argument.
 
 [1]: https://github.com/SmartBear/loadui/tree/master/loadui-project/loadui-fx-interface/src/test/java/com/eviware/loadui/ui/fx "GUI tests in LoadUI"
 [2]: http://docs.oracle.com/javafx/2/api/javafx/scene/input/KeyCode.html#ENTER
