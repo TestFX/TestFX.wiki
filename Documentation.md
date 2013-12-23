@@ -1,3 +1,14 @@
+## Index
+
+ * Getting started
+ * Mouse control
+ * Keyboard control
+ * Assertions
+ * Waiting
+ * Specific controls
+   * TableViews
+   * ListViews
+
 ## First things first
 This is generally how your TestFX test classes will look like:
 ```java
