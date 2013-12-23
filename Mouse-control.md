@@ -1,5 +1,3 @@
-## Controlling the Mouse
-
 ### Clicking 
 Clicking is done using the methods `click`, `doubleClick` or `rightClick`. All these methods can be used in the following ways:
 
