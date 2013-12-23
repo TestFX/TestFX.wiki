@@ -3,7 +3,7 @@
  * Getting started
  * Mouse control
  * Keyboard control
- * (Assertions)[Assertions)
+ * [Assertions](Assertions)
  * [Waiting](Waiting)
  * Specific controls
    * [TableViews](https://github.com/SmartBear/TestFX/blob/master/src/test/java/org/loadui/testfx/TableViewsTest.java)
