@@ -1,10 +1,9 @@
 ## First things first
-This is generally what you want to start from when creating a test in TestFX:
+This is generally how your TestFX test classes will look like:
 ```java
 class MyTest extends GuiTest {
-  @BeforeClass
-  public static void createStage() {
-    showNodeInStage( nodeUnderTest );
+  public Parent getRootNode() {
+    return nodeUnderTest;
   }
 
   @Test
