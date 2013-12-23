@@ -69,8 +69,8 @@ TestFX provides a few Hamcrest matchers that can be used like this:
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
-| `verifyThat( "My folder", contains( 3, ".file" ) )` | Hamcrest Matcher |
-| `verifyThat( myNode, contains( "#back-button" ) )` | Hamcrest Matcher |
+| `verifyThat( "My folder", contains( 3, ".file" ) )` | Hamcrest [Matcher](Matchers) |
+| `verifyThat( myNode, contains( "#back-button" ) )` | Hamcrest [Matcher](Matchers) |
 | `verifyThat( ".dialog .button", (Button b) -> b.isDefaultButton() )` |  Lambda expression         |
 
 The method `verifyThat` is identical to JUnit's `assertThat`, except that `verifyThat` documents a failed test with a screenshot.
@@ -85,13 +85,14 @@ There is also the `assertNodeExists` method:
 
 ## Miscellaneous
 ### Finding Nodes
-TestFX can find nodes for you. The method `findAll` will return an `Iterable<Node>` and `find` will return the first match. They both accept the following types of arguments:
+TestFX can find nodes for you. The method `findAll` will return an `Set<Node>` and `find` will return the first match. They both accept the following types of arguments:
 
 | Example                                            | Description                      |
 | -------------                                      |:---------------------------------|
 | `Node cancelButton = find( "Cancel" )`             | Text of a Labeled node.     |
-  `Node n = find( ".tool-box #expander" )`            | CSS selector.             | 
-  `Node<Iterable> yellowNodes = findAll( isYellow )` | Node that conforms to a [Matcher](Matchers).  |
+  `Node n = find( ".tool-box #expander" )`           | CSS selector.             | 
+  `ListView l = find( (ListView l) -> l.getItems().size() > 5` | Lambda expression.  |
+  `Set<Node> yellowNodes = findAll( isYellow )` | Node that conforms to a [Matcher](Matchers).  |
 
 ### Waiting
 There are also the `sleep` and `waitUntil` methods:
