@@ -20,14 +20,15 @@ For examples of real-world tests using TestFX, see [the GUI tests for LoadUI at 
 ### Clicking 
 Clicking is done using the methods `click`, `doubleClick` or `rightClick`. All these methods can be used in the following ways:
 
-| Example                          | Description                             |
-| -------------                    |:----------------------------------------|
-| `click( "Cancel" )`              | Text of a Labeled node                  |
-  `click( ".tool-box #expander" )` | CSS selector                            | 
-  `click( myNode )`                | Any JavaFX Node                         |
-  `click( 90, 205 )`               | Click an X-Y coordinate                 |
-  `click( aMatcher)`               | Click a node matching a [Matcher](Matchers) |
-  `click()`                        | Click at current cursor position        |  
+| Example                                     | Description                             |
+| -------------                               |:----------------------------------------|
+| `click( "Cancel" )`                         | Text of a Labeled node                  |
+  `click( ".tool-box #expander" )`            | CSS selector                            | 
+  `click( myNode )`                           | A JavaFX Node                           |
+  `click( (Button b) -> b.isCancelButton() )` | A lambda expression (Java 8 only)       |
+  `click( 90, 205 )`                          | Click an X-Y coordinate                 |
+  `click( aMatcher)`                          | Click a node matching a [Matcher](Matchers) |
+  `click()`                                   | Click at current cursor position        |  
 
 ### Moving
 Moving is done in the same way as clicking, but using the `move` keyword instead. In addition, you can use `moveBy`:
