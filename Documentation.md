@@ -8,6 +8,7 @@
  * Specific controls
    * [TableViews](https://github.com/SmartBear/TestFX/blob/master/src/test/java/org/loadui/testfx/TableViewsTest.java)
    * [ListViews](https://github.com/SmartBear/TestFX/blob/master/src/test/java/org/loadui/testfx/ListViewsTest.java)
+ * [Misc.](Misc)
 
 ## First things first
 This is generally how your TestFX test classes will look like:
