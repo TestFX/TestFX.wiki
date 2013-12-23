@@ -3,7 +3,7 @@
  * Getting started
  * Mouse control
  * Keyboard control
- * Assertions
+ * (Assertions)[Assertions)
  * [Waiting](Waiting)
  * Specific controls
    * [TableViews](https://github.com/SmartBear/TestFX/blob/master/src/test/java/org/loadui/testfx/TableViewsTest.java)
@@ -73,25 +73,6 @@ The `scroll` method takes a [`javafx.geometry.VerticalDirection`](http://docs.or
   `push(CONTROL, A)` | Push Ctrl+A.                   |
   `hold(SHIFT)` |                        |
   `release(SHIFT)` |                        |
-
-## Assertions
-TestFX provides a few Hamcrest matchers that can be used like this:
-
-| Example                                             | Description                               |
-| ----------------------------------------------------|:----------------------------------------- |
-| `verifyThat( "My folder", contains( 3, ".file" ) )` | Hamcrest [Matcher](Matchers) |
-| `verifyThat( myNode, contains( "#back-button" ) )` | Hamcrest [Matcher](Matchers) |
-| `verifyThat( ".dialog .button", (Button b) -> b.isDefaultButton() )` |  Lambda expression         |
-
-The method `verifyThat` is identical to JUnit's `assertThat`, except that `verifyThat` documents a failed test with a screenshot.
-
-
-There is also the `assertNodeExists` method:
-
-| Example                                             | Description                               |
-| ----------------------------------------------------|:----------------------------------------- |
-| `assertNodeExists( hasLabel( "Recycle Bin" ) )` | assertNodeExists( [Matcher](Matchers) )         |
-| `assertNodeExists( hasLabel( endsWith("FX") ) )` | `hasLabel( Matcher<String> )`                     |
 
 ## Miscellaneous
 ### Finding Nodes
