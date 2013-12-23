@@ -70,7 +70,7 @@ TestFX provides a few Hamcrest matchers that can be used like this:
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
 | `verifyThat( "My folder", contains( 3, ".file" ) )` |                    |
-| `verifyThat( "My folder", contains( "#back-button" ) )` |                    |
+| `verifyThat( myNode, contains( "#back-button" ) )` |                    |
 
 The method `verifyThat` is identical to JUnit's `assertThat`, except that `verifyThat` documents a failed test with a screenshot.
 
