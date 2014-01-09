@@ -5,10 +5,20 @@ Please contribute to this page by adding examples or links to examples. If you d
 
 ![Login dialog](https://raw.github.com/wiki/SmartBear/TestFX/login.png)
 
+### Using text/labels
 ```java
 click("User name").type("steve");
 click("Password").type("duke4ever");
 click("Login");
+
+verifyNodeExists( "Welcome Steve" );
+```
+
+### Using the keyboard
+```java
+type("steve").push(TAB);
+type("duke4ever");
+push(ENTER);
 
 verifyNodeExists( "Welcome Steve" );
 ```
