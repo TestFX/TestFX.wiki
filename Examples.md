@@ -8,7 +8,7 @@ Please contribute to this page by adding examples or links to examples. If you d
 ```java
 click("User name").type("steve");
 click("Password").type("duke4ever");
-click(".button:default");
+click("Login");
 
 verifyNodeExists( "Welcome Steve" );
 ```
