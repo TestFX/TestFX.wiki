@@ -22,3 +22,12 @@ push(ENTER);
 
 verifyNodeExists( "Welcome Steve" );
 ```
+
+### Using CSS classes
+```java
+click(".text-field").type("steve");
+click(".password-field").type("duke4ever");
+click(".button:default");
+
+verifyNodeExists( "Welcome Steve" );
+```
