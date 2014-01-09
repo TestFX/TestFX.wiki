@@ -1,4 +1,3 @@
-# Login form
 We want to test the login form shown below.
 
 ![Login dialog](https://raw.github.com/wiki/SmartBear/TestFX/login.png)
