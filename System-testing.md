@@ -16,7 +16,7 @@ public class ApplicationStarted extends TestState
     @Override
     protected void enterFromParent()
     {
-        MyApplication.main(null);
+        MyApplication.main(null); //Start the application
     }
 
     @Override
