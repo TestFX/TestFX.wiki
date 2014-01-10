@@ -7,7 +7,7 @@ We start by creating a new class that extends `GuiTest`. Since GuiTest is abstra
 ```java
 public class LoginTest extends GuiTest
 {
-   public Node getRootNode()
+   public Parent getRootNode()
    {
       //TODO
    }
@@ -23,7 +23,7 @@ public class LoginTest extends GuiTest
    }
 
    @Test
-   public void validCredentials_should_loginSuccessfully
+   public void validCredentials_should_loginSuccessfully()
    {
       //TODO
    }
