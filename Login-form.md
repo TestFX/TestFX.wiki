@@ -32,24 +32,6 @@ public class LoginTest extends GuiTest
 ## Test
 We can now implement our test method in several different ways. Here are some examples (of course you can also mix and match between the various styles):
 
-### Using text/labels
-```java
-click("User name").type("steve");
-click("Password").type("duke4ever");
-click("Login");
-
-verifyNodeExists( "Welcome Steve" );
-```
-
-### Using the keyboard
-```java
-type("steve").push(TAB);
-type("duke4ever");
-push(ENTER);
-
-verifyNodeExists( "Welcome Steve" );
-```
-
 ### Using CSS classes
 ```java
 click(".text-field").type("steve");
@@ -67,4 +49,22 @@ click("#password").type("duke4ever");
 click("#confirm");
 
 verifyNodeExists( "#welcome-message" );
+```
+
+### Using text/labels
+```java
+click(nodeLabeledBy("User name")).type("steve");
+click(nodeLabeledBy("Password")).type("duke4ever");
+click("Login");
+
+verifyNodeExists( "Welcome Steve" );
+```
+
+### Using the keyboard
+```java
+type("steve").push(TAB);
+type("duke4ever");
+push(ENTER);
+
+verifyNodeExists( "Welcome Steve" );
 ```
