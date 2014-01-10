@@ -60,7 +60,7 @@ verifyNodeExists( ".dialog" );
 ```
 
 ### Using CSS ID's
-This requres that the Nodes have ID's set.
+This requires that the Nodes have ID's set.
 ```java
 click("#user-name").type("steve");
 click("#password").type("duke4ever");
