@@ -17,7 +17,7 @@ public class LoginTest extends GuiTest
 ```java
 public class LoginTest extends GuiTest
 {
-   public Node getRootNode()
+   public Parent getRootNode()
    {
       return new LoginForm();
    }
