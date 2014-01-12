@@ -1,9 +1,9 @@
 ### New in 3.1.0: ###
+ * [Support for following _labelFor_ references](https://github.com/SmartBear/TestFX/wiki/Login-form#using-textlabels).
  * #31: [Support for clearing TextFields and TextAreas](https://github.com/SmartBear/TestFX/issues/31).
  * #33: Fixed [odd drag-n-drop bug](https://github.com/SmartBear/TestFX/issues/33).
  * #36: [Double clicking with secondary mouse button now works](https://github.com/SmartBear/TestFX/issues/36).
  * #37: [Fixed generics (fewer warnings in code using TestFX)](https://github.com/SmartBear/TestFX/pull/37).
- * [Support for following _labelFor_ references](https://github.com/SmartBear/TestFX/wiki/Login-form#using-textlabels).
 
 ### New in 3.0.0: ###
  * JavaFX 8 support.
