@@ -1,6 +1,6 @@
 ### New in 3.1.0: ###
  * New functionality:
-  * [Support for following _labelFor_ references](https://github.com/SmartBear/TestFX/wiki/Login-form#using-textlabels).
+  * [Support for following _labelFor_ references](https://github.com/SmartBear/TestFX/wiki/Login-form#using-textlabels), using `Commons.nodeLabeledBy`.
   * #31: [Support for clearing TextFields and TextAreas](https://github.com/SmartBear/TestFX/blob/master/src/test/java/org/loadui/testfx/TextInputControlsTest.java).
  * Fixes:
   * #33: Fixed [odd drag-n-drop bug](https://github.com/SmartBear/TestFX/issues/33).
