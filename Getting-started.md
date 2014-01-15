@@ -1,11 +1,23 @@
 ## Getting TestFX
 To start using TestFX, simply add the following elements to your pom.xml file:
-```XML
+```xml
 <dependency>
     <groupId>org.loadui</groupId>
     <artifactId>testFx</artifactId>
     <version>3.1.0</version>
 </dependency>
+```
+
+## Setup
+We start by creating a new class that extends `GuiTest`. Since GuiTest is abstract, our IDE will prompt us to implement the abstract method `getRootNode`:
+```java
+public class LoginTest extends GuiTest
+{
+   public Parent getRootNode()
+   {
+      //TODO
+   }
+}
 ```
 
 ## Creating tests
