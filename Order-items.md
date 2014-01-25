@@ -35,3 +35,11 @@ That was easy! Our control also supports adding items using drag-n-drop. We can 
    }
 }
 ```
+Here a some more tests:
+```java
+   @Test
+   public void orderButtonIsDisabled_whenNoItemsAdded() {
+      verifyThat("Order", is(disabled()));
+   }
+}
+```
