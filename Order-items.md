@@ -27,6 +27,7 @@ public class OrderTest extends GuiTest {
    }
 }
 ```
+![Nexus added](https://raw.github.com/wiki/SmartBear/TestFX/nexusAdded.png)
 That was easy! Our control also supports adding items using drag-n-drop. We can test that like this:
 ```java
    @Test
