@@ -11,6 +11,8 @@ public class OrderTest extends GuiTest {
    }
 }
 ```
+
+## Test that we can add items
 Let's test that we can add items to the table by double-clicking them:
 ```java
 public class OrderTest extends GuiTest {
@@ -35,6 +37,8 @@ That was easy! Our control also supports adding items using drag-n-drop. We can 
    }
 }
 ```
+
+## More tests
 Here a some more tests:
 ```java
    @Test
