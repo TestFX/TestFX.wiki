@@ -1,6 +1,6 @@
 In this example, we want to test an order control.
 
-![Login dialog](https://raw.github.com/wiki/SmartBear/TestFX/login.png)
+![Order control](https://raw.github.com/wiki/SmartBear/TestFX/startView.png)
 
 ## Setup
 As usual, we start by extending `GuiTest`:
