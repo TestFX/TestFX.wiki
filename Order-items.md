@@ -11,6 +11,8 @@ public class OrderTest extends GuiTest {
    }
 }
 ```
+
+## Test that we can add items
 Let's test that we can add items to the table by double-clicking them:
 ```java
 public class OrderTest extends GuiTest {
@@ -25,6 +27,7 @@ public class OrderTest extends GuiTest {
    }
 }
 ```
+![Nexus added](https://raw.github.com/wiki/SmartBear/TestFX/nexusAdded.png)
 That was easy! Our control also supports adding items using drag-n-drop. We can test that like this:
 ```java
    @Test
@@ -32,6 +35,16 @@ That was easy! Our control also supports adding items using drag-n-drop. We can 
       doubleClick("Phones").doubleClick("Google");
       drag("Nexus 5").to(".table-view");
       verifyThat(".table-view", containsCell("Google Nexus 5"));
+   }
+}
+```
+
+## More tests
+Here a some more tests:
+```java
+   @Test
+   public void orderButtonIsDisabled_whenNoItemsAdded() {
+      verifyThat("Order", is(disabled()));
    }
 }
 ```
