@@ -1,3 +1,13 @@
+### New in 3.1.2: ###
+ * Now releases SHIFT, CTRL, ALT keys and mouse buttons on test fail.
+ * User can now abort test by moving the mouse cursor manually.
+ * No longer fixed scene size (you can test large nodes).
+ * Improved error message for `hasText` matcher.
+ * Now times out if the FX thread is not responding in 5 seconds.
+ * Improved node searching.
+ * Added `pushNoWait` and `releaseNoWait`.
+ * Fixed `TextInputControl.clear` implementation. No runs in FX thread.
+
 ### New in 3.1.0: ###
  * New functionality:
   * [Support for following _labelFor_ references](https://github.com/SmartBear/TestFX/wiki/Login-form#using-textlabels), using `Commons.nodeLabeledBy`.
