@@ -1,7 +1,20 @@
-## Pull Request Procedure
+## Pull Requests
 
-Pull requests should be targeted at TestFX's `master` branch. Before pushing to your Github repos and issuing the pull request, please to following things:
+You can contribute changes by issuing a pull request. Pull requests will be reviewed, and we will give feedback we expect to see corrected before pulling.
 
-1. `git merge` or `git rebase` your local changes with the `master` branch. Resolve any conflicts.
+Git commits:
 
-2. Run the full test suite.
+- Target the pull request to TestFX's `master` branch.
+- `git rebase` or `git merge` your local changes with the `master` branch. Resolve any conflicts.
+- Focus your pull request on a single issue at a time. Remove unrelated changes.
+
+Regression tests:
+
+- Run the full test suite with `gradle test`.
+- Include regression tests for your code.
+
+Code style:
+
+- Run the full check suite with `gradle check`.
+- Follow code style conventions.
+- Add the license header to your files.
