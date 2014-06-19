@@ -1,3 +1,10 @@
+## How You Can Help
+
+- Join the mailing list ([20+ members](https://groups.google.com/d/forum/testfx-discuss))
+- Contribute to Stack Overflow ([40+ questions](http://stackoverflow.com/search?q=testfx))
+- Report bugs ([10+ reporters](https://github.com/TestFX/TestFX/issues?state=open))
+- Patch the core ([5+ committers](https://github.com/TestFX/TestFX/graphs/contributors))
+
 ## Pull Requests
 
 You can contribute changes by issuing a pull request. Pull requests will be reviewed, and we will give feedback we expect to see corrected before pulling.
