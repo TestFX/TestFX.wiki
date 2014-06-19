@@ -18,3 +18,40 @@ Code style:
 - Run the full check suite with `gradle check`.
 - Follow code style conventions.
 - Add the license header to your files.
+
+## Commit Message Format
+
+~~~
+<type>(<scope>): <subject>
+~~~
+
+**Examples:**
+
+~~~
+refactor(FxRobot): Add regression tests and refactor ScrollRobotImpl.
+fix(core): Calls to Point2D#add() incompatible with Java 7.
+~~~
+
+### Type
+
+The type must be one of the following:
+
+- **feat**: A new feature.
+- **fix**: A bug fix.
+- **docs**: A code change to the documentation.
+- **style**: A code change that does not affect the meaning of the code (e.g. whitespace, formatting, missing semicolons).
+- **refactor**: A code change that neither fixes a bug or adds a feature.
+- **perf**: A code change that improves performance.
+- **test**: A code change to the tests.
+- **chore**: Changes to the build process or auxiliary tools and libraries such as documentation generation.
+
+### Scope
+
+The scope could be anything specifying place of the commit change. For example classes (e.g. `AppSetupImpl`, `ClickRobot`, `PointLocator`) or packages (e.g. `robots`, `matchers` or `utils`).
+
+### Subject
+
+The subject contains a brief description of the change.
+
+- Use the imperative, present tense: "change" not "changed" nor "changes".
+- Write a complete sentence that starts with a capital letter and ends with a dot.
