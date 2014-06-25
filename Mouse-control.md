@@ -28,9 +28,9 @@ Drag-n-drop supports the same arguments as [click](Documentation#clicking) and c
   `drag( a ).by( 30, 55 )`     | Using a geometric vector (length and direction). |
 
 ### Scrolling
-The `scroll` method takes a [`javafx.geometry.VerticalDirection`](http://docs.oracle.com/javafx/2/api/javafx/geometry/VerticalDirection.html) as first argument.
+The `scroll` method takes a [`javafx.geometry.VerticalDirection`](http://docs.oracle.com/javafx/2/api/javafx/geometry/VerticalDirection.html) as second argument.
 
 | Example                      | Description                                      |
 | -----------------------------|:------------------------------------------------ |
 | `scroll( UP )`          | Scroll the mouse-wheel up one "notch".                |
-| `scroll( DOWN, 3 )`     | Scroll down three "notches".                          |
+| `scroll( 3, DOWN )`     | Scroll down three "notches".                          |
