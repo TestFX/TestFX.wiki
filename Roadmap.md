@@ -9,7 +9,6 @@ _Supports JavaFX 2 and JavaFX 8 (with some limitation)._
 
 ## Version 4.0
 
-_Fully supports JavaFX 8._
+_Fully supports JavaFX 8. Drops support of JavaFX 2._
 
-- Drop compatibility to JavaFX 2.
 - CDI integration.
