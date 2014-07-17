@@ -79,3 +79,15 @@ BUILD SUCCESSFUL
 ~~~
 
 https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/3.2.0.SNAPSHOT/
+
+Error when `sonatypeUrl`, `sonatypeUsername` or `sonatypePassword` is incorrect:
+
+~~~
+$ ./gradlew clean publish
+...
+* What went wrong:
+Execution failed for task ':testfx-core:publishMavenJavaPublicationToMavenRepository'.
+> Failed to publish publication 'mavenJava' to repository 'maven'
+...
+BUILD FAILED
+~~~
