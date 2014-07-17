@@ -1,0 +1,45 @@
+TestFX uses the Sonatype OSS Repository Hosting (Sonatype OSSRH) service to host its project binaries. Sonatype allows us to deploy stable releases and unstable snapshots using the Maven repository format. 
+
+To include project binaries in your classpath, you can either use a build system that understands the Maven repository format (e.g. Maven or Gradle) or directly download them from the repository.
+
+## Stable releases
+
+Current stable release is **3.1.2** (Feb 1, 2014).
+
+**Using Gradle:**
+
+~~~groovy
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testCompile group: "org.loadui", name: "testFx", version: "3.1.2"
+}
+~~~
+
+**Via direct download:**
+
+http://central.maven.org/maven2/org/loadui/testFx/
+
+## Unstable snapshots
+
+Current unstable snapshot is **3.2.0-SNAPSHOT**.
+
+**Using Gradle:**
+
+~~~groovy
+repositories {
+    maven {
+        url "https://oss.sonatype.org/content/repositories/snapshots/" 
+    }
+}
+
+dependencies {
+    testCompile group: "org.testfx", name: "testfx-core", version: "3.2.0-SNAPSHOT"
+}
+~~~
+
+**Via direct download:**
+
+https://oss.sonatype.org/content/repositories/snapshots/org/testfx/
