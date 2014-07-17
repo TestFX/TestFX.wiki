@@ -8,7 +8,11 @@ TestFX uses the Gradle build system
 
 ## Source code
 
-### Download
+### Download from GitHub
+
+You can download the source code either using the [`git` source code management system](http://git-scm.com/downloads) or directly via the [GitHub web user interface](https://github.com/TestFX/TestFX).
+
+If you use the `git` command, clone the source code with:
 
 ~~~bash
 $ git clone https://github.com/TestFX/TestFX
@@ -16,11 +20,17 @@ Cloning into 'TestFX'...
 ...
 ~~~
 
+And switch the working directory to `TestFX`:
+
 ~~~bash
 $ cd TestFX
 ~~~
 
-### Compile, check and test
+### Build using Gradle
+
+You can build the source code either using the [`gradle` build tool](http://www.gradle.org/downloads) or directly via the `gradlew` wrapper command.
+
+Compile, check and test the source code with:
 
 ~~~bash
 $ ./gradlew clean assemble check test
