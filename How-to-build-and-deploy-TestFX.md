@@ -4,7 +4,9 @@ TestFX uses the Gradle build system
 - to assemble project binaries and 
 - to publish them using to a Maven repository.
 
-### Download the source code
+### Source code
+
+**Download:**
 
 ~~~bash
 $ git clone https://github.com/TestFX/TestFX
@@ -16,15 +18,17 @@ Cloning into 'TestFX'...
 $ cd TestFX
 ~~~
 
-### Compile, check and test the source code
+**Compile, check and test:**
 
 ~~~bash
-./gradlew clean assemble check test
+$ ./gradlew clean assemble check test
 ...
 BUILD SUCCESSFUL
 ~~~~
 
-### Assemble project binaries
+### Project binaries
+
+**Assemble:**
 
 ~~~bash
 $ ./gradlew clean jar sourceJar javadocJar
@@ -33,13 +37,13 @@ BUILD SUCCESSFUL
 ~~~
 
 ~~~bash
-$ ls subprojects/testfx-core/build/libs
+$ ls subprojects/testfx-core/build/libs/
 testfx-core-3.2.0.SNAPSHOT.jar
 testfx-core-3.2.0.SNAPSHOT-javadoc.jar
 testfx-core-3.2.0.SNAPSHOT-sources.jar
 ~~~~
 
-### Publish them to the users local Maven repository
+**Publish to the users local Maven repository:**
 
 ~~~bash
 $ ./gradlew publishToMavenLocal
@@ -56,4 +60,22 @@ testfx-core-3.2.0.SNAPSHOT-javadoc.jar
 testfx-core-3.2.0.SNAPSHOT-sources.jar
 ~~~
 
+**Publish to a remote Maven repository:**
 
+~~~properties
+// gradle.properties
+group = org.testfx
+version = 3.2.0.SNAPSHOT
+
+sonatypeUrl = https://oss.sonatype.org/content/repositories/snapshots
+sonatypeUsername = username
+sonatypePassword = password
+~~~
+
+~~~bash
+$ ./gradlew clean publish
+...
+BUILD SUCCESSFUL
+~~~
+
+https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/3.2.0.SNAPSHOT/
