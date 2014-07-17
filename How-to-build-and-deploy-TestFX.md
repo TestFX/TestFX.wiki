@@ -1,16 +1,31 @@
-TestFX uses the Gradle build system to compile its source code, assemble project binaries and deploy them using the Maven repository format.
+TestFX uses the Gradle build system 
+
+- to compile, check and test its source code
+- to assemble project binaries and 
+- to deploy them using the Maven repository format.
 
 ### Download the source code
 
 ~~~bash
 $ git clone https://github.com/TestFX/TestFX
+Cloning into 'TestFX'...
+...
+
 $ cd TestFX
 ~~~
+
+### Compile, check and test the source code
+
+~~~bash
+./gradlew assemble check test
+...
+BUILD SUCCESSFUL
+~~~~
 
 ### Assemble project binaries
 
 ~~~bash
-$ gradlew clean jar sourceJar javadocJar
+$ ./gradlew clean jar sourceJar javadocJar
 ...
 BUILD SUCCESSFUL
 ~~~
