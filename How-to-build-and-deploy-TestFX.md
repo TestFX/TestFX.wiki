@@ -10,7 +10,9 @@ TestFX uses the Gradle build system
 $ git clone https://github.com/TestFX/TestFX
 Cloning into 'TestFX'...
 ...
+~~~
 
+~~~bash
 $ cd TestFX
 ~~~
 
@@ -43,7 +45,9 @@ testfx-core-3.2.0.SNAPSHOT-sources.jar
 $ ./gradlew publishToMavenLocal
 ...
 BUILD SUCCESSFUL
+~~~
 
+~~~bash
 $ ls ~/.m2/repository/org/testfx/testfx-core/3.2.0.SNAPSHOT/
 maven-metadata-local.xml
 testfx-core-3.2.0.SNAPSHOT.jar
