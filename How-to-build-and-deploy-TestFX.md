@@ -30,7 +30,7 @@ $ cd TestFX
 
 You can build the source code either using the [`gradle` build tool](http://www.gradle.org/downloads) or directly via the `gradlew` wrapper command.
 
-Compile, check and test the source code with:
+The following commands compiles the code and copies the resources, checks the code style and license headers and runs unit and integration tests:
 
 ~~~bash
 $ ./gradlew clean assemble check test
