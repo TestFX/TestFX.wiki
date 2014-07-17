@@ -1,12 +1,14 @@
+## Overview
+
 TestFX uses the Gradle build system 
 
 - to compile, check and test its source code
 - to assemble project binaries and 
 - to publish them using to a Maven repository.
 
-### Source code
+## Source code
 
-**Download:**
+### Download
 
 ~~~bash
 $ git clone https://github.com/TestFX/TestFX
@@ -18,7 +20,7 @@ Cloning into 'TestFX'...
 $ cd TestFX
 ~~~
 
-**Compile, check and test:**
+### Compile, check and test
 
 ~~~bash
 $ ./gradlew clean assemble check test
@@ -26,9 +28,9 @@ $ ./gradlew clean assemble check test
 BUILD SUCCESSFUL
 ~~~~
 
-### Project binaries
+## Project binaries
 
-**Assemble:**
+### Assemble
 
 ~~~bash
 $ ./gradlew clean jar sourceJar javadocJar
@@ -43,7 +45,7 @@ testfx-core-3.2.0.SNAPSHOT-javadoc.jar
 testfx-core-3.2.0.SNAPSHOT-sources.jar
 ~~~~
 
-**Publish to the users local Maven repository:**
+### Publish to the users local Maven repository
 
 ~~~bash
 $ ./gradlew publishToMavenLocal
@@ -60,7 +62,7 @@ testfx-core-3.2.0.SNAPSHOT-javadoc.jar
 testfx-core-3.2.0.SNAPSHOT-sources.jar
 ~~~
 
-**Publish to a remote Maven repository:**
+### Publish to a remote Maven repository
 
 ~~~properties
 // gradle.properties
