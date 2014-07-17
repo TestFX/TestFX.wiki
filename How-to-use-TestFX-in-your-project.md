@@ -4,7 +4,7 @@ To include project binaries in your classpath, you can either use a build system
 
 ## Stable releases
 
-Current stable release is **3.1.2** (Feb 1, 2014).
+Current stable release is **3.1.2** (Feb 1, 2014). Releases are hosted at [Maven Central](http://central.maven.org/maven2/org/loadui/testFx/) and [Sonatype Releases](https://oss.sonatype.org/content/repositories/releases/org/loadui/testFx/).
 
 **Using Gradle:**
 
@@ -20,11 +20,11 @@ dependencies {
 
 **Via direct download:**
 
-http://central.maven.org/maven2/org/loadui/testFx/
+http://central.maven.org/maven2/org/loadui/testFx/3.1.2/
 
 ## Unstable snapshots
 
-Current unstable snapshot is **3.2.0-SNAPSHOT**.
+Current unstable snapshot is **3.2.0-SNAPSHOT**. Snapshots are hosted at [Sonatype Snapshots](https://oss.sonatype.org/content/repositories/snapshots/org/testfx/).
 
 **Using Gradle:**
 
@@ -42,4 +42,4 @@ dependencies {
 
 **Via direct download:**
 
-https://oss.sonatype.org/content/repositories/snapshots/org/testfx/
+https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/3.2.0.SNAPSHOT/
