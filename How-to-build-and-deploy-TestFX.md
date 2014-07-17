@@ -2,9 +2,12 @@
 
 TestFX uses the Gradle build system 
 
-- to compile, check and test its source code
-- to assemble project binaries and 
-- to publish them using to a Maven repository.
+- to compile the source code and copy the resources,
+- to resolve its library dependencies,
+- to check the code style and license headers,
+- to run unit and integration tests,
+- to assemble project binaries incl. source and javadoc JARs and 
+- to publish project binaries to a local or remote Maven repository.
 
 ## Source code
 
