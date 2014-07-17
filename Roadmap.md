@@ -4,8 +4,8 @@ _This is a tentative roadmap for upcoming releases._
 
 _Supports JavaFX 2 and JavaFX 8 (with some limitation)._
 
-- Robot components with regression tests.
-- Build system with subprojects, test runner and code analysis.
+- `Robot` components with regression tests.
+- Build system with subprojects using Gradle build tool.
 
 ## Version 3.3
 
