@@ -48,7 +48,7 @@ click("#user-name").type("steve");
 click("#password").type("duke4ever");
 click("#confirm");
 
-verifyNodeExists( "#welcome-message" );
+assertNodeExists( "#welcome-message" );
 ```
 
 ### Using text/labels
