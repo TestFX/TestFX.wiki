@@ -38,7 +38,7 @@ click(".text-field").type("steve");
 click(".password-field").type("duke4ever");
 click(".button:default");
 
-verifyNodeExists( ".dialog" );
+assertNodeExists( ".dialog" );
 ```
 
 ### Using CSS ID's
@@ -57,7 +57,7 @@ click(nodeLabeledBy("User name")).type("steve");
 click(nodeLabeledBy("Password")).type("duke4ever");
 click("Login");
 
-verifyNodeExists( "Welcome Steve" );
+assertNodeExists( "Welcome Steve" );
 ```
 
 ### Using the keyboard
@@ -66,5 +66,5 @@ type("steve").push(TAB);
 type("duke4ever");
 push(ENTER);
 
-verifyNodeExists( "Welcome Steve" );
+assertNodeExists( "Welcome Steve" );
 ```
