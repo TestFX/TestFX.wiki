@@ -1,3 +1,5 @@
+_This proposal is work-in-progress._
+
 ## Examples
 
 ### Robots
