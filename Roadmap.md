@@ -4,12 +4,16 @@ _This is a tentative roadmap for upcoming releases._
 
 _Tested on JDK 7 and JDK 8. Supports JavaFX 2 and JavaFX 8 (with some limitation)._
 
+Branch: [`3.2-jdk7`](https://github.com/TestFX/TestFX/tree/3.2-jdk7).
+
 - `GuiTest` uses `Robot` components with regression tests.
 - Build system with subprojects using Gradle build tool.
 
 ## Version 4.0
 
 _Tested on JDK 8. Fully supports JavaFX 8. Drops support of JavaFX 2._
+
+Branch: [`master`](https://github.com/TestFX/TestFX/tree/master) or [`4.0-jdk8`](https://github.com/TestFX/TestFX/tree/4.0-jdk8).
 
 - Overhaul `Robot`s.
 - Overhaul of `Application` and `Stage` initialization process and remove `GuiTest`.
