@@ -2,14 +2,14 @@ _This is a tentative roadmap for upcoming releases._
 
 ## Version 3.2
 
-_Supports JavaFX 2 and JavaFX 8 (with some limitation)._
+_Tested on JDK 7 and JDK 8. Supports JavaFX 2 and JavaFX 8 (with some limitation)._
 
 - `GuiTest` uses `Robot` components with regression tests.
 - Build system with subprojects using Gradle build tool.
 
 ## Version 4.0
 
-_Fully supports JavaFX 8. Drops support of JavaFX 2._
+_Tested on JDK 8. Fully supports JavaFX 8. Drops support of JavaFX 2._
 
 - Overhaul `Robot`s.
 - Overhaul of `Application` and `Stage` initialization process and remove `GuiTest`.
