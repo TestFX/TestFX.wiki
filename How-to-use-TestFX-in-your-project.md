@@ -24,7 +24,8 @@ http://central.maven.org/maven2/org/loadui/testFx/3.1.2/
 
 ## Unstable snapshots
 
-Current unstable snapshot is **3.2.0-SNAPSHOT**. Snapshots are hosted at [Sonatype Snapshots](https://oss.sonatype.org/content/repositories/snapshots/org/testfx/).
+
+Current unstable snapshots are **4.0.0-SNAPSHOT** from branch `4.0-jdk8` and **3.2.0-SNAPSHOT** from branch `3.2-jdk7`. Snapshots are hosted at [Sonatype Snapshots](https://oss.sonatype.org/content/repositories/snapshots/org/testfx/).
 
 **Using Gradle:**
 
@@ -37,9 +38,11 @@ repositories {
 
 dependencies {
     testCompile group: "org.testfx", name: "testfx-core", version: "3.2.0-SNAPSHOT"
+    // testCompile group: "org.testfx", name: "testfx-core", version: "4.0.0-SNAPSHOT"
 }
 ~~~
 
 **Via direct download:**
 
-https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/3.2.0.SNAPSHOT/
+- https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/3.2.0.SNAPSHOT/
+- https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/4.0.0.SNAPSHOT/
