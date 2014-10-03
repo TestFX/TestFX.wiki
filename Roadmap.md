@@ -17,8 +17,8 @@ Branch: [`master`](https://github.com/TestFX/TestFX/tree/master) or [`4.0-jdk8`]
 
 - Overhaul `Robot`s. Support headless testing with Monocle.
 - Overhaul of `Application` and `Stage` initialization process and remove `GuiTest`.
-- Overhaul of `verifyThat` and `Matcher`s.
+- Overhaul of `verifyThat` and `Matcher`s to support custom `Node`s such as ControlFX's.
 - Integrates CDI (Contexts and Dependency Injection, [JSR 346](https://jcp.org/en/jsr/detail?id=346)).
 - Official support for characteristics of JUnit, TestNG, Spock and Cucumber.
-- Documentation for setup with IntelliJ, Eclipse and Netbeans using Maven or Gradle.
+- Documentation for setup with IntelliJ, Eclipse and Netbeans using Maven or Gradle. Provide project stubs.
 - Documentation for setup with Travis CI, Jenkins and TeamCity.
