@@ -55,9 +55,9 @@ BUILD SUCCESSFUL
 
 ~~~bash
 $ ls subprojects/testfx-core/build/libs/
-testfx-core-3.2.0.SNAPSHOT.jar
-testfx-core-3.2.0.SNAPSHOT-javadoc.jar
-testfx-core-3.2.0.SNAPSHOT-sources.jar
+testfx-core-4.0.0-SNAPSHOT.jar
+testfx-core-4.0.0-SNAPSHOT-javadoc.jar
+testfx-core-4.0.0-SNAPSHOT-sources.jar
 ~~~~
 
 ### Publish to the users local Maven repository
@@ -69,12 +69,12 @@ BUILD SUCCESSFUL
 ~~~
 
 ~~~bash
-$ ls ~/.m2/repository/org/testfx/testfx-core/3.2.0.SNAPSHOT/
+$ ls ~/.m2/repository/org/testfx/testfx-core/4.0.0-SNAPSHOT/
 maven-metadata-local.xml
-testfx-core-3.2.0.SNAPSHOT.jar
-testfx-core-3.2.0.SNAPSHOT.pom
-testfx-core-3.2.0.SNAPSHOT-javadoc.jar
-testfx-core-3.2.0.SNAPSHOT-sources.jar
+testfx-core-4.0.0-SNAPSHOT.jar
+testfx-core-4.0.0-SNAPSHOT.pom
+testfx-core-4.0.0-SNAPSHOT-javadoc.jar
+testfx-core-4.0.0-SNAPSHOT-sources.jar
 ~~~
 
 ### Publish to a remote Maven repository
@@ -82,7 +82,7 @@ testfx-core-3.2.0.SNAPSHOT-sources.jar
 ~~~properties
 // gradle.properties
 group = org.testfx
-version = 3.2.0.SNAPSHOT
+version = 4.0.0-SNAPSHOT
 
 sonatypeUrl = https://oss.sonatype.org/content/repositories/snapshots
 sonatypeUsername = username
@@ -95,7 +95,7 @@ $ ./gradlew clean publish
 BUILD SUCCESSFUL
 ~~~
 
-https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/3.2.0.SNAPSHOT/
+https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/4.0.0-SNAPSHOT/
 
 Error when `sonatypeUrl`, `sonatypeUsername` or `sonatypePassword` is incorrect:
 
@@ -107,4 +107,14 @@ Execution failed for task ':testfx-core:publishMavenJavaPublicationToMavenReposi
 > Failed to publish publication 'mavenJava' to repository 'maven'
 ...
 BUILD FAILED
+~~~
+
+Error when Java version is incorrect:
+
+~~~
+$ ./gradlew clean publish
+...
+* What went wrong:
+Execution failed for task ':testfx-core:compileJava'.
+> invalid source release: 1.8
 ~~~
