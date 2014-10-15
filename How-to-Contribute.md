@@ -43,11 +43,14 @@ fix(core): Calls to Point2D#add() incompatible with Java 7.
 
 The type must be one of the following:
 
-- **feat**: A new feature.
+- **feat**: A complete new feature.
 - **fix**: A bug fix.
+- **enhance**: A code change that adds something.
+- **improve**: A code change that makes something better.
+- **refactor**: A code change that neither fixes a bug or adds a feature.
+
 - **docs**: A code change to the documentation.
 - **style**: A code change that does not affect the meaning of the code (e.g. whitespace, formatting, missing semicolons).
-- **refactor**: A code change that neither fixes a bug or adds a feature.
 - **perf**: A code change that improves performance.
 - **test**: A code change to the tests.
 - **chore**: Changes to the build process or auxiliary tools and libraries such as documentation generation.
