@@ -2,9 +2,9 @@ TestFX uses the Sonatype OSS Repository Hosting (Sonatype OSSRH) service to host
 
 To include project binaries in your classpath, you can either use a build system that understands the Maven repository format (e.g. Maven or Gradle) or directly download them from the repository.
 
-## Stable releases
+## Production releases
 
-Current stable release is **3.1.2** (Feb 1, 2014). Releases are hosted at [Maven Central](http://central.maven.org/maven2/org/loadui/testFx/) and [Sonatype Releases](https://oss.sonatype.org/content/repositories/releases/org/loadui/testFx/).
+Current production release is **3.1.2** (Feb 1, 2014). Releases are hosted at [Maven Central](http://central.maven.org/maven2/org/loadui/testFx/) and [Sonatype Releases](https://oss.sonatype.org/content/repositories/releases/org/loadui/testFx/).
 
 **Using Gradle:**
 
@@ -22,10 +22,9 @@ dependencies {
 
 http://central.maven.org/maven2/org/loadui/testFx/3.1.2/
 
-## Unstable snapshots
+## Development snapshots
 
-
-Current unstable snapshots are **4.0.0.SNAPSHOT** from branch `4.0-jdk8` and **3.2.0.SNAPSHOT** from branch `3.2-jdk7`. Snapshots are hosted at [Sonatype Snapshots](https://oss.sonatype.org/content/repositories/snapshots/org/testfx/).
+Current development snapshots are **4.0.0-SNAPSHOT** from branch `4.0-jdk8` and **3.2.0-SNAPSHOT** from branch `3.2-jdk7`. Snapshots are hosted at [Sonatype Snapshots](https://oss.sonatype.org/content/repositories/snapshots/org/testfx/).
 
 **Using Gradle:**
 
@@ -37,12 +36,12 @@ repositories {
 }
 
 dependencies {
-    testCompile group: "org.testfx", name: "testfx-core", version: "3.2.0.SNAPSHOT"
-    // testCompile group: "org.testfx", name: "testfx-core", version: "4.0.0.SNAPSHOT"
+    testCompile group: "org.testfx", name: "testfx-core", version: "3.2.0-SNAPSHOT"
+    // testCompile group: "org.testfx", name: "testfx-core", version: "4.0.0-SNAPSHOT"
 }
 ~~~
 
 **Via direct download:**
 
-- https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/3.2.0.SNAPSHOT/
-- https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/4.0.0.SNAPSHOT/
+- https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/3.2.0-SNAPSHOT/
+- https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/4.0.0-SNAPSHOT/
