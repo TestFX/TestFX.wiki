@@ -48,7 +48,6 @@ The type must be one of the following:
 - **enhance**: A code change that adds something.
 - **improve**: A code change that makes something better.
 - **refactor**: A code change that neither fixes a bug or adds a feature.
-
 - **docs**: A code change to the documentation.
 - **style**: A code change that does not affect the meaning of the code (e.g. whitespace, formatting, missing semicolons).
 - **perf**: A code change that improves performance.
