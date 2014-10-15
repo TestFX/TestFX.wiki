@@ -1,4 +1,4 @@
-TestFX uses the Sonatype OSS Repository Hosting (Sonatype OSSRH) service to host its project binaries. Sonatype allows us to deploy stable releases and unstable snapshots using the Maven repository format. 
+TestFX uses the Sonatype OSS Repository Hosting (Sonatype OSSRH) service to host its project binaries. Sonatype allows us to deploy production releases and development snapshots using the Maven repository format. 
 
 To include project binaries in your classpath, you can either use a build system that understands the Maven repository format (e.g. Maven or Gradle) or directly download them from the repository.
 
