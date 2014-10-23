@@ -1,9 +1,10 @@
-Work on TestFX 4.0 is based on different components as explained here. The list below gives an overview and will be updated.
+Work on TestFX 4.0 is based on different components as explained here. The table below gives an overview and will be updated.
 
-- Framework
-- Lifecycle
-- Robots
-- Verifier
-- Matchers
-- Services
-- Util
+| Component  | Description                               |
+|:-----------|:----------------------------------------- |
+| Lifecycle  |                                           |
+| Robots     |                                           |
+| Verifier   |                                           |
+| Matchers   |                                           |
+| Services   |                                           |
+| Util       |                                           |
