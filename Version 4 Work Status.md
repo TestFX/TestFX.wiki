@@ -7,7 +7,6 @@ will be updated.
 
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
-| Framework       | `1-Alpha`     | Integration into test frameworks (JUnit 4, TestNG, ...). |
 | Lifecycle       | `1-Alpha`     | Setup and cleanup of test fixtures. |
 | Robots          | `3-Candidate` | UI interaction simulation for mouse and keyboard. |
 | Verifier        | `1-Alpha`     | Verification of the state of UI components. |
@@ -20,4 +19,5 @@ will be updated.
 
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
+| Framework       | `1-Alpha`     | Integration into test frameworks (JUnit 4, TestNG, ...). |
 | CDI             | `1-Alpha`     | Integration with Contexts and Dependency Injection (CDI). |
