@@ -22,4 +22,5 @@ will be updated.
 | Framework/TestNG | `1-Alpha`    | Integration into test frameworks. |
 | Matchers/FX8    | `1-Alpha`     | Matchers for JavaFX 8. |
 | Matchers/ControlsFX | `1-Alpha` | Matchers for ControlsFX. |
-| CDI             | `1-Alpha`     | Integration with Contexts and Dependency Injection (CDI). |
+| Injection/Guice  | `1-Alpha`     | Integration with dependency injection. |
+| Injection/Weld   | `1-Alpha`     | Integration with Contexts and Dependency Injection (CDI). |
