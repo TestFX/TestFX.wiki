@@ -18,6 +18,6 @@ will be updated.
 
 ## Module Components
 
-| Component       | Status    | Description |
-|:--------------- |:--------- |:----------- |
-| CDI             | Alpha     | Integration with Contexts and Dependency Injection (CDI). |
+| Component       | Status        | Description |
+|:--------------- |:------------- |:----------- |
+| CDI             | `1-Alpha`     | Integration with Contexts and Dependency Injection (CDI). |
