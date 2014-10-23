@@ -11,7 +11,6 @@ will be updated.
 | Robots          | `3-Candidate` | UI interaction simulation for mouse and keyboard. |
 | Verifier        | `1-Alpha`     | Verification of the state of UI components. |
 | Matchers        | `1-Alpha`     | |
-| Matchers (FX8)  | `1-Alpha`     | |
 | Services        | `2-Beta`      | Lookup of UI components, Location of points and bounds. |
 | Util            | `2-Beta`      | |
 
@@ -20,4 +19,6 @@ will be updated.
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
 | Framework       | `1-Alpha`     | Integration into test frameworks (JUnit 4, TestNG, ...). |
+| Matchers (JavaFX 8)  | `1-Alpha`     | |
+| Matchers (ControlsFX 8)  | `1-Alpha`     | |
 | CDI             | `1-Alpha`     | Integration with Contexts and Dependency Injection (CDI). |
