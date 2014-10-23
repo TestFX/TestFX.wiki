@@ -1,20 +1,20 @@
 Work on TestFX 4.0 is based on different components as explained here. The table below gives an overview and 
 will be updated.
 
-**Status legend:** Alpha (in prototype phase), Beta (in testing phase), Candidate (in review phase), Stable (production ready).
+**Status legend:** `1-Alpha` (in prototype phase), `2-Beta` (in testing phase), `3-Candidate` (in review phase), `4-Stable` (production ready).
 
 ## Core Components
 
-| Component       | Status    | Description |
-|:--------------- |:--------- |:----------- |
-| Framework       | Alpha     | Integration into test frameworks (JUnit 4, TestNG, ...). |
-| Lifecycle       | Alpha     | Setup and cleanup of test fixtures. |
-| Robots          | Candidate | UI interaction simulation for mouse and keyboard. |
-| Verifier        | Alpha     | Verification of the state of UI components. |
-| Matchers        | Alpha     | |
-| Matchers (FX8)  | Alpha     | |
-| Services        | Beta      | Lookup of UI components, Location of points and bounds. |
-| Util            | Beta      | |
+| Component       | Status        | Description |
+|:--------------- |:------------- |:----------- |
+| Framework       | `1-Alpha`     | Integration into test frameworks (JUnit 4, TestNG, ...). |
+| Lifecycle       | `1-Alpha`     | Setup and cleanup of test fixtures. |
+| Robots          | `3-Candidate` | UI interaction simulation for mouse and keyboard. |
+| Verifier        | `1-Alpha`     | Verification of the state of UI components. |
+| Matchers        | `1-Alpha`     | |
+| Matchers (FX8)  | `1-Alpha`     | |
+| Services        | `2-Beta`      | Lookup of UI components, Location of points and bounds. |
+| Util            | `2-Beta`      | |
 
 ## Module Components
 
