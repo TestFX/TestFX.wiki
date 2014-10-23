@@ -19,6 +19,6 @@ will be updated.
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
 | Framework       | `1-Alpha`     | Integration into test frameworks (JUnit 4, TestNG, ...). |
-| Matchers (JavaFX 8)  | `1-Alpha`     | |
-| Matchers (ControlsFX 8)  | `1-Alpha`     | |
+| Matchers<br>(JavaFX 8)  | `1-Alpha`     | |
+| Matchers<br>(ControlsFX 8)  | `1-Alpha`     | |
 | CDI             | `1-Alpha`     | Integration with Contexts and Dependency Injection (CDI). |
