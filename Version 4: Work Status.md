@@ -11,8 +11,8 @@ will be updated.
 | Robots          | `3-Candidate` | Simulation of UI interaction with mouse and keyboard. |
 | Verifier        | `1-Alpha`     | Verification of the state of UI components. |
 | Matchers        | `1-Alpha`     | Hamcrest matchers for UI components. |
-| Services        | `2-Beta`      | Lookup of UI components, Location of points and bounds. |
-| [Util]          | `2-Beta`      | |
+| Services        | `2-Beta`      | Lookup of UI components, location of points and bounds. |
+| [Util]          | `2-Beta`      | Utilities. |
 
 [Util]: https://github.com/TestFX/TestFX/pull/154
 
