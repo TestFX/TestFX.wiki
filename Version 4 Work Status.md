@@ -8,7 +8,7 @@ will be updated.
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
 | Lifecycle       | `1-Alpha`     | Setup and cleanup of UI components. |
-| Robots          | `3-Candidate` | UI interaction simulation for mouse and keyboard. |
+| Robots          | `3-Candidate` | Simulation of UI interaction with mouse and keyboard. |
 | Verifier        | `1-Alpha`     | Verification of the state of UI components. |
 | Matchers        | `1-Alpha`     | Hamcrest matchers for UI components. |
 | Services        | `2-Beta`      | Lookup of UI components, Location of points and bounds. |
