@@ -1,7 +1,7 @@
 Work on TestFX 4.0 is based on different components as explained here. The table below gives an overview and 
 will be updated.
 
-**Status legend:** Alpha (in prototype phase), Beta (in testing phase), Candidate (mostly stable), Stable (production ready).
+**Status legend:** Alpha (in prototype phase), Beta (in testing phase), Candidate (in review phase), Stable (production ready).
 
 ## Core Components
 
