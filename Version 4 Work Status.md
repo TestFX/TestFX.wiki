@@ -12,7 +12,9 @@ will be updated.
 | Verifier        | `1-Alpha`     | Verification of the state of UI components. |
 | Matchers        | `1-Alpha`     | Hamcrest matchers for UI components. |
 | Services        | `2-Beta`      | Lookup of UI components, Location of points and bounds. |
-| Util            | `2-Beta`      | |
+| [Util]          | `2-Beta`      | |
+
+[Util]: https://github.com/TestFX/TestFX/pull/154
 
 ## Module Components
 
