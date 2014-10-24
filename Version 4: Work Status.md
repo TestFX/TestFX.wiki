@@ -9,10 +9,10 @@ will be updated.
 |:--------------- |:------------- |:----------- |
 | Framework       | `3-Candidate` | Infrastructure for UI tests. |
 | Lifecycle       | `1-Alpha`     | Setup and cleanup of UI components. |
-| Robots          | `3-Candidate` | Simulation of UI interaction with mouse and keyboard. |
-| Verifier        | `1-Alpha`     | Verification of the state of UI components. |
-| Matchers        | `1-Alpha`     | Hamcrest matchers for UI components. |
-| Services        | `2-Beta`      | Lookup of UI components, location of points and bounds. |
+| Robot           | `3-Candidate` | Simulation of UI interaction with mouse and keyboard. |
+| Assert          | `1-Alpha`     | Verification of the state of UI components. |
+| Matcher         | `1-Alpha`     | Hamcrest matchers for UI components. |
+| Service         | `2-Beta`      | Lookup of UI components, location of points and bounds. |
 | [Util]          | `2-Beta`      | Utilities. |
 
 [Util]: https://github.com/TestFX/TestFX/pull/154
@@ -23,7 +23,7 @@ will be updated.
 |:---------------- |:------------- |:----------- |
 | Framework/JUnit4 | `1-Alpha`     | Integration to JUnit 4 test framework. |
 | Framework/TestNG | `1-Alpha`     | Integration to TestNG test framework. |
-| Matchers/FX8     | `1-Alpha`     | Matchers for JavaFX 8 components. |
-| Matchers/ControlsFX | `1-Alpha`  | Matchers for ControlsFX components. |
+| Matcher/FX8      | `1-Alpha`     | Matchers for JavaFX 8 components. |
+| Matcher/ControlsFX | `1-Alpha`   | Matchers for ControlsFX components. |
 | Injection/Guice  | `1-Alpha`     | Injection with Google Guice. |
 | Injection/Weld   | `1-Alpha`     | Injection with JBoss Weld CDI (JSR 346: Contexts and Dependency Injection). |
