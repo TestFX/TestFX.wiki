@@ -7,7 +7,7 @@ will be updated.
 
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
-| Framework       | `3-Candidate` | Infrastructure for UI tests. |
+| Framework       | `3-Candidate` | Public API for UI tests. |
 | Lifecycle       | `1-Alpha`     | Setup and cleanup of UI components. |
 | Robot           | `3-Candidate` | Simulation of UI interaction with mouse and keyboard. |
 | Assertion       | `1-Alpha`     | Verification of the state of UI components. |
