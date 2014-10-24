@@ -7,7 +7,7 @@ will be updated.
 
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
-| Framework       | `3-Candidate` | Integration with test frameworks. |
+| Framework       | `3-Candidate` | Infrastructure for UI tests. |
 | Lifecycle       | `1-Alpha`     | Setup and cleanup of UI components. |
 | Robots          | `3-Candidate` | Simulation of UI interaction with mouse and keyboard. |
 | Verifier        | `1-Alpha`     | Verification of the state of UI components. |
@@ -21,8 +21,8 @@ will be updated.
 
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
-| Framework/JUnit4 | `1-Alpha`    | Integration into test frameworks. |
-| Framework/TestNG | `1-Alpha`    | Integration into test frameworks. |
+| Framework/JUnit4 | `1-Alpha`    | Integration to JUnit 4 test framework. |
+| Framework/TestNG | `1-Alpha`    | Integration to TestNG test framework. |
 | Matchers/FX8    | `1-Alpha`     | Matchers for JavaFX 8 components. |
 | Matchers/ControlsFX | `1-Alpha` | Matchers for ControlsFX components. |
 | Injection/Guice  | `1-Alpha`     | Injection with Google Guice. |
