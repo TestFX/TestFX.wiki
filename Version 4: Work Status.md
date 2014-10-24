@@ -19,11 +19,11 @@ will be updated.
 
 ## Module Components
 
-| Component       | Status        | Description |
-|:--------------- |:------------- |:----------- |
-| Framework/JUnit4 | `1-Alpha`    | Integration to JUnit 4 test framework. |
-| Framework/TestNG | `1-Alpha`    | Integration to TestNG test framework. |
-| Matchers/FX8    | `1-Alpha`     | Matchers for JavaFX 8 components. |
-| Matchers/ControlsFX | `1-Alpha` | Matchers for ControlsFX components. |
+| Component        | Status        | Description |
+|:---------------- |:------------- |:----------- |
+| Framework/JUnit4 | `1-Alpha`     | Integration to JUnit 4 test framework. |
+| Framework/TestNG | `1-Alpha`     | Integration to TestNG test framework. |
+| Matchers/FX8     | `1-Alpha`     | Matchers for JavaFX 8 components. |
+| Matchers/ControlsFX | `1-Alpha`  | Matchers for ControlsFX components. |
 | Injection/Guice  | `1-Alpha`     | Injection with Google Guice. |
-| Injection/Weld   | `1-Alpha`     | Injection with Weld/CDI (JSR 346: Contexts and Dependency Injection). |
+| Injection/Weld   | `1-Alpha`     | Injection with JBoss Weld CDI (JSR 346: Contexts and Dependency Injection). |
