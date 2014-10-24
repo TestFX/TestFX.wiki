@@ -10,7 +10,7 @@ will be updated.
 | Framework       | `3-Candidate` | Infrastructure for UI tests. |
 | Lifecycle       | `1-Alpha`     | Setup and cleanup of UI components. |
 | Robot           | `3-Candidate` | Simulation of UI interaction with mouse and keyboard. |
-| Assert          | `1-Alpha`     | Verification of the state of UI components. |
+| Assertion       | `1-Alpha`     | Verification of the state of UI components. |
 | Matcher         | `1-Alpha`     | Hamcrest matchers for UI components. |
 | Service         | `2-Beta`      | Lookup of UI components, location of points and bounds. |
 | [Util]          | `2-Beta`      | Utilities. |
