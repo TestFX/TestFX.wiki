@@ -7,13 +7,13 @@ will be updated.
 
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
-| Framework       | `3-Candidate` | Public API for UI tests and static contexts. |
-| Lifecycle       | `1-Alpha`     | Setup and cleanup of UI components. |
-| Robot           | `3-Candidate` | Simulation of UI interaction with mouse and keyboard. |
-| Assertion       | `1-Alpha`     | Verification of the state of UI components. |
-| Matcher         | `1-Alpha`     | Hamcrest matchers for UI components. |
-| Service         | `2-Beta`      | Lookup of UI components, location of points and bounds. |
-| [Util]          | `2-Beta`      | Utilities. |
+| API             | `3-Candidate` | `org.testfx.api`: Public API for UI tests and static contexts. |
+| Lifecycle       | `1-Alpha`     | `org.testfx.lifecycle`: Setup and cleanup of UI components. |
+| Robot           | `3-Candidate` | `org.testfx.robot`: Simulation of UI interaction with mouse and keyboard. |
+| Assertion       | `1-Alpha`     | `org.testfx.assert`: Verification of the state of UI components. |
+| Matcher         | `1-Alpha`     | `org.testfx.matcher`: Hamcrest matchers for UI components. |
+| Service         | `2-Beta`      | `org.testfx.service`: Lookup of UI components, location of points and bounds. |
+| [Util]          | `2-Beta`      | `org.testfx.util`: Utilities. |
 
 [Util]: https://github.com/TestFX/TestFX/pull/154
 
