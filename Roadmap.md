@@ -13,6 +13,10 @@ Branch: [`3.2-jdk7`](https://github.com/TestFX/TestFX/tree/3.2-jdk7).
 
 _Tested on JDK 8. Fully supports JavaFX 8. Drops support of JavaFX 2._
 
+- Milestone 1 (November 2014): Candidate API for Lifetime component.
+- Milestone 2 (November 2014): Candidate API for Robots component.
+- Milestone 3 (December 2014): Candidate API for Matcher component.
+
 Branch: [`master`](https://github.com/TestFX/TestFX/tree/master) or [`4.0-jdk8`](https://github.com/TestFX/TestFX/tree/4.0-jdk8).
 
 - Overhaul `Robot`s. Support headless testing with Monocle.
