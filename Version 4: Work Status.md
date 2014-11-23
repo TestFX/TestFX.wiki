@@ -7,7 +7,7 @@ will be updated.
 
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
-| API             | `3-Candidate` | `org.testfx.api`: Public API for UI tests and static contexts. |
+| API             | `3-Candidate` | `org.testfx.api`: Primary API for UI tests and static contexts. |
 | Lifecycle       | `1-Alpha`     | `org.testfx.lifecycle`: Setup and cleanup of UI components. |
 | Robot           | `3-Candidate` | `org.testfx.robot`: Simulation of UI interaction with mouse and keyboard. |
 | Assertion       | `1-Alpha`     | `org.testfx.assert`: Verification of the state of UI components. |
