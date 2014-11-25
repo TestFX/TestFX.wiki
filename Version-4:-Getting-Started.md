@@ -1,5 +1,20 @@
 *This wiki page is work-in-progress. It will be updated as the API for TestFX 4.0 evolves. Old parts of the API are generally recognized by the `org.loadui.testfx` package and will be gradually replaced by a newer API in `org.testfx`.*
 
+## The Test Fixture
+
+~~~java
+public class LoginApplication extends Application {
+    public static void main(String[] args) {
+        launch(LoginApplication.class, args);
+    }
+
+    public void start(Stage stage) throws Exception {
+        // ...
+        stage.show();
+    }
+}
+~~~
+
 ## The Test Skeleton
 
 ~~~java
@@ -11,7 +26,7 @@ public class SampleTest {
 }
 ~~~
 
-----
+## Addendum: Full Source Code
 
 ~~~xml
 <?xml version="1.0" encoding="UTF-8"?>
