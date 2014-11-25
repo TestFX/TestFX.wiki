@@ -26,6 +26,22 @@ public class SampleTest {
 }
 ~~~
 
+----
+
+~~~java
+public void should_login_with_correct_credentials() {
+    // when:
+    click("#usernameField").write("scott");
+    click("#passwordField").write("tiger");
+    click("#loginButton");
+
+    // then:
+    assertNodeExists("#messageLabel");
+}
+
+
+~~~
+
 ## Addendum: Full Source Code
 
 `src/test/java/org/testfx/demo/LoginApplication.java`:
