@@ -18,7 +18,7 @@ public class LoginApplication extends Application {
 ## The Test Skeleton
 
 ~~~java
-public class SampleTest {
+public class LoginApplicationTest {
     // FIXTURE FIELDS.
     // FIXTURE METHODS.
     // FEATURE METHODS.
@@ -26,6 +26,21 @@ public class SampleTest {
 }
 ~~~
 
+~~~java
+public class LoginApplicationTest {
+    // FIXTURE METHODS.
+
+    @BeforeClass
+    public static void setupSpec() throws Exception {
+        Stage primaryStage = registerPrimaryStage();
+        setupStage(stage -> stage.show());
+    }
+
+    @Before
+    public void setup() throws Exception {
+        setupApplication(LoginApplication.class);
+    }
+}
 ----
 
 ~~~java
