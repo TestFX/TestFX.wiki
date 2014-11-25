@@ -31,12 +31,12 @@ public class SampleTest {
 ~~~java
 public void should_login_with_correct_credentials() {
     // when:
-    click("#usernameField").write("scott");
-    click("#passwordField").write("tiger");
-    click("#loginButton");
+    fx.clickOn("#usernameField").write("scott");
+    fx.clickOn("#passwordField").write("tiger");
+    fx.clickOn("#loginButton");
 
     // then:
-    assertNodeExists("#messageLabel");
+    verifyThat("#messageLabel", containsText("User logged in!"));
 }
 
 
