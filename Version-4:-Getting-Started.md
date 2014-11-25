@@ -4,11 +4,13 @@
 
 ~~~java
 public class SampleTest {
-    // FIELDS.
+    // FIXTURE FIELDS.
     // FIXTURE METHODS.
     // FEATURE METHODS.
     // HELPER METHODS.
 }
+~~~
+
 
 
 
