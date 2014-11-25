@@ -29,6 +29,7 @@ public class SampleTest {
 ----
 
 ~~~java
+@Test
 public void should_login_with_correct_credentials() {
     // when:
     fx.clickOn("#usernameField").write("scott");
