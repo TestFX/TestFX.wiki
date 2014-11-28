@@ -21,9 +21,10 @@ will be updated.
 
 | Component        | Status        | Description |
 |:---------------- |:------------- |:----------- |
-| Framework/JUnit4 | `1-Alpha`     | Integration to JUnit 4 test framework. |
-| Framework/TestNG | `1-Alpha`     | Integration to TestNG test framework. |
+| Framework/JUnit4 | `1-Alpha`     | `org.testfx.framework.junit`: Integration to JUnit 4 test framework. |
+| Framework/TestNG | `1-Alpha`     | `org.testfx.framework.testng`: Integration to TestNG test framework. |
+| Framework/Spock  | `1-Alpha`     | `org.testfx.framework.spock`: Integration to Spock test framework. |
 | Matcher/JavaFX8  | `1-Alpha`     | Matchers for JavaFX 8 components. |
 | Matcher/ControlsFX | `1-Alpha`   | Matchers for ControlsFX components. |
-| Injection/Guice  | `1-Alpha`     | Injection with Google Guice. |
-| Injection/Weld   | `1-Alpha`     | Injection with JBoss Weld CDI (JSR 346: Contexts and Dependency Injection). |
+| Injection/Guice  | `1-Alpha`     | `org.testfx.injection.guice`: Injection with Google Guice. |
+| Injection/Weld   | `1-Alpha`     | `org.testfx.injection.weld`: Injection with JBoss Weld CDI (JSR 346: Contexts and Dependency Injection). |
