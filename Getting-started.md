@@ -8,6 +8,8 @@ To start using TestFX, simply add the following elements to your pom.xml file:
 </dependency>
 ```
 
+*Notice: It is recommend to use release `v3.1.0`, since `v3.1.2` has some issues with `ThreadDeath` exception.*
+
 ## Setup
 We start by creating a new class that extends `GuiTest`. Since GuiTest is abstract, our IDE will prompt us to implement the abstract method `getRootNode`:
 ```java
