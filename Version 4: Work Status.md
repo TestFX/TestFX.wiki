@@ -23,7 +23,7 @@ will be updated.
 |:---------------- |:------------- |:----------- |
 | Framework/JUnit4 | `1-Alpha`     | Integration to JUnit 4 test framework. |
 | Framework/TestNG | `1-Alpha`     | Integration to TestNG test framework. |
-| Matcher/FX8      | `1-Alpha`     | Matchers for JavaFX 8 components. |
+| Matcher/JavaFX8  | `1-Alpha`     | Matchers for JavaFX 8 components. |
 | Matcher/ControlsFX | `1-Alpha`   | Matchers for ControlsFX components. |
 | Injection/Guice  | `1-Alpha`     | Injection with Google Guice. |
 | Injection/Weld   | `1-Alpha`     | Injection with JBoss Weld CDI (JSR 346: Contexts and Dependency Injection). |
