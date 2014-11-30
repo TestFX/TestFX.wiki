@@ -7,8 +7,8 @@ will be updated.
 
 | Component       | Status        | Description |
 |:--------------- |:------------- |:----------- |
-| API             | `3-Candidate` | `org.testfx.api`: Primary API for UI tests and static contexts. |
-| Lifecycle       | `1-Alpha`     | `org.testfx.lifecycle`: Setup and cleanup of UI components. |
+| API             | (see other components) | `org.testfx.api`: Primary API for UI tests and static contexts. |
+| Lifecycle       | `2-Beta`      | `org.testfx.lifecycle`: Setup and cleanup of UI components. |
 | Robot           | `3-Candidate` | `org.testfx.robot`: Simulation of UI interaction with mouse and keyboard. |
 | Assertion       | `1-Alpha`     | `org.testfx.assert`: Verification of the state of UI components. |
 | Matcher         | `1-Alpha`     | `org.testfx.matcher`: Hamcrest matchers for UI components. |
