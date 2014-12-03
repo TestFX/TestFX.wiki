@@ -13,14 +13,14 @@ Branch: [`3.2-jdk7`](https://github.com/TestFX/TestFX/tree/3.2-jdk7).
 
 _Tested on JDK 8. Fully supports JavaFX 8. Drops support of JavaFX 2._
 
-- Milestone 1 (November 2014): Candidate API for Lifetime component.
-- Milestone 2 (November 2014): Candidate API for Robots component.
-- Milestone 3 (December 2014): Candidate API for Matcher component.
+- 4.0.0-beta.1 (December 2014): Candidate API for Toolkit component.
+- 4.0.0-beta.2 (January 2015): Candidate API for Robot component.
+- 4.0.0-beta.3 (January 2015): Candidate API for Matcher component.
 
 Branch: [`master`](https://github.com/TestFX/TestFX/tree/master) or [`4.0-jdk8`](https://github.com/TestFX/TestFX/tree/4.0-jdk8).
 
-- Overhaul `Robot`s. Support headless testing with Monocle.
-- Overhaul of `Application` and `Stage` initialization process and remove `GuiTest`.
+- [x] Overhaul `Robot`s. Support headless testing with Monocle.
+- [x] Overhaul of `Application` and `Stage` initialization process and remove `GuiTest`.
 - Overhaul of `verifyThat` and `Matcher`s to support custom `Node`s such as ControlFX's.
 - Integrates CDI (Contexts and Dependency Injection, [JSR 346](https://jcp.org/en/jsr/detail?id=346)).
 - Official support for characteristics of JUnit, TestNG, Spock and Cucumber.
