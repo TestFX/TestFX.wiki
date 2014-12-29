@@ -3,7 +3,7 @@
 - Join the mailing list ([20+ members](https://groups.google.com/d/forum/testfx-discuss))
 - Contribute to Stack Overflow ([40+ questions](http://stackoverflow.com/search?q=testfx))
 - Report bugs ([10+ reporters](https://github.com/TestFX/TestFX/issues?state=open))
-- Patch the core ([5+ committers](https://github.com/TestFX/TestFX/graphs/contributors))
+- Patch the core ([15+ committers](https://github.com/TestFX/TestFX/graphs/contributors))
 
 ## Pull Requests
 
@@ -45,12 +45,10 @@ The type must be one of the following:
 
 - **feat**: A complete new feature.
 - **fix**: A bug fix.
-- **enhance**: A code change that adds something.
-- **improve**: A code change that makes something better.
 - **refactor**: A code change that neither fixes a bug or adds a feature.
-- **docs**: A code change to the documentation.
-- **style**: A code change that does not affect the meaning of the code (e.g. whitespace, formatting, missing semicolons).
-- **perf**: A code change that improves performance.
+- **doc**: A code change to the documentation.
+- **cleanup**: A code change that does not affect the meaning of the code (e.g. whitespace, formatting, missing semicolons).
+- **speedup**: A code change that improves performance.
 - **test**: A code change to the tests.
 - **chore**: Changes to the build process or auxiliary tools and libraries such as documentation generation.
 
