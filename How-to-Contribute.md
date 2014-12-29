@@ -28,6 +28,8 @@ You can contribute changes by issuing a pull request. Pull requests will be revi
 
 ## Commit Message Format
 
+Inspired by https://github.com/angular/angular and https://github.com/iron/iron.
+
 ~~~
 <type>(<scope>): <subject>
 ~~~
