@@ -6,6 +6,6 @@
  * [Assertions](Assertions)
  * [Waiting](Waiting)
  * Specific controls
-   * [TableViews](https://github.com/SmartBear/TestFX/blob/master/src/test/java/org/loadui/testfx/TableViewsTest.java)
-   * [ListViews](https://github.com/SmartBear/TestFX/blob/master/src/test/java/org/loadui/testfx/ListViewsTest.java)
+   * [TableViews](https://github.com/TestFX/TestFX/blob/master/subprojects/testfx-core/src/test/java/org/loadui/testfx/TableViewsTest.java)
+   * [ListViews](https://github.com/TestFX/TestFX/blob/master/subprojects/testfx-core/src/test/java/org/loadui/testfx/ListViewsTest.java)
  * [Misc.](Misc)
