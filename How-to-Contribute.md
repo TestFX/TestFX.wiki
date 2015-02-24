@@ -53,6 +53,7 @@ The type must be one of the following:
 - **speedup**: A code change that improves performance.
 - **test**: A code change to the tests.
 - **chore**: Changes to the build process or auxiliary tools and libraries such as documentation generation.
+- **release**: A change to the version number and update of distributed content.
 
 ### Scope
 
