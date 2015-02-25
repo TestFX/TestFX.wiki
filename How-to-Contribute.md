@@ -31,14 +31,14 @@ You can contribute changes by issuing a pull request. Pull requests will be revi
 Inspired by https://github.com/angular/angular and https://github.com/iron/iron.
 
 ~~~
-<type>(<scope>): <subject>
+(<type>) <subject>
 ~~~
 
 **Examples:**
 
 ~~~
-refactor(FxRobot): Add regression tests and refactor ScrollRobotImpl.
-fix(core): Calls to Point2D#add() incompatible with Java 7.
+(test) Add regression tests for ScrollRobotImpl.
+(fix) Calls to Point2D#add() incompatible with Java 7.
 ~~~
 
 ### Type
@@ -54,10 +54,6 @@ The type must be one of the following:
 - **test**: A code change to the tests.
 - **chore**: Changes to the build process or auxiliary tools and libraries such as documentation generation.
 - **release**: A change to the version number and update of distributed content.
-
-### Scope
-
-The scope could be anything specifying place of the commit change. For example classes (e.g. `AppSetupImpl`, `ClickRobot`, `PointLocator`) or packages (e.g. `robots`, `matchers` or `utils`).
 
 ### Subject
 
