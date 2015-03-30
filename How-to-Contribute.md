@@ -38,6 +38,9 @@ Inspired by https://github.com/angular/angular and https://github.com/iron/iron.
 
 ~~~
 (test) Add regression tests for ScrollRobotImpl.
+~~~
+
+~~~
 (fix) Calls to Point2D#add() incompatible with Java 7.
 ~~~
 
