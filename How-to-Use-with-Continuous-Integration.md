@@ -1,6 +1,3 @@
-How to Use with Continuous Integration
-======================================
-
 Travis CI
 ---------
 
