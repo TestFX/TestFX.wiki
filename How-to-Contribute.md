@@ -48,7 +48,7 @@ Inspired by https://github.com/angular/angular and https://github.com/iron/iron.
 
 The type must be one of the following:
 
-- **feat**: A complete new feature.
+- **feature**: A complete new feature.
 - **fix**: A bug fix.
 - **refactor**: A code change that neither fixes a bug or adds a feature.
 - **doc**: A code change to the documentation.
