@@ -16,3 +16,6 @@ There is also the `assertNodeExists` method:
 | ----------------------------------------------------|:----------------------------------------- |
 | `assertNodeExists( hasText( "Recycle Bin" ) )` | assertNodeExists( [Matcher](Matchers) )         |
 | `assertNodeExists( hasText( endsWith("FX") ) )` | `hasLabel( Matcher<String> )`                     |
+
+### Full Examples
+More examples of assertion usage can be found in this issue: [#57](https://github.com/TestFX/TestFX/issues/57)
