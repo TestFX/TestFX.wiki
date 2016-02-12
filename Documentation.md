@@ -4,6 +4,8 @@ These pages aim to tell you all you need to know to be productive with TestFX. T
 
  * [ApplicationTest](ApplicationTest) &mdash; Write simple tests for your `Application`.
 
+> Note: The documentation is currently in a process of complete rewrite. You find links to the old documentation below.
+
 -----
 
  * [Mouse control](Mouse_Control)
