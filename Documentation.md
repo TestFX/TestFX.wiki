@@ -1,4 +1,6 @@
-## Index
+> [Wiki](Home) ▸ **Documentation**
+
+These pages aim to tell you all you need to know to be productive with TestFX. The pages are structured so you can read them chronologically. Please [file issues](https://github.com/TestFX/TestFX/issues) if you spot errors or think something is missing.
 
  * [Getting started](Getting_Started)
  * [Mouse control](Mouse_Control)
