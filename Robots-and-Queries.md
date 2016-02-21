@@ -1,8 +1,8 @@
 > [Wiki](Home) ▸ [[Documentation]] ▸ **Robots and Queries**
 
-On the [previous page](Applications-and-Stages) we discovered how to let the test runner launch applications and setup stages with nodes. You can refer to it, if you want to know more about test runners, applications, stages and nodes. 
+_On the [previous page](Applications-and-Stages) we discovered how to let the test runner launch applications and setup stages with nodes. You can refer to it, if you want to know more about test runners, applications, stages and nodes._
 
-On **this page** we will see how to query these nodes and simulate mouse and keyboard interactions on them. 
+_On this page we will see how to query these nodes and simulate mouse and keyboard interactions on them._
 
 ## Mouse Robots
 
