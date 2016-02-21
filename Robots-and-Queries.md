@@ -34,3 +34,9 @@ clickOn(target, MouseButton.RIGHT)
 clickOn(target).clickOn(target)
 ~~~
 
+~~~java
+press(MouseButton.LEFT)
+release(MouseButton.LEFT)
+~~~
+
+## Keyboard Robots
