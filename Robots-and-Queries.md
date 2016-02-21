@@ -14,7 +14,8 @@ There are different types of robots:
 
 - Basic interaction and timing robots: `interact()`, `interrupt()`, `sleep()`, `waitUntil()`.
 - Keyboard interaction robots: `press()`, `release()`, `push()`, `type()`, `write()`.
-- Mouse interaction robots: `press()`, `release()`, `scroll()`, `moveTo()`, `clickOn()`, `drag()` `dropTo()`.
+- Mouse interaction robots: `press()`, `release()`, `scroll()`, 
+- Mouse interaction robots that involve movement: `moveTo()`, `clickOn()`, `drag()` `dropTo()`.
 
 ## Queries
 
