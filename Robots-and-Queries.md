@@ -4,6 +4,10 @@ _On the [previous page](Applications-and-Stages) we discovered how to let the te
 
 _On this page we will see how to query these nodes and simulate mouse and keyboard interactions on them._
 
+## Robots
+
+A **robot** is...
+
 ## Mouse Robots
 
 The `moveTo()` interaction moves the mouse cursor to a certain node (using a object reference, by a query, or by a predicate) or position (on screen, within a scene, or relative to a node).
