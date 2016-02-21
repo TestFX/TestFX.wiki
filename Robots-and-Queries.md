@@ -8,7 +8,7 @@ _On this page we will see how to query these nodes and simulate mouse and keyboa
 
 ## Robots
 
-A **robot** is a method in `FxRobot` or `ApplicationTest` that interacts with components within a stage window. 
+> **Definition:** A robot is a collection of robot methods for a certain class of user interaction.
 
 There are different types of robots: 
 
@@ -17,6 +17,8 @@ There are different types of robots:
 - Mouse interaction robots: `press()`, `release()`, `scroll()`, `moveTo()`, `clickOn()`, `drag()` `dropTo()`.
 
 ## Queries
+
+### `point()`
 
 ## Mouse Robots
 
