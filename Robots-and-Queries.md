@@ -19,6 +19,8 @@ There are different types of robots:
 
 ## Queries
 
+There are different types of queries: `point()`, `bounds()`, `offset()`, `lookup()`, `window()`, `snapshot()`.
+
 ### `point()`
 
 ## Mouse Robots
