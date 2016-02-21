@@ -2,7 +2,7 @@
 
 These pages aim to tell you all you need to know to be productive with TestFX. The pages are structured so you can read them chronologically. Please [file issues](https://github.com/TestFX/TestFX/issues) if you spot errors or think something is missing.
 
- - [Application Test](Application-Test) &mdash; Basic structure of tests and choosing a test runner.
+ - [Test Runner](Test-Runner) &mdash; Basic structure of tests and choosing a test runner.
  - [Robots and Queries](Robots-Queries) &mdash; Use robots to simulate user interactions.
  - [Assertions and Matchers](Assertions-Matchers) &mdash; A rich collection of matchers to verify expected states.
 
