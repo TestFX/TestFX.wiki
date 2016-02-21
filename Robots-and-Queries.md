@@ -6,7 +6,11 @@ On the [previous page](Applications-and-Stages) we discovered how to let the tes
 
 The `moveTo()` interaction moves the mouse cursor to a certain node or position on screen or within a scene.
 
-
+~~~java
+moveTo("Submit")          // using a text query.
+moveTo(".button")         // using a CSS class query.
+moveTo("#submitButton")   // using a CSS id query.
+~~~
 
 
 
