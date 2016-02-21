@@ -12,9 +12,9 @@ A **robot** is a method in `FxRobot` or `ApplicationTest` that interacts with co
 
 There are different types of robots: 
 
-- Basic interaction robots: `interact()`, `interrupt()`, `sleep()`, `waitUntil()`, `press()`, `release()`
-- Keyboard interaction robots: `push()`, `type()`, `write()`.
-- Mouse interaction robots: `moveTo()`, `clickOn()`, `doubleClickOn()`, `rightClickOn()`, `drag()` `dropTo()`, `scroll()`.
+- Basic interaction and timing robots: `interact()`, `interrupt()`, `sleep()`, `waitUntil()`.
+- Keyboard interaction robots: `press()`, `release()`, `push()`, `type()`, `write()`.
+- Mouse interaction robots: `press()`, `release()`, `moveTo()`, `clickOn()`, `doubleClickOn()`, `rightClickOn()`, `drag()` `dropTo()`, `scroll()`.
 
 ## Mouse Robots
 
