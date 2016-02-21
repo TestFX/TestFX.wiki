@@ -6,7 +6,7 @@ These pages aim to tell you all you need to know to be productive with TestFX. T
  - [Robots and Queries](Robots-and-Queries) &mdash; Simulate user interaction of mouse and keyboard on queried Nodes.
  - [Assertions and Matchers](Assertions-and-Matchers) &mdash; Verify expected states using a rich collection of matchers.
 
-> **Note:** The documentation is currently in a process of complete rewrite. You find links to the old documentation below.
+> **Note (February 2016):** The documentation is currently in a process of complete rewrite. You find links to the old documentation below.
 
 -----
 
