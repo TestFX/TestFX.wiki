@@ -8,7 +8,7 @@ _On this page we will see how to query these nodes and simulate mouse and keyboa
 
 ## Robots
 
-> **Definition:** A robot is a collection of robot methods for a certain class of user interaction.
+> **Definition:** A robot is a collection of robot methods for a certain class of user interactions.
 
 There are different types of robots: 
 
