@@ -7,15 +7,15 @@ On the [previous page](Applications-and-Stages) we discovered how to let the tes
 The `moveTo()` interaction moves the mouse cursor to a certain node (using a object reference, by a query, or by a predicate) or position (on screen, within a scene, or relative to a node).
 
 ~~~java
-moveTo("Submit")                     // using a text query (String).
-moveTo(".button")                    // using a CSS class query (String).
-moveTo("#submitButton")              // using a CSS id query (String).
+moveTo("Submit")                 // using a text query (String).
+moveTo(".button")                // using a CSS class query (String).
+moveTo("#submitButton")          // using a CSS id query (String).
 ~~~
 
 ~~~java
-moveTo(100.0, 200.0)                 // using coordinates to a screen position (double, double).
-moveTo(point(100, 200))              // using a point to a screen position (Point2D).
-moveTo(bounds(0, 0, 200, 400))       // using bounds to a screen area (Bounds).
+moveTo(100.0, 200.0)             // using coordinates to a screen position (double, double).
+moveTo(point(100, 200))          // using a point to a screen position (Point2D).
+moveTo(bounds(0, 0, 200, 400))   // using bounds to a screen area (Bounds).
 ~~~
 
 
