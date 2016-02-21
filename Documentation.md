@@ -2,7 +2,7 @@
 
 These pages aim to tell you all you need to know to be productive with TestFX. The pages are structured so you can read them chronologically. Please [file issues](https://github.com/TestFX/TestFX/issues) if you spot errors or think something is missing.
 
- * [ApplicationTest](ApplicationTest) &mdash; Write simple tests for your `Application`.
+ * [Application-Test-Runner](Application Test Runner) &mdash; Write simple tests for your `Application`.
 
 > **Note:** The documentation is currently in a process of complete rewrite. You find links to the old documentation below.
 
