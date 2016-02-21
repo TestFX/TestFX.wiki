@@ -16,7 +16,11 @@ There are different types of robots:
 - Keyboard interaction robots: `press()`, `release()`, `push()`, `type()`, `write()`.
 - Mouse interaction robots: `press()`, `release()`, `scroll()`, `moveTo()`, `clickOn()`, `drag()` `dropTo()`.
 
+## Queries
+
 ## Mouse Robots
+
+### `moveTo()`
 
 The `moveTo()` interaction moves the mouse cursor to a certain node (using a object reference, by a query, or by a predicate) or position (on screen, within a scene, or relative to a node).
 
@@ -32,6 +36,8 @@ moveTo(point(100, 200))          // using a screen position (Point2D).
 moveTo(bounds(0, 0, 200, 400))   // using a screen area (Bounds).
 moveTo(offset(ref, 50, 100))     // using a offset (Object, double, double).
 ~~~
+
+### `clickOn()`
 
 The `clickOn()`, `doubleClickOn()`, and `rightClickOn()` mouse interactions move the mouse cursor to a certain position and uses a buttons to click.
 
