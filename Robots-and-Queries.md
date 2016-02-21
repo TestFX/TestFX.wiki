@@ -16,6 +16,7 @@ moveTo("#submitButton")          // using a CSS id query (String).
 moveTo(100.0, 200.0)             // using screen coordinates (double, double).
 moveTo(point(100, 200))          // using a screen position (Point2D).
 moveTo(bounds(0, 0, 200, 400))   // using a screen area (Bounds).
+moveTo(offset(ref, 50, 100))     // using a offset (Object, double, double).
 ~~~
 
 
