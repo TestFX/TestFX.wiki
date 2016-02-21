@@ -4,7 +4,7 @@ On the [previous page](Applications-and-Stages) we discovered how to let the tes
 
 ## Mouse Robots
 
-The `moveTo()` interaction moves the mouse cursor to a certain node (directly, by a query, or by a predicate) or position (on screen, within a scene or relative to a node).
+The `moveTo()` interaction moves the mouse cursor to a certain node (using a object reference, by a query, or by a predicate) or position (on screen, within a scene or relative to a node).
 
 ~~~java
 moveTo("Submit")          // using a text query.
