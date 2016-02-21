@@ -19,6 +19,16 @@ moveTo(bounds(0, 0, 200, 400))   // using a screen area (Bounds).
 moveTo(offset(ref, 50, 100))     // using a offset (Object, double, double).
 ~~~
 
+The `clickOn()`, `doubleClickOn()`, and `rightClickOn()` mouse interactions move the mouse cursor to a certain position and uses a buttons to click.
 
+~~~java
+clickOn(target)
+doubleClickOn(target)
+rightClickOn(target)
+~~~
 
+~~~java
+clickOn(target, MouseButton.RIGHT)
+clickOn(target).clickOn(target)
+~~~
 
