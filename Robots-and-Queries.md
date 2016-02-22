@@ -23,6 +23,22 @@ There are different types of queries: `point()`, `bounds()`, `offset()`, `lookup
 
 ### `point()`
 
+~~~java
+point(target)
+~~~
+
+~~~java
+point("Submit")                          // using a text query.
+point(".button")                         // using a CSS class query.
+point("#submitButton")                   // using a CSS id query.
+~~~
+
+~~~java
+point(100.0, 200.0)                      // using screen coordinates.
+point(new Point2D(100, 200))             // using a screen position.
+point(new BoundingBox(0, 0, 200, 400))   // using a screen area.
+~~~
+
 ## Mouse Robots
 
 ### `moveTo()`
@@ -30,16 +46,7 @@ There are different types of queries: `point()`, `bounds()`, `offset()`, `lookup
 The `moveTo()` interaction moves the mouse cursor to a certain node (using a object reference, by a query, or by a predicate) or position (on screen, within a scene, or relative to a node).
 
 ~~~java
-moveTo("Submit")                 // using a text query (String).
-moveTo(".button")                // using a CSS class query (String).
-moveTo("#submitButton")          // using a CSS id query (String).
-~~~
-
-~~~java
-moveTo(100.0, 200.0)             // using screen coordinates (double, double).
-moveTo(point(100, 200))          // using a screen position (Point2D).
-moveTo(bounds(0, 0, 200, 400))   // using a screen area (Bounds).
-moveTo(offset(ref, 50, 100))     // using a offset (Object, double, double).
+moveTo(target)
 ~~~
 
 ### `clickOn()`
