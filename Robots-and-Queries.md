@@ -31,12 +31,15 @@ point(target)
 point("Submit")                         // using a text query.
 point(".button")                        // using a CSS class query.
 point("#submitButton")                  // using a CSS id query.
+point(lookup(queryString))              // using a node query.
 ~~~
 
 ~~~java
 point(100, 200)                         // using screen coordinates.
 point(new Point2D(100, 200))            // using a screen position.
 point(new BoundingBox(0, 0, 200, 400))  // using a screen area.
+point(point(100, 200))                  // using a screen position query.
+point(bounds(0, 0, 200, 400))           // using a screen area query.
 ~~~
 
 ## Mouse Robots
