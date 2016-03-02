@@ -25,7 +25,7 @@ lookup("Submit")                          // using the text of a labeled node.
 lookup(".button")                         // using a CSS class.
 lookup("#submitButton")                   // using a CSS id.
 lookup(".tool-box #expander")             // using a CSS selector.
-lookup((TextField t) -> t.getText().isEmpty()); // using a predicate as lambda expression.
+lookup((Button b) -> b.isDefaultButton()) // using a predicate as lambda expression.
 ~~~
 
 
