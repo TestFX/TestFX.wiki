@@ -18,7 +18,7 @@ lookup(query).queryAll()                  // returns a Set<Node>.
 lookup(query).tryQuery()                  // returns an Optional<Node>.
 ~~~
 
-It is possible to use a string as query object.
+It is possible to use a string as `query` object.
 
 ~~~java
 lookup("Cancel")                          // using the text of a labeled node.
@@ -27,7 +27,7 @@ lookup("#cancelButton")                   // using a CSS id.
 lookup(".tool-box #expander")             // using a whole CSS selector.
 ~~~
 
-For more detailed queries an existing matcher or a custom predicate can be used.
+For more detailed queries an existing `matcher` or a custom `predicate` can be used.
 
 ~~~java
 lookup(hasText("Cancel"))                 // using a matcher.
@@ -45,6 +45,11 @@ from(rootNode(scene)).lookup(query)
 from(rootNode(stage)).lookup(query)
 ~~~
 
+~~~java
+lookup(query).match(matcher)
+lookup(query).match(predicate)
+from(listView).lookup(".list-cell").nth(3)
+~~~
 
 ### `point()`
 
