@@ -12,18 +12,18 @@
 The basic usage of `lookup()` is to pass a `query` object to it and to specify whether to return one or more `Node`s.
 
 ~~~java
-lookup(query)                             // returns a NodeQuery.
-lookup(query).query()                     // returns a Node or null.
-lookup(query).queryAll()                  // returns a Set<Node>.
-lookup(query).tryQuery()                  // returns an Optional<Node>.
+lookup(query)                             // returns a node query.
+lookup(query).query()                     // returns a node or null.
+lookup(query).queryAll()                  // returns a set of nodes.
+lookup(query).tryQuery()                  // returns an optional node.
 ~~~
 
 It is possible to use a string as `query` object.
 
 ~~~java
 lookup("Cancel")                          // using the text of a labeled node.
-lookup(".button")                         // using a CSS class.
-lookup("#cancelButton")                   // using a CSS id.
+lookup(".button")                         // using the CSS class of nodes.
+lookup("#cancelButton")                   // using the CSS id of a node.
 lookup(".tool-box #expander")             // using a whole CSS selector.
 ~~~
 
