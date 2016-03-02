@@ -18,27 +18,32 @@ lookup(query).queryAll()                  // returns a Set<Node>.
 lookup(query).tryQuery()                  // returns an Optional<Node>.
 ~~~
 
-
+It is possible to use a string as query object.
 
 ~~~java
 lookup("Cancel")                          // using the text of a labeled node.
 lookup(".button")                         // using a CSS class.
 lookup("#cancelButton")                   // using a CSS id.
-lookup(".tool-box #expander")             // using a CSS selector.
+lookup(".tool-box #expander")             // using a whole CSS selector.
 ~~~
+
+For more detailed queries an existing matcher or a custom predicate can be used.
 
 ~~~java
-lookup((Button b) -> b.isCancelButton())  // using a predicate.
 lookup(hasText("Cancel"))                 // using a matcher.
+lookup((Button b) -> b.isCancelButton())  // using a predicate.
 ~~~
 
 
 
-
-
-
-
-
+~~~java
+fromAll().lookup(query)
+from(node).lookup(query)
+from(node, otherNode).lookup(query)
+from(rootNode(node)).lookup(query)
+from(rootNode(scene)).lookup(query)
+from(rootNode(stage)).lookup(query)
+~~~
 
 
 ### `point()`
@@ -49,8 +54,7 @@ point(target)                             // returns a `PointQuery`.
 
 ~~~java
 point("Submit")                           // using a text query.
-point(".button")                          // using a CSS class query.
-point("#submitButton")                    // using a CSS id query.
+point(".button")                          // using a CSS selector.
 point(lookup(queryString))                // using a node query.
 ~~~
 
