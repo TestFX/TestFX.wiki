@@ -21,15 +21,15 @@ lookup(query).tryQuery()                  // returns an Optional<Node>.
 
 
 ~~~java
-lookup("Submit")                          // using the text of a labeled node.
+lookup("Cancel")                          // using the text of a labeled node.
 lookup(".button")                         // using a CSS class.
-lookup("#submitButton")                   // using a CSS id.
+lookup("#cancelButton")                   // using a CSS id.
 lookup(".tool-box #expander")             // using a CSS selector.
 ~~~
 
 ~~~java
-lookup((Button b) -> b.isDefaultButton())     // using a predicate.
-lookup(hasTableCell("foo"))                   // using a matcher.
+lookup((Button b) -> b.isCancelButton())  // using a predicate.
+lookup(hasText("Cancel"))                 // using a matcher.
 ~~~
 
 
