@@ -51,7 +51,10 @@ lookup(query).match(predicate)
 from(listView).lookup(".list-cell").nth(3)
 ~~~
 
+
 ### `point()`
+
+> Allows to query a `Point2D`.
 
 ~~~java
 point(target)                             // returns a `PointQuery`.
@@ -72,12 +75,12 @@ point(bounds(0, 0, 200, 400))             // using a screen area query.
 ~~~
 
 
-
+~~~java
+offset(point, 100, 200)
+~~~
 
 
 ### `bounds()`
-
-### `offset()`
 
 ### `window()`
 
