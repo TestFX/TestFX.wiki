@@ -1,13 +1,10 @@
 > [Wiki](Home) ▸ [[Documentation]] ▸ **Queries**
 
-**Overview:**
-
-- [`lookup()`](#lookup) &mdash; Allows to query one or more `Node`s.
-
-
-### `lookup()`
+## `lookup()`
 
 > Allows to query one or more `Node`s.
+
+### Basic usage
 
 The basic usage of `lookup()` is to pass a `query` object to it and to specify whether to return one or more `Node`s.
 
@@ -34,12 +31,14 @@ lookup(hasText("Cancel"))                 // using a matcher.
 lookup((Button b) -> b.isCancelButton())  // using a predicate.
 ~~~
 
+### Define the source
+
 
 
 ~~~java
-fromAll().lookup(query)
-from(node).lookup(query)
-from(node, otherNode).lookup(query)
+fromAll().lookup(query)                   // using the roots of all windows.
+from(node).lookup(query)                  // using a single node as root.
+from(node, otherNode).lookup(query)       // using multiple nodes as roots.
 from(rootNode(node)).lookup(query)
 from(rootNode(scene)).lookup(query)
 from(rootNode(stage)).lookup(query)
@@ -52,7 +51,7 @@ from(listView).lookup(".list-cell").nth(3)
 ~~~
 
 
-### `point()`
+## `point()`
 
 > Allows to query a `Point2D`.
 
@@ -80,8 +79,8 @@ offset(point, 100, 200)
 ~~~
 
 
-### `bounds()`
+## `bounds()`
 
-### `window()`
+## `window()`
 
-### `snapshot()`
+## `snapshot()`
