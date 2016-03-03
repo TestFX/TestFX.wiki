@@ -31,9 +31,7 @@ lookup(hasText("Cancel"))                 // using a matcher.
 lookup((Button b) -> b.isCancelButton())  // using a predicate.
 ~~~
 
-### Define the source
-
-
+### Using other root `Node`s
 
 ~~~java
 fromAll().lookup(query)                   // using the roots of all windows.
