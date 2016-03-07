@@ -7,8 +7,8 @@ _On this page we will see how to setup your `Application` or individual `Stage`s
 
 
 ~~~java
-public class SimpleApplication extends Application {
-    public SimpleApplication() {}
+public class EmptyApplication extends Application {
+    public EmptyApplication() {}
 
     public void init() {}
 
