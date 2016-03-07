@@ -8,11 +8,21 @@ _On this page we will see how to setup your `Application` or individual `Stage`s
 
 ~~~java
 public class SimpleApplication extends Application {
-    public SimpleApplication() {}
-    public void init() {}
+    public SimpleApplication() {
+        // JavaFX Application Thread.
+    }
+
+    public void init() {
+        // JavaFX-Launcher.
+    }
+
     public void start(Stage primaryStage) { 
+        // JavaFX Application Thread.
         Platform.exit(); 
     }
-    public void stop() {}
+
+    public void stop() {
+        // JavaFX Application Thread.
+    }
 }
 ~~~
