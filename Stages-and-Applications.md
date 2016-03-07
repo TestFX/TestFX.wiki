@@ -8,17 +8,14 @@ _On this page we will see how to setup your `Application` or individual `Stage`s
 
 ~~~java
 public class SimpleApplication extends Application {
-    public SimpleApplication() {
-    }
+    public SimpleApplication() {}
 
-    public void init() {
-    }
+    public void init() {}
 
     public void start(Stage primaryStage) { 
         Platform.exit(); 
     }
 
-    public void stop() {
-    }
+    public void stop() {}
 }
 ~~~
