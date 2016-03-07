@@ -4,3 +4,13 @@ _In [“Getting Started”](Getting-Started) we discovered how to add TestFX to 
 
 _On this page we will see how to setup your `Application` or individual `Stage`s and use them in tests._
 
+
+
+~~~java
+public class SimpleApplication extends Application {
+    public SimpleApplication() {}
+    @Override public void init() throws Exception {}
+    @Override public void start(Stage primaryStage) throws Exception { Platform.exit(); }
+    @Override public void stop() throws Exception {}
+}
+~~~
