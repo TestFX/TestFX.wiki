@@ -10,7 +10,9 @@ _On this page we will see how to setup your `Application` or individual `Stage`s
 public class SimpleApplication extends Application {
     public SimpleApplication() {}
     @Override public void init() throws Exception {}
-    @Override public void start(Stage primaryStage) throws Exception { Platform.exit(); }
+    @Override public void start(Stage primaryStage) throws Exception { 
+        Platform.exit(); 
+    }
     @Override public void stop() throws Exception {}
 }
 ~~~
