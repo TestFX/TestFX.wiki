@@ -2,7 +2,7 @@
 
 These pages aim to tell you all you need to know to be productive with TestFX. The pages are structured so you can read them chronologically. Please [file issues](https://github.com/TestFX/TestFX/issues) if you spot errors or think something is missing.
 
- - [Getting Started](Getting-Started) &mdash; Add TestFX modules to an existing project.
+ - [Getting Started](Getting-Started) &mdash; Add TestFX to an existing project and use support modules for test runners.
  - [Applications and Stages](Applications-and-Stages) &mdash; Use a test runner to launch Applications and setup Stages.
  - [Robots and Queries](Robots-and-Queries) &mdash; Simulate user interaction of mouse and keyboard on queried Nodes.
  - [Assertions and Matchers](Assertions-and-Matchers) &mdash; Verify expected states using a rich collection of matchers.
