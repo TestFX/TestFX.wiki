@@ -12,7 +12,8 @@ public class EmptyApplication extends Application {
 
     public void init() {}
 
-    public void start(Stage primaryStage) { 
+    public void start(Stage primaryStage) {
+        primaryStage.show();
         Platform.exit(); 
     }
 
