@@ -10,3 +10,31 @@ before_install:
 ```
 
 TestFX should now run under Travis CI.
+
+### CI Failing Tests
+
+There is a [good article](http://www.jroller.com/aalmiray/entry/running_testfx_tests_in_headless) about what can cause CI tests to fail and the mouse to freeze up.
+
+The solution is to run your tests in headless mode using [Monocle](https://wiki.openjdk.java.net/display/OpenJFX/Monocle).
+This can be done fairly easily.
+
+Below is a modified version of the suggested gradle setup in the article.
+
+```groovy
+repositories {
+    jcenter()
+}
+dependencies {
+    testCompile 'org.testfx:testfx-core:4.0.1-alpha'
+    testRuntime 'org.testfx:openjfx-monocle:1.8.0_20'
+}
+/*
+ * Allows you to run the UI tests in headless mode by calling gradle with the -Pheadless=true argument
+ */
+if (project.hasProperty('headless') ? project.headless : false) {
+    println "Running UI Tests Headless"
+    test {
+        jvmArgs = ['-Djava.awt.headless=true', '-Dtestfx.robot=glass', '-Dtestfx.headless=true', '-Dprism.order=sw', '-Dprism.text=t2k']
+    }
+}
+```
