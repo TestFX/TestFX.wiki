@@ -26,8 +26,8 @@ public class ClickApplication extends Application {
     public void start(Stage primaryStage) { 
         Button button = new Button("click me!");
         button.setOnAction(actionEvent -> button.setText("clicked!"));
-        stage.setScene(new Scene(new StackPane(button), 160, 80));
-        stage.show();
+        primaryStage.setScene(new Scene(new StackPane(button), 160, 80));
+        primaryStage.show();
     }
 }
 ~~~
