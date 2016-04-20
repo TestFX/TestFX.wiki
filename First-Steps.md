@@ -41,27 +41,28 @@
 ----
 
 ~~~
-          ,. primary stage
-          |
+          ┌─ primary stage
+          │
 FxToolkit.registerPrimaryStage();
 FxToolkit.setupApplication(ClickApplication.class);
-                           |
-                           `" application
+                           │
+                           └─ application
 ~~~
 
 ~~~
-              ,. robot method
-              |
+              ┌─ robot method
+              │
 new FxRobot().clickOn(".button");
-                      |
-                      `" node query
+                      │
+                      └─ node query
 ~~~
 
 ~~~
-         ,. assertion method   ,. matcher
-         |                     |
+         ┌─ assertion method   ┌─ matcher
+         │                     │
 FxAssert.verifyThat(".button", hasText("clicked!");
-                    |
-                    `" node query
+                    │
+                    └─ node query
 ~~~
+
 
