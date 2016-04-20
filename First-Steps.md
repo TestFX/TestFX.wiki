@@ -15,4 +15,12 @@
 | org.testfx | testfx-junit | 4.0.4-alpha |
 | org.testfx | openjfx-monocle | 8u20-b20 |
 
-- 
+- Module structure (testfx-core, testfx-junit)
+- Package structure (org.testfx.api, org.testfx.framework.junit)
+
+## Simple JavaFX application.
+
+~~~java
+
+
+~~~
