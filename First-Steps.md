@@ -7,6 +7,7 @@
 ## Dependencies
 
 > Figure 1: Add artifacts to a project.
+
 ~~~
 ╔═════════╗    ╔══════════════╗    ╔═════════════════╗    ╔══════════╗
 ║ project ║╌╌╌╌║ build system ║╌╌╌╌║ artifact hoster ║╌╌╌╌║ artifact ║
