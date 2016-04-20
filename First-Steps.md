@@ -6,6 +6,12 @@
 
 ## Dependencies
 
+~~~
+╔═══╗
+║   ║
+╚═══╝
+~~~
+
 - integration method: TestFX can be integrated in two ways into a JavaFX project.
 - Automatic: A build tool with artifact management like Gradle or Maven can be used.
 - Manual: The jar files can be downloaded manually and put into a IDE project or Ant build script.
