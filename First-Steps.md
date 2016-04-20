@@ -6,12 +6,12 @@
 
 ## Dependencies
 
-*Figure 1: Add artifacts to a project.*
 ~~~
 ╔═════════╗    ╔══════════════╗    ╔═════════════════╗    ╔══════════╗
 ║ project ║╌╌╌╌║ build system ║╌╌╌╌║ artifact hoster ║╌╌╌╌║ artifact ║
 ╚═════════╝    ╚══════════════╝    ╚═════════════════╝    ╚══════════╝ 
 ~~~
+*(Figure 1: Add artifacts to a project)*
 
 - integration method: TestFX can be integrated in two ways into a JavaFX project.
 - Automatic: A build tool with artifact management like Gradle or Maven can be used.
@@ -72,5 +72,4 @@ FxAssert.verifyThat(".button", hasText("clicked!");
                     │
                     └─ node query
 ~~~
-
 
