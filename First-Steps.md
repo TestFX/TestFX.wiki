@@ -50,7 +50,7 @@ testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b20")
 
 ----
 
-~~~
+~~~java
           ┌─ primary stage
           │
 FxToolkit.registerPrimaryStage();
@@ -59,7 +59,7 @@ FxToolkit.setupApplication(ClickApplication.class);
                            └─ application
 ~~~
 
-~~~
+~~~java
               ┌─ robot method
               │
 new FxRobot().clickOn(".button");
@@ -67,7 +67,7 @@ new FxRobot().clickOn(".button");
                       └─ node query
 ~~~
 
-~~~
+~~~java
          ┌─ assertion method   ┌─ matcher
          │                     │
 FxAssert.verifyThat(".button", hasText("clicked!");
