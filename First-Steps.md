@@ -7,9 +7,9 @@
 ## Dependencies
 
 ~~~
-╔═══╗
-║   ║
-╚═══╝
+╔═══╗    ╔═══╗
+║   ║╌╌╌╌║   ║
+╚═══╝    ╚═══╝
 ~~~
 
 - integration method: TestFX can be integrated in two ways into a JavaFX project.
