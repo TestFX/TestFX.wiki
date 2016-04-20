@@ -35,3 +35,33 @@
 
 
 - transformation (metamorphosis)
+
+
+
+----
+
+~~~
+          ,. primary stage
+          |
+FxToolkit.registerPrimaryStage();
+FxToolkit.setupApplication(ClickApplication.class);
+                           |
+                           `" application
+~~~
+
+~~~
+              ,. robot method
+              |
+new FxRobot().clickOn(".button");
+                      |
+                      `" node query
+~~~
+
+~~~
+         ,. assertion method   ,. matcher
+         |                     |
+FxAssert.verifyThat(".button", hasText("clicked!");
+                    |
+                    `" node query
+~~~
+
