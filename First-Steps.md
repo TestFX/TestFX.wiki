@@ -11,5 +11,8 @@
 - Manual: The jar files can be downloaded manually and put into a IDE project or Ant build script.
 
 | Group Id | Artifact Id | Version |
-| org.testfx | testfx-core| 4.0.4-alpha |
+| org.testfx | testfx-core | 4.0.4-alpha |
 | org.testfx | testfx-junit | 4.0.4-alpha |
+| org.testfx | openjfx-monocle | 8u20-b20 |
+
+- 
