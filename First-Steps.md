@@ -18,9 +18,19 @@
 - Module structure (testfx-core, testfx-junit)
 - Package structure (org.testfx.api, org.testfx.framework.junit)
 
-## Simple JavaFX application.
+## Simple JavaFX application
+
+- user interface hierarchy (spatial)
+- code structure (spatial)
+- process (temporal)
 
 ~~~java
 
 
 ~~~
+
+## Simple TestFX application test
+
+
+
+- transformation (metamorphosis)
