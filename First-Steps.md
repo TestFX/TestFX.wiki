@@ -6,7 +6,7 @@
 
 ## Dependencies
 
-- TestFX can be integrated in two ways into a JavaFX project.
+- integration method: TestFX can be integrated in two ways into a JavaFX project.
 - Automatic: A build tool with artifact management like Gradle or Maven can be used.
 - Manual: The jar files can be downloaded manually and put into a IDE project or Ant build script.
 
@@ -15,6 +15,7 @@
 | org.testfx | testfx-junit | 4.0.4-alpha |
 | org.testfx | openjfx-monocle | 8u20-b20 |
 
+- artifact hoster (bintray, bintray jcenter, sonatype central)
 - Module structure (testfx-core, testfx-junit)
 - Package structure (org.testfx.api, org.testfx.framework.junit)
 
