@@ -16,10 +16,11 @@
 - Automatic: A build tool with artifact management like Gradle or Maven can be used.
 - Manual: The jar files can be downloaded manually and put into a IDE project or Ant build script.
 
-| Group Id | Artifact Id | Version |
-| org.testfx | testfx-core | 4.0.4-alpha |
-| org.testfx | testfx-junit | 4.0.4-alpha |
-| org.testfx | openjfx-monocle | 8u20-b20 |
+~~~groovy
+testCompile(group: "org.testfx", name: "testfx-core", version: "4.0.4-alpha")
+testCompile(group: "org.testfx", name: "testfx-junit", version: "4.0.4-alpha")
+testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b20")
+~~~
 
 - artifact hoster (bintray, bintray jcenter, sonatype central)
 - Module structure (testfx-core, testfx-junit)
