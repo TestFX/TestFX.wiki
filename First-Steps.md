@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Documentation]] ▸ **First Steps**
+
 ## Goals
 
 - Integrate TestFX into a JavaFX project.
