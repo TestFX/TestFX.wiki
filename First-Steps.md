@@ -52,7 +52,50 @@ testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b20")
 
 ## Simple TestFX application test
 
+~~~java
+@RunWith(JUnit4.class)
+public class ApplicationTestTest extends ApplicationTest {
 
+    public static class ClickPane extends StackPane {
+        public ClickPane() {
+            super();
+            Button button = new Button("click me!");
+            button.setOnAction(actionEvent -> button.setText("clicked!"));
+            getChildren().add(button);
+        }
+    }
+
+    @Override
+    public void start(Stage stage) {
+        stage.setScene(new Scene(new ClickPane(), 100, 100));
+        stage.show();
+    }
+
+//    @Override
+//    public void start(Stage stage) {
+//        Button button = new Button("click me!");
+//        button.setOnAction(actionEvent -> button.setText("clicked!"));
+//        stage.setScene(new Scene(new StackPane(button), 100, 100));
+//        stage.show();
+//    }
+
+    @Test
+    public void should_contain_button() {
+        // expect:
+        verifyThat(".button", hasText("click me!"));
+    }
+
+    @Test
+    public void should_click_on_button() {
+        // when:
+        clickOn(".button");
+
+        // then:
+        verifyThat(".button", hasText("clicked!"));
+    }
+
+}
+~~~
 
 - transformation (metamorphosis)
 
