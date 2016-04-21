@@ -30,26 +30,29 @@ TestFX consists of modules (see next section) which are published in form of art
 
 ### Modules
 
-TestFX consists of a core module and several other modules that provide additional functionality. 
+TestFX is organized in modules, that consist of a core module and several other modules that provide additional functionality.
 
 ~~~groovy
-testCompile(group: "org.testfx", name: "testfx-core", version: "4.0.4-alpha")
-testCompile(group: "org.testfx", name: "testfx-junit", version: "4.0.4-alpha")
-testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b26")
+testCompile(group: "org.testfx", name: "testfx-core", version: "4.1.0-beta")
+testCompile(group: "org.testfx", name: "testfx-junit", version: "4.1.0-beta")
 ~~~
 > Figure 2: Excerpt build file for Gradle (`build.gradle`)
 
+
+
 - Module structure (testfx-core, testfx-junit)
 - Package structure (org.testfx.api, org.testfx.framework.junit)
+
+~~~groovy
+testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b26")
+~~~
 
 - `org.testfx.api`: god classes, static methods, global state.
 - `org.testfx.*`: interface, implementation, system properties.
 
 ## Simple JavaFX application
 
-- user interface hierarchy (spatial)
-- code structure (spatial)
-- process (temporal)
+
 
 ~~~java
 public class ClickApplication extends Application {
@@ -77,6 +80,11 @@ public class ClickApplication extends Application {
     }
 }
 ~~~
+
+
+- user interface hierarchy (spatial)
+- code structure (spatial)
+- process (temporal)
 
 ## Simple TestFX application test
 
@@ -121,84 +129,3 @@ public class ApplicationTestTest extends ApplicationTest {
 ~~~
 
 - transformation (metamorphosis)
-
-
-
-----
-
-~~~java
-          ┌─ primary stage
-          │
-FxToolkit.registerPrimaryStage();
-FxToolkit.setupApplication(ClickApplication.class);
-                           │
-                           └─ application
-~~~
-
-~~~
-FxToolkit.setupApplication(FooApplication)
-FxToolkit.setupStage()
-FxToolkit.setupScene()
-FxToolkit.setupSceneRoot()
-FxToolkit.setupSceneObject()
-~~~
-
-
-Underlying implementations: `ToolkitService`, `ToolkitServiceImpl`.
-Convenience implementation: inheritance `ApplicationTest`, composition `ApplicationRule`.
-
-~~~java
-              ┌─ robot method
-              │
-new FxRobot().clickOn(".button");
-                      │
-                      └─ target query
-~~~
-
-
-
-~~~
-╔══════════════╗      ╔═══════════╗      ╔═════════════╗      ╔════════════╗
-║ List<Window> ║╌╌╌╌╌╌║ NodeQuery ║╌╌╌╌╌╌║ BoundsQuery ║╌╌╌╌╌╌║ PointQuery ║
-╚══════════════╝      ╚═══════════╝      ╚═════════════╝      ╚════════════╝
-                        │                  │                    │    
-                        ├─ query()         └─ query()           └─ query()
-                        └─ queryAll()
-~~~
-
-~~~
-interact()
-interrupt()
-sleep()
-press(MouseButton)
-release(MouseButton)
-scroll()
-
-moveTo(target), moveBy(target)
-clickOn(target), rightClickOn(target), doubleClickOn(target)
-drag(target), dropTo(target), dropBy(target)
-
-press(KeyCode)
-release(KeyCode)
-
-push()
-type()
-write()
-~~~
-
-Underlying implementations: ....
-Convenience implementation: ApplicationTest
-~~~
-window(target)
-lookup(target).query(), queryAll()
-bounds(target).query()
-point(target).query()
-~~~
-
-~~~java
-         ┌─ assertion method   ┌─ node matcher
-         │                     │
-FxAssert.verifyThat(".button", hasText("clicked!");
-                    │
-                    └─ target query
-~~~
