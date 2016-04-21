@@ -6,28 +6,24 @@ _On this page we will see how to setup your `Application` or individual `Stage`s
 
 
 
-~~~java
-public class EmptyApplication extends Application {
-    public EmptyApplication() {}
-
-    public void init() {}
-
-    public void start(Stage primaryStage) {
-        primaryStage.show();
-        Platform.exit(); 
-    }
-
-    public void stop() {}
-}
-~~~
 
 ~~~java
-public class ClickApplication extends Application {
-    public void start(Stage primaryStage) { 
-        Button button = new Button("click me!");
-        button.setOnAction(actionEvent -> button.setText("clicked!"));
-        primaryStage.setScene(new Scene(new StackPane(button), 160, 80));
-        primaryStage.show();
-    }
-}
+          ┌─ primary stage
+          │
+FxToolkit.registerPrimaryStage();
+FxToolkit.setupApplication(ClickApplication.class);
+                           │
+                           └─ application
 ~~~
+
+~~~
+FxToolkit.setupApplication(FooApplication)
+FxToolkit.setupStage()
+FxToolkit.setupScene()
+FxToolkit.setupSceneRoot()
+FxToolkit.setupSceneObject()
+~~~
+
+
+Underlying implementations: `ToolkitService`, `ToolkitServiceImpl`.
+Convenience implementation: inheritance `ApplicationTest`, composition `ApplicationRule`.
