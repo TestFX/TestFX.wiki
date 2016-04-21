@@ -21,11 +21,12 @@
 ~~~
 > Figure 1: Add artifacts to a project.
 
-
-
 - integration method: TestFX can be integrated in two ways into a JavaFX project.
 - Automatic: A build tool with artifact management like Gradle or Maven can be used.
 - Manual: The jar files can be downloaded manually and put into a IDE project or Ant build script.
+
+- artifact hoster (bintray, bintray jcenter, sonatype central)
+
 
 ### Modules
 
@@ -35,9 +36,11 @@ testCompile(group: "org.testfx", name: "testfx-junit", version: "4.0.4-alpha")
 testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b20")
 ~~~
 
-- artifact hoster (bintray, bintray jcenter, sonatype central)
 - Module structure (testfx-core, testfx-junit)
 - Package structure (org.testfx.api, org.testfx.framework.junit)
+
+- `org.testfx.api`: god classes, static methods, global state.
+- `org.testfx.*`: interface, implementation, global properties.
 
 ## Simple JavaFX application
 
@@ -76,9 +79,11 @@ class ClickApplication extends Application {
 ## Simple TestFX application test
 
 ~~~java
+// entry point.
 @RunWith(JUnit4.class)
 public class ApplicationTestTest extends ApplicationTest {
 
+    // application lifecycle.
     @Override
     public void start(Stage stage) {
         stage.setScene(new Scene(new ClickApplication.ClickPane(), 100, 100));
@@ -93,6 +98,7 @@ public class ApplicationTestTest extends ApplicationTest {
 //        stage.show();
 //    }
 
+    // test methods.
     @Test
     public void should_contain_button() {
         // expect:
