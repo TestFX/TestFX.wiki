@@ -34,10 +34,10 @@ TestFX is organized in modules, that consist of a core module and several other 
 
 ~~~groovy
           ┌─ provides org.testfx.api, org.testfx.matcher to the test source set.
-          │                    │  │                  │  │
+          │
 testCompile(group: "org.testfx", name: "testfx-core", version: "4.1.0-beta")
 testCompile(group: "org.testfx", name: "testfx-junit", version: "4.1.0-beta")
-          │                    │  │                     │    
+          │
           └─ provides org.testfx.framework.junit to the test source set.
 ~~~
 > Figure 2: Excerpt build file for Gradle (`build.gradle`)
