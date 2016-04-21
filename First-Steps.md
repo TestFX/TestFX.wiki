@@ -46,16 +46,22 @@ testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b20")
 - process (temporal)
 
 ~~~java
+class ClickApplication extends Application {
+    // main entry point.
+    public static void main(String[] args) {
+        Application.launch(ClickApplication.class);
+    }
 
+    // application life-cycle.
+    @Override public void start(Stage stage) {
+        Parent sceneRoot = new ClickPane();
+        Scene scene = new Scene(sceneRoot, 100, 100));
+        stage.setScene(scene);
+        stage.show();
+        new ClickApplication().start(stage);
+    }
 
-~~~
-
-## Simple TestFX application test
-
-~~~java
-@RunWith(JUnit4.class)
-public class ApplicationTestTest extends ApplicationTest {
-
+    // scene object.
     public static class ClickPane extends StackPane {
         public ClickPane() {
             super();
@@ -64,10 +70,18 @@ public class ApplicationTestTest extends ApplicationTest {
             getChildren().add(button);
         }
     }
+}
+~~~
+
+## Simple TestFX application test
+
+~~~java
+@RunWith(JUnit4.class)
+public class ApplicationTestTest extends ApplicationTest {
 
     @Override
     public void start(Stage stage) {
-        stage.setScene(new Scene(new ClickPane(), 100, 100));
+        stage.setScene(new Scene(new ClickApplication.ClickPane(), 100, 100));
         stage.show();
     }
 
