@@ -10,7 +10,7 @@
 
 ### Artifacts
 
-TestFX consists of modules (see next section) which are published in form of artifact files. These artifacts can be used by a project.
+TestFX consists of modules (see next section) which are published in form of artifact files. These artifacts have a distinguished identifier (i.e. a group, name and version), and can be used by a project.
 
 ~~~
               Gradle ─┐  ┌─ Maven    Central ─┐  ┌─ jCenter    jar ─┐  ┌─ sources
