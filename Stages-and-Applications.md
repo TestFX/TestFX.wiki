@@ -26,22 +26,26 @@ FxToolkit.setupSceneObject()
 
 
 ~~~java
-public static void main() {
-    FxToolkit.registerPrimaryStage();
-    FxToolkit.setupApplication(ClickApplication.class);
+public class ClickApplicationTest {
+    public static void main(String[] args) throws Exception {
+        FxToolkit.registerPrimaryStage();
+        FxToolkit.setupApplication(ClickApplication.class);
+    }
 }
 ~~~
 
 ~~~java
-@Before public void setup() {
-    FxToolkit.registerPrimaryStage();
-    FxToolkit.setupApplication(ClickApplication.class);
+public class ClickApplicationTest {
+    @Before public void setup() throws Exception {
+        FxToolkit.registerPrimaryStage();
+        FxToolkit.setupApplication(ClickApplication.class);
+    }
+
+    @After public void cleanup() {}
+
+    @Test public void test_one() {}
+    @Test public void test_one() {}
 }
-
-@After public void cleanup() {}
-
-@Test public void test_one() {}
-@Test public void test_one() {}
 ~~~
 
 ~~~java
