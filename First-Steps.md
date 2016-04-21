@@ -131,7 +131,7 @@ FxToolkit.setupApplication(ClickApplication.class);
               │
 new FxRobot().clickOn(".button");
                       │
-                      └─ node query
+                      └─ target query
 ~~~
 
 
@@ -146,9 +146,9 @@ new FxRobot().clickOn(".button");
 ~~~
 
 ~~~java
-         ┌─ assertion method   ┌─ matcher
+         ┌─ assertion method   ┌─ node matcher
          │                     │
 FxAssert.verifyThat(".button", hasText("clicked!");
                     │
-                    └─ node query
+                    └─ target query
 ~~~
