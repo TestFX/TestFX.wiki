@@ -49,7 +49,7 @@ testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b20")
 - process (temporal)
 
 ~~~java
-class ClickApplication extends Application {
+public class ClickApplication extends Application {
     // main entry point.
     public static void main(String[] args) {
         Application.launch(ClickApplication.class);
@@ -58,10 +58,9 @@ class ClickApplication extends Application {
     // application life-cycle.
     @Override public void start(Stage stage) {
         Parent sceneRoot = new ClickPane();
-        Scene scene = new Scene(sceneRoot, 100, 100));
+        Scene scene = new Scene(sceneRoot, 100, 100);
         stage.setScene(scene);
         stage.show();
-        new ClickApplication().start(stage);
     }
 
     // scene object.
@@ -88,6 +87,7 @@ public class ApplicationTestTest extends ApplicationTest {
     public void start(Stage stage) {
         stage.setScene(new Scene(new ClickApplication.ClickPane(), 100, 100));
         stage.show();
+        new ClickApplication().start(stage);
     }
 
 //    @Override
