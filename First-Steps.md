@@ -132,6 +132,18 @@ FxToolkit.setupApplication(ClickApplication.class);
                            └─ application
 ~~~
 
+~~~
+FxToolkit.setupApplication(FooApplication)
+FxToolkit.setupStage()
+FxToolkit.setupScene()
+FxToolkit.setupSceneRoot()
+FxToolkit.setupSceneObject()
+~~~
+
+
+Underlying implementations: `ToolkitService`, `ToolkitServiceImpl`.
+Convenience implementation: inheritance `ApplicationTest`, composition `ApplicationRule`.
+
 ~~~java
               ┌─ robot method
               │
@@ -149,6 +161,35 @@ new FxRobot().clickOn(".button");
                         │                  │                    │    
                         ├─ query()         └─ query()           └─ query()
                         └─ queryAll()
+~~~
+
+~~~
+interact()
+interrupt()
+sleep()
+press(MouseButton)
+release(MouseButton)
+scroll()
+
+moveTo(target), moveBy(target)
+clickOn(target), rightClickOn(target), doubleClickOn(target)
+drag(target), dropTo(target), dropBy(target)
+
+press(KeyCode)
+release(KeyCode)
+
+push()
+type()
+write()
+~~~
+
+Underlying implementations: ....
+Convenience implementation: ApplicationTest
+~~~
+window(target)
+lookup(target).query(), queryAll()
+bounds(target).query()
+point(target).query()
 ~~~
 
 ~~~java
