@@ -1,3 +1,9 @@
 > [Wiki](Home) ▸ [[Documentation]] ▸ **Assertions and Matchers**
 
-_Note: This page is currently a stub._
+~~~java
+         ┌─ assertion method   ┌─ node matcher
+         │                     │
+FxAssert.verifyThat(".button", hasText("clicked!");
+                    │
+                    └─ target query
+~~~
