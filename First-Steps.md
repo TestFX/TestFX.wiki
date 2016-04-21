@@ -2,7 +2,7 @@
 
 ## Goals
 
-- Integrate TestFX into a JavaFX project.
+- Provide TestFX classes in a JavaFX project.
 - Write a simple JavaFX application class.
 - Write a simple TestFX application test class.
 
@@ -10,7 +10,7 @@
 
 ### Artifacts
 
-TestFX consists of modules (see next section) which are published in form of artifact files.
+TestFX consists of modules (see next section) which are published in form of artifact files. These artifacts can be used by a project.
 
 ~~~
               Gradle ─┐  ┌─ Maven    Central ─┐  ┌─ jCenter    jar ─┐  ┌─ sources
@@ -23,15 +23,10 @@ TestFX consists of modules (see next section) which are published in form of art
 ~~~
 > Figure 1: General overview of a project that uses artifacts.
 
-- 
- 
-
-- integration method: TestFX can be integrated in two ways into a JavaFX project.
-- Automatic: A build tool with artifact management like Gradle or Maven can be used.
-- Manual: The jar files can be downloaded manually and put into a IDE project or Ant build script.
-
-- artifact hoster (bintray, bintray jcenter, sonatype central)
-
+- **Project:** A new or existing project.
+- **Build system:** The build system used by the project. The Java compiler gathers information which artifact files are used from it.
+- **Artifact hoster:** Hosts the artifact files which can be automatically (e.g. via Gradle or Maven) or manually downloaded. TestFX is deployed to Sonatype's Maven Central, Bintray, Bintray's jCenter, and to the GitHub release page of the project.
+- **Artifact:** The classes for the Java compile process are provided in `jar` artifact files. Additionally for TestFX a `sources.jar` and `javadoc.jar` is provided (e.g. to use it in an IDE). 
 
 ### Modules
 
