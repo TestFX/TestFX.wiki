@@ -134,6 +134,17 @@ new FxRobot().clickOn(".button");
                       └─ node query
 ~~~
 
+
+
+~~~
+╔══════════════╗      ╔═══════════╗      ╔═════════════╗      ╔════════════╗
+║ List<Window> ║╌╌╌╌╌╌║ NodeQuery ║╌╌╌╌╌╌║ BoundsQuery ║╌╌╌╌╌╌║ PointQuery ║
+╚══════════════╝      ╚═══════════╝      ╚═════════════╝      ╚════════════╝
+                        │                  │                    │    
+                        ├─ query()         └─ query()           └─ query()
+                        └─ queryAll()
+~~~
+
 ~~~java
          ┌─ assertion method   ┌─ matcher
          │                     │
