@@ -19,8 +19,8 @@ These pages aim to tell you all you need to know to be productive with TestFX. T
 -----
 
  * [Getting Started](Getting-Started)
- * [Mouse control](Mouse_Control)
- * [Keyboard control](Keyboard_Control)
+ * [Mouse control](Mouse-Control)
+ * [Keyboard control](Keyboard-Control)
  * [Assertions](Assertions)
  * [Waiting](Waiting)
  * Specific controls
