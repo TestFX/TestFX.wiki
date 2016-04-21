@@ -25,5 +25,39 @@ FxToolkit.setupSceneObject()
 ~~~
 
 
+~~~java
+public static void main() {
+    FxToolkit.registerPrimaryStage();
+    FxToolkit.setupApplication(ClickApplication.class);
+}
+~~~
+
+~~~java
+@Before public void setup() {
+    FxToolkit.registerPrimaryStage();
+    FxToolkit.setupApplication(ClickApplication.class);
+}
+
+@After public void cleanup() {}
+
+@Test public void test_one() {}
+@Test public void test_one() {}
+~~~
+
+~~~java
+public class ClickApplicationTest extends ApplicationTest {
+    @Before public void start(Stage stage) {
+        new ClickApplication().start(stage);
+    }
+
+    @Override public void stop() {}
+
+    @Test public void test_one() {}
+    @Test public void test_one() {}
+}
+~~~
+
+
+Public API: `FxToolkit`.
 Underlying implementations: `ToolkitService`, `ToolkitServiceImpl`.
 Convenience implementation: inheritance `ApplicationTest`, composition `ApplicationRule`.
