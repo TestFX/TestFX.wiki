@@ -6,7 +6,9 @@
 - Write a simple JavaFX application class.
 - Write a simple TestFX application test class.
 
-## Dependencies
+## Integration
+
+### Artifacts
 
 ~~~
               gradle ─┐  ┌─ maven    central ─┐  ┌─ jcenter          ┌─ jar
@@ -24,6 +26,8 @@
 - integration method: TestFX can be integrated in two ways into a JavaFX project.
 - Automatic: A build tool with artifact management like Gradle or Maven can be used.
 - Manual: The jar files can be downloaded manually and put into a IDE project or Ant build script.
+
+### Modules
 
 ~~~groovy
 testCompile(group: "org.testfx", name: "testfx-core", version: "4.0.4-alpha")
