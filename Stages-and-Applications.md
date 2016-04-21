@@ -50,7 +50,7 @@ public class ClickApplicationTest {
 
 ~~~java
 public class ClickApplicationTest extends ApplicationTest {
-    @Before public void start(Stage stage) {
+    @Before public void start(Stage stage) throws Exception {
         new ClickApplication().start(stage);
     }
 
