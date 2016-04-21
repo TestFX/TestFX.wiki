@@ -6,7 +6,7 @@
 - Write a simple JavaFX application class.
 - Write a simple TestFX application test class.
 
-## Integration
+## Project Integration
 
 ### Artifacts
 
@@ -30,11 +30,14 @@ TestFX consists of modules (see next section) which are published in form of art
 
 ### Modules
 
+TestFX consists of a core module and several other modules that provide additional functionality. 
+
 ~~~groovy
 testCompile(group: "org.testfx", name: "testfx-core", version: "4.0.4-alpha")
 testCompile(group: "org.testfx", name: "testfx-junit", version: "4.0.4-alpha")
-testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b20")
+testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b26")
 ~~~
+> Figure 2: Excerpt build file for Gradle (`build.gradle`)
 
 - Module structure (testfx-core, testfx-junit)
 - Package structure (org.testfx.api, org.testfx.framework.junit)
