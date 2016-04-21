@@ -9,13 +9,13 @@
 ## Dependencies
 
 ~~~
-              gradle ─┐  ┌─ maven    central ─┐  ┌─ jcenter          ┌─ jar
-                      │  │                    │  │                   │
+              gradle ─┐  ┌─ maven    central ─┐  ┌─ jcenter         ┌─ jar
+                      │  │                    │  │                  │
 ╔═════════╗      ╔══════════════╗      ╔═════════════════╗      ╔══════════╗
 ║ project ║╌╌╌╌╌╌║ build system ║╌╌╌╌╌╌║ artifact hoster ║╌╌╌╌╌╌║ artifact ║
 ╚═════════╝      ╚══════════════╝      ╚═════════════════╝      ╚══════════╝
-                      │  │                    │  │                  │  │    
-                 ant ─┘  └─ ide      bintray ─┘  └─ github     src ─┘  └─ doc
+                      │  │                    │  │                 │  │    
+                 ant ─┘  └─ ide      bintray ─┘  └─ github    src ─┘  └─ javadoc
 ~~~
 > Figure 1: Add artifacts to a project.
 
