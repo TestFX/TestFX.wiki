@@ -10,16 +10,21 @@
 
 ### Artifacts
 
+TestFX consists of modules (see next section) which are published in form of artifact files.
+
 ~~~
-              gradle ─┐  ┌─ maven    central ─┐  ┌─ jcenter          ┌─ jar
-                      │  │                    │  │                   │
+              Gradle ─┐  ┌─ Maven    Central ─┐  ┌─ jCenter    jar ─┐  ┌─ sources
+                      │  │                    │  │                  │  │
 ╔═════════╗      ╔══════════════╗      ╔═════════════════╗      ╔══════════╗
-║ project ║╌╌╌╌╌╌║ build system ║╌╌╌╌╌╌║ artifact hoster ║╌╌╌╌╌╌║ artifact ║
+║ Project ║╌╌╌╌╌╌║ Build system ║╌╌╌╌╌╌║ Artifact hoster ║╌╌╌╌╌╌║ Artifact ║
 ╚═════════╝      ╚══════════════╝      ╚═════════════════╝      ╚══════════╝
-                      │  │                    │  │                  │  │    
-                 ant ─┘  └─ ide      bintray ─┘  └─ github     src ─┘  └─ javadoc
+                      │  │                    │  │                     │    
+                 Ant ─┘  └─ IDE      Bintray ─┘  └─ GitHub             └─ javadoc
 ~~~
-> Figure 1: Add artifacts to a project.
+> Figure 1: General overview of a project that uses artifacts.
+
+- 
+ 
 
 - integration method: TestFX can be integrated in two ways into a JavaFX project.
 - Automatic: A build tool with artifact management like Gradle or Maven can be used.
