@@ -73,3 +73,53 @@ release(MouseButton.LEFT)
 ~~~
 
 ## Keyboard Robots
+
+
+
+~~~java
+              ┌─ robot method
+              │
+new FxRobot().clickOn(".button");
+                      │
+                      └─ target query
+~~~
+
+
+
+~~~
+╔══════════════╗      ╔═══════════╗      ╔═════════════╗      ╔════════════╗
+║ List<Window> ║╌╌╌╌╌╌║ NodeQuery ║╌╌╌╌╌╌║ BoundsQuery ║╌╌╌╌╌╌║ PointQuery ║
+╚══════════════╝      ╚═══════════╝      ╚═════════════╝      ╚════════════╝
+                        │                  │                    │    
+                        ├─ query()         └─ query()           └─ query()
+                        └─ queryAll()
+~~~
+
+~~~
+interact()
+interrupt()
+sleep()
+press(MouseButton)
+release(MouseButton)
+scroll()
+
+moveTo(target), moveBy(target)
+clickOn(target), rightClickOn(target), doubleClickOn(target)
+drag(target), dropTo(target), dropBy(target)
+
+press(KeyCode)
+release(KeyCode)
+
+push()
+type()
+write()
+~~~
+
+Underlying implementations: ....
+Convenience implementation: ApplicationTest
+~~~
+window(target)
+lookup(target).query(), queryAll()
+bounds(target).query()
+point(target).query()
+~~~
