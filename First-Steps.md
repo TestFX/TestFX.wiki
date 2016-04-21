@@ -40,7 +40,7 @@ testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b20")
 - Package structure (org.testfx.api, org.testfx.framework.junit)
 
 - `org.testfx.api`: god classes, static methods, global state.
-- `org.testfx.*`: interface, implementation, global properties.
+- `org.testfx.*`: interface, implementation, system properties.
 
 ## Simple JavaFX application
 
