@@ -38,10 +38,9 @@ testCompile(group: "org.testfx", name: "testfx-junit", version: "4.1.0-beta")
 ~~~
 > Figure 2: Excerpt build file for Gradle (`build.gradle`)
 
+The **core module** `testfx-core` is mandatory. It contains public API classes under the package `org.testfx.api` which cover all essentials needed to test JavaFX. 
 
-
-- Module structure (testfx-core, testfx-junit)
-- Package structure (org.testfx.api, org.testfx.framework.junit)
+**Framework modules** like `testfx-junit` provide convenience classes to test JavaFX using a specific framework, JUnit in this case under the package `org.testfx.framework.junit`.
 
 ~~~groovy
 testCompile(group: "org.testfx", name: "openjfx-monocle", version: "8u20-b26")
