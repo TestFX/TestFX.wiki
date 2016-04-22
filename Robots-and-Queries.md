@@ -6,15 +6,65 @@ _On the [previous page](Applications-and-Stages) we discovered how to let the te
 
 _On this page we will see how to query these nodes and simulate mouse and keyboard interactions on them._
 
+~~~java
+              ┌─ robot method
+              │
+new FxRobot().clickOn(".button");
+                      │
+                      └─ target query
+~~~
+
+
+
+~~~
+╔══════════════╗      ╔═══════════╗      ╔═════════════╗      ╔════════════╗
+║ List<Window> ║╌╌╌╌╌╌║ NodeQuery ║╌╌╌╌╌╌║ BoundsQuery ║╌╌╌╌╌╌║ PointQuery ║
+╚══════════════╝      ╚═══════════╝      ╚═════════════╝      ╚════════════╝
+                        │                  │                    │
+                        ├─ query()         └─ query()           └─ query()
+                        └─ queryAll()
+~~~
+
+~~~
+interact()
+interrupt()
+sleep()
+press(MouseButton)
+release(MouseButton)
+scroll()
+
+moveTo(target), moveBy(target)
+clickOn(target), rightClickOn(target), doubleClickOn(target)
+drag(target), dropTo(target), dropBy(target)
+
+press(KeyCode)
+release(KeyCode)
+
+push()
+type()
+write()
+~~~
+
+Underlying implementations: ....
+Convenience implementation: ApplicationTest
+~~~
+window(target)
+lookup(target).query(), queryAll()
+bounds(target).query()
+point(target).query()
+~~~
+
 ## Robots
 
 > **Definition:** A robot is a collection of robot methods for a certain class of user interactions.
 
-There are different types of robots: 
+There are different types of robots:
+
+TODO: "waitUntil()"
 
 - Basic interaction and timing robots: `interact()`, `interrupt()`, `sleep()`, `waitUntil()`.
 - Keyboard interaction robots: `press()`, `release()`, `push()`, `type()`, `write()`.
-- Mouse interaction robots: `press()`, `release()`, `scroll()`, 
+- Mouse interaction robots: `press()`, `release()`, `scroll()`,
 - Mouse interaction robots that involve movement: `moveTo()`, `clickOn()`, `drag()` `dropTo()`.
 
 ## Queries
@@ -76,50 +126,3 @@ release(MouseButton.LEFT)
 
 
 
-~~~java
-              ┌─ robot method
-              │
-new FxRobot().clickOn(".button");
-                      │
-                      └─ target query
-~~~
-
-
-
-~~~
-╔══════════════╗      ╔═══════════╗      ╔═════════════╗      ╔════════════╗
-║ List<Window> ║╌╌╌╌╌╌║ NodeQuery ║╌╌╌╌╌╌║ BoundsQuery ║╌╌╌╌╌╌║ PointQuery ║
-╚══════════════╝      ╚═══════════╝      ╚═════════════╝      ╚════════════╝
-                        │                  │                    │    
-                        ├─ query()         └─ query()           └─ query()
-                        └─ queryAll()
-~~~
-
-~~~
-interact()
-interrupt()
-sleep()
-press(MouseButton)
-release(MouseButton)
-scroll()
-
-moveTo(target), moveBy(target)
-clickOn(target), rightClickOn(target), doubleClickOn(target)
-drag(target), dropTo(target), dropBy(target)
-
-press(KeyCode)
-release(KeyCode)
-
-push()
-type()
-write()
-~~~
-
-Underlying implementations: ....
-Convenience implementation: ApplicationTest
-~~~
-window(target)
-lookup(target).query(), queryAll()
-bounds(target).query()
-point(target).query()
-~~~

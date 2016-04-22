@@ -5,7 +5,9 @@ _In [“First Steps”](First-Steps) we discovered how to add TestFX to an exist
 _On this page we will see how to setup your `Application` or individual `Stage`s and use them in tests._
 
 
-
+- Public API: `FxToolkit`.
+- Internal API: `ToolkitService`, `ToolkitServiceImpl`.
+- Test Runner: inheritance `ApplicationTest`, composition `ApplicationRule`.
 
 ~~~java
           ┌─ primary stage
@@ -17,13 +19,25 @@ FxToolkit.setupApplication(ClickApplication.class);
 ~~~
 
 ~~~
-FxToolkit.setupApplication(FooApplication)
-FxToolkit.setupStage()
-FxToolkit.setupScene()
-FxToolkit.setupSceneRoot()
-FxToolkit.setupSceneObject()
+FxToolkit.setupApplication(ClickApplication.class);
+FxToolkit.setupApplication(() -> new ClickApplication());
+FxToolkit.cleanupApplication(clickApplication);
+
+FxToolkit.setupStage(stage -> stage.setScene(...));
+FxToolkit.setupScene(() -> new Scene(...));
+FxToolkit.setupSceneRoot(() -> new ClickApplication.ClickPane());
+FxToolkit.setupSceneObject(() -> new Button(...));
+
+FxToolkit.showStage();
+FxToolkit.hideStage();
+FxToolkit.cleanupStages();
 ~~~
 
+
+
+## Discussion.
+
+General approach integration and unit testing.
 
 ~~~java
 public class ClickApplicationTest {
@@ -48,9 +62,10 @@ public class ClickApplicationTest {
 }
 ~~~
 
+// using class inheritance.
 ~~~java
 public class ClickApplicationTest extends ApplicationTest {
-    @Before public void start(Stage stage) throws Exception {
+    @Override public void start(Stage stage) throws Exception {
         new ClickApplication().start(stage);
     }
 
@@ -61,7 +76,16 @@ public class ClickApplicationTest extends ApplicationTest {
 }
 ~~~
 
+// using object composition.
+~~~java
+public class ClickApplicationTest {
+    @Rule public ApplicationRule robot = new ApplicationRule(() -> {
+        return new ClickApplication();
+    });
 
-Public API: `FxToolkit`.
-Underlying implementations: `ToolkitService`, `ToolkitServiceImpl`.
-Convenience implementation: inheritance `ApplicationTest`, composition `ApplicationRule`.
+    @Test public void test_one() {}
+    @Test public void test_one() {}
+}
+~~~
+
+Advances use-cases.
