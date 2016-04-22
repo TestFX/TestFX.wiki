@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Documentation]] ▸ **First Steps**
+> [Wiki](Home) ▸ [[Documentation]] ▸ **Getting Started with TestFX**
 
 ## Goals
 
@@ -10,23 +10,25 @@
 
 ### Artifacts
 
-TestFX consists of modules (see next section) which are published in form of artifact files. These artifacts have a unique identifier (i.e. a group, name and version), and can be used by a project.
+TestFX consists of modules (see next section) which are published in form of artifact files. These artifacts have unique identifiers (i.e. a group, name and version), and can be used by a project.
 
 ~~~
-              Gradle ─┐  ┌─ Maven    Central ─┐  ┌─ jCenter    jar ─┐  ┌─ sources
-                      │  │                    │  │                  │  │
-╔═════════╗      ╔══════════════╗      ╔═════════════════╗      ╔══════════╗
-║ Project ║╌╌╌╌╌╌║ Build system ║╌╌╌╌╌╌║ Artifact hoster ║╌╌╌╌╌╌║ Artifact ║
-╚═════════╝      ╚══════════════╝      ╚═════════════════╝      ╚══════════╝
-                      │  │                    │  │                     │
-                 Ant ─┘  └─ IDE      Bintray ─┘  └─ GitHub             └─ javadoc
+              Gradle ─┐  ┌─ Maven    Maven  ─┐  ┌─ jCenter    jar ─┐  ┌─ sources
+                      │  │          Central  │  │                  │  │
+╔═════════╗      ╔════════════╗      ╔═════════════════╗      ╔══════════╗
+║ Project ║╌╌╌╌╌╌║ Build tool ║╌╌╌╌╌╌║ Artifact hoster ║╌╌╌╌╌╌║ Artifact ║
+╚═════════╝      ╚════════════╝      ╚═════════════════╝      ╚══════════╝
+                      │  │                   │  │                     │
+                 Ant ─┘  └─ IDE     Bintray ─┘  └─ GitHub             └─ javadoc
 ~~~
 > Figure 1: General overview of a project that uses artifacts.
 
 - **Project:** A new or existing project.
-- **Build system:** The build system used by the project. The Java compiler gathers information which artifact files are used from it.
-- **Artifact hoster:** Hosts the artifact files which can be automatically (e.g. via Gradle or Maven) or manually downloaded. TestFX is deployed to Sonatype's Maven Central, Bintray, Bintray's jCenter, and to the GitHub release page of the project.
+- **Build tool:** Is used by the project. The Java compiler gathers information which artifact files are used from it.
+- **Artifact hoster:** Hosts the artifact files which can be automatically (e.g. via Gradle or Maven) or manually downloaded. 
 - **Artifact:** The classes for the Java compile process are provided in `jar` artifact files. Additionally for TestFX a `sources.jar` and `javadoc.jar` is provided (e.g. to use it in an IDE).
+
+TestFX is deployed to Sonatype's Maven Central, Bintray, Bintray's jCenter, and to the GitHub release page of the project.
 
 ### Modules
 
