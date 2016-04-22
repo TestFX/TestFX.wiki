@@ -13,13 +13,13 @@
 TestFX consists of modules (see next section) which are published in form of artifact files. These artifacts have unique identifiers (i.e. a group, name and version), and can be used by a project.
 
 ~~~
-              Gradle ─┐  ┌─ Maven    Maven  ─┐  ┌─ jCenter    jar ─┐  ┌─ sources
-                      │  │          Central  │  │                  │  │
+              Gradle ─┐  ┌─ Maven    Maven  ─┐  ┌─ jCenter   jar ─┐  ┌─ sources
+                      │  │          Central  │  │                 │  │
 ╔═════════╗      ╔════════════╗      ╔═════════════════╗      ╔══════════╗
 ║ Project ║╌╌╌╌╌╌║ Build tool ║╌╌╌╌╌╌║ Artifact hoster ║╌╌╌╌╌╌║ Artifact ║
 ╚═════════╝      ╚════════════╝      ╚═════════════════╝      ╚══════════╝
-                      │  │                   │  │                     │
-                 Ant ─┘  └─ IDE     Bintray ─┘  └─ GitHub             └─ javadoc
+                      │  │                   │  │                    │
+                 Ant ─┘  └─ IDE     Bintray ─┘  └─ GitHub            └─ javadoc
 ~~~
 > Figure 1: General overview of a project that uses artifacts.
 
