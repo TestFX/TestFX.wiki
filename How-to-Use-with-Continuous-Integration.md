@@ -38,3 +38,11 @@ if (project.hasProperty('headless') ? project.headless : false) {
     }
 }
 ```
+
+### Debug issues with xvfb/headless mode
+There are some usefull options for the JavaVM, that will help debug problems while setting up your ci:
+* `-Dprism.verbose=true` - Shows the initialization of the Prism pipeline. You will see missing libraries or other problems during atart up.
+* `-Dquantum.verbose=true` - Renderer info
+* `-Djavafx.verbose=true` - Dirty scenes, layout
+
+Additionally there are also the debug variants (instead of verbose).
