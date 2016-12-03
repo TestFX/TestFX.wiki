@@ -25,6 +25,7 @@ You can contribute changes by issuing a pull request. Pull requests will be revi
 - Run the full check suite with `gradle check`.
 - Follow code style conventions.
 - Add the license header to your files.
+- **Checkstyle Tip:** since the Checkstyle tests are excessive, if you use IntelliJ IDEA IDE, use the [checkstyle-idea plugin](https://github.com/jshiell/checkstyle-idea) and set up a profile of rules by selecting the checkstyle rules file `TestFX/gradle/checkstyle.xml`. Then you can run Checkstyle against the current file, or even the entire project.
 
 ## Commit Message Format
 
