@@ -1,4 +1,4 @@
-# Issuing a Release
+## Add a GPG key to Git(hub)
 
 First, make sure that your Github account has a GPG key associated with
 it. You can use a pre-existing key or make a new one specifically for
@@ -7,10 +7,12 @@ for generating and/or adding a GPG key to Github. Make sure to [tell
 git about your API key](https://help.github.com/articles/telling-git-about-your-gpg-key/)
 if you generated a new one.
 
+## Github API token
 Next generate a Github API token [here](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token).
 No scopes need to be checked.
 
-Next, execute the following commands in to your shell of choice replacing
+## Make the Release
+Next execute the following commands in to your shell of choice replacing
 ${GITHUB_TOKEN} with the Github API token you generated, and ${BINTRAY_USERNAME}}
 and ${BINTRAY_API_KEY} with your bintray username and API key respectively.
 
