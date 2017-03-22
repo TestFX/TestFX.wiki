@@ -22,10 +22,13 @@ of your TestFX fork, and that you have added the upstream
 TestFX repository as a remote named "upstream" (i.e.
 that you ran `git remote add upstream https://github.com/testfx/testfx`).
 
+Bump the version in `gradle.properties`, then:
+
 ```sh
 gem install github_changelog_generator
-git tag -s v4.0.5-alpha
 github_changelog_generator --token ${GITHUB_TOKEN} testfx/testfx --output CHANGES.md --no-issues --future-release v4.0.5-alpha
+git tag -s v4.0.5-alpha # write "v4.0.5-alpha" for tag message
+git commit -m "(release) TestFX 4.0.5-alpha"
 git push upstream v4.0.5-alpha
 ./gradlew bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY}
 ```
