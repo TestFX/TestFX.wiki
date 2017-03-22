@@ -27,8 +27,20 @@ Bump the version in `gradle.properties`, then:
 ```sh
 gem install github_changelog_generator
 github_changelog_generator --token ${GITHUB_TOKEN} testfx/testfx --output CHANGES.md --no-issues --future-release v4.0.5-alpha
-git tag -s v4.0.5-alpha # write "v4.0.5-alpha" for tag message
+git checkout -b v4.0.5-release
 git commit -m "(release) TestFX 4.0.5-alpha"
+git push origin v4.0.5-release
+```
+
+Now open a PR for the `v4.0.5-release` branch and if satisfied, merge it.
+
+Next:
+
+```sh
+git fetch upstream
+git rebase upstream/master
+git push origin --force
+git tag -s v4.0.5-alpha # write "v4.0.5-alpha" for tag message
 git push upstream v4.0.5-alpha
 ./gradlew bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY}
 ```
