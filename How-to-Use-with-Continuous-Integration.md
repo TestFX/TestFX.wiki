@@ -1,17 +1,19 @@
 Travis CI
 ---------
 
-To run TestFX as part of your Travis CI build (Linux Precise, Linux Trusty, and OSX environments):
+To run TestFX as part of your Travis CI build (Ubuntu Precise, Ubuntu Trusty, and macOS environments):
 
-1. Insure that your unit tests are triggered as part of your build script.
-2. Insure your `build.gradle` file includes the Monocle dependency for its tests: 
-<pre>
+1. Ensure that your unit tests are triggered as part of your build script.
+2. Ensure your `build.gradle` file includes the Monocle dependency for its tests: 
+
+```groovy
 dependencies {
     ...
     testCompile "org.testfx:openjfx-monocle:8u76-b04"
     ...
 }
-</pre>
+```
+
 3. Base your Travis configuration on the following files:
 
 `.travis.yml`
