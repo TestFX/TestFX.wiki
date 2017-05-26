@@ -1,3 +1,23 @@
-**TestFX** is a library for simple and clean testing of JavaFX applications and components. Features include a fluent and clean API, a flexible setup and cleanup of JavaFX test fixtures, simple robots to simulate user interactions and a rich collection of matchers to verify expected states.
+> [Wiki](Home) ▸ **Documentation**
 
-Please see the (in)complete [Documentation](Documentation) to get started.
+TestFX is a library for simple and clean testing of JavaFX applications and components. Features include a fluent and clean API, a flexible setup and cleanup of JavaFX test fixtures, simple robots to simulate user interactions and a rich collection of matchers to verify expected states.
+
+### Documentation
+
+These pages aim to tell you all you need to know to be productive with TestFX. The pages are structured so you can read them chronologically. Please [file issues](https://github.com/TestFX/TestFX/issues) if you spot errors or think something is missing.
+
+ - [Getting Started with TestFX](Getting-Started-with-TestFX) &mdash; Add TestFX to an existing project and run a simple click test.
+ - [Stages and Applications](Stages-and-Applications) &mdash; Use a test runner to setup Stages and launch Applications.
+ - [Robots and Queries](Robots-and-Queries) &mdash; Simulate user interaction of mouse and keyboard on queried Nodes.
+ - [Assertions and Matchers](Assertions-and-Matchers) &mdash; Verify expected states using a rich collection of matchers.
+
+### Continuous Integration
+
+ - [Travis CI](https://github.com/TestFX/TestFX/wiki/How-to-Use-with-Continuous-Integration) &mdash; Run TestFX tests as part of your Travis CI build.
+-----
+
+**Glossary:**
+
+ - **Node**: Components like labels, buttons, text fields, and table views. Containers like stack panes, and border panes.
+
+-----
