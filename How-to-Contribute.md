@@ -1,19 +1,18 @@
 ## How You Can Help
 
-- Join the mailing list ([20+ members](https://groups.google.com/d/forum/testfx-discuss))
+- Report issues ([10+ reporters](https://github.com/TestFX/TestFX/issues?state=open))
+- Submit a Pull Request (PR) ([20+ committers](https://github.com/TestFX/TestFX/graphs/contributors))
 - Contribute to Stack Overflow ([40+ questions](http://stackoverflow.com/search?q=testfx))
-- Report bugs ([10+ reporters](https://github.com/TestFX/TestFX/issues?state=open))
-- Patch the core ([15+ committers](https://github.com/TestFX/TestFX/graphs/contributors))
 
-## Pull Requests
+## Pull Requests (PRs)
 
 You can contribute changes by issuing a pull request. Pull requests will be reviewed, and we
-will give feedback we expect to see corrected before pulling.
+will give feedback we expect to see corrected before merging.
 
 **Git commits:**
 
 - Target the pull request to TestFX's `master` branch.
-- `git rebase` your local changes with the `master` branch. Resolve any conflicts.
+- `git rebase` your pull request when necessary to resolve any merge conflicts that may arise (as new commits are added to master after you have opened your pull request).
 - Focus your pull request on a single issue at a time. Remove unrelated changes.
 
 **Regression tests:**
