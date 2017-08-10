@@ -18,11 +18,11 @@ new FxRobot().clickOn(".button");
 
 ~~~
 ╔══════════════╗      ╔═══════════╗      ╔═════════════╗      ╔════════════╗
-║ List<Window> ║╌╌╌╌╌╌║ NodeQuery ║╌╌╌╌╌╌║ BoundsQuery ║╌╌╌╌╌╌║ PointQuery ║
+║ List<Window> ║------║ NodeQuery ║------║ BoundsQuery ║------║ PointQuery ║
 ╚══════════════╝      ╚═══════════╝      ╚═════════════╝      ╚════════════╝
-                        │                  │                    │
-                        ├─ query()         └─ query()           └─ query()
-                        └─ queryAll()
+                      │                  │                    │
+                      ├─ query()         └─ query()           └─ query()
+                      └─ queryAll()
 ~~~
 
 ~~~
