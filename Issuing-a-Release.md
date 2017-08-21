@@ -22,9 +22,8 @@ of your TestFX fork, and that you have added the upstream
 TestFX repository as a remote named "upstream" (i.e.
 that you ran `git remote add upstream https://github.com/testfx/testfx`).
 
-Bump the version in `gradle.properties`, then:
-
 ```sh
+# bump version in `gradle.properties`
 gem install github_changelog_generator
 github_changelog_generator --token ${GITHUB_TOKEN} testfx/testfx --output CHANGES.md --no-issues --future-release v4.0.5-alpha
 git checkout -b v4.0.5-release
