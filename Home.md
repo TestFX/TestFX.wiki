@@ -12,6 +12,10 @@ These pages aim to tell you all you need to know to be productive with TestFX. T
 ### Continuous Integration
 
  - [Travis CI](https://github.com/TestFX/TestFX/wiki/How-to-Use-with-Continuous-Integration) &mdash; Run TestFX tests as part of your Travis CI build.
+
+### TestFX Developers
+
+- [Issuing a Release](https://github.com/TestFX/TestFX/wiki/Issuing-a-Release)
 -----
 
 **Glossary:**
