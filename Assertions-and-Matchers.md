@@ -5,7 +5,7 @@ Signature.
 ~~~java
          ┌─ assertion method   ┌─ node matcher
          │                     │
-FxAssert.verifyThat(".button", hasText("clicked!");
+FxAssert.verifyThat(".button", hasText("clicked!"));
                     │
                     └─ target query
 ~~~
