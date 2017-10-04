@@ -39,7 +39,7 @@ Next:
 ```sh
 git fetch upstream
 git rebase upstream/master
-git push origin --force # To update your fork (optional)
+git push origin v4.0.5-alpha --force # To update your fork (optional)
 git tag -s v4.0.5-alpha # write "v4.0.5-alpha" for tag message
 git push upstream v4.0.5-alpha
 ./gradlew bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY}
