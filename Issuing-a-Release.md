@@ -43,4 +43,5 @@ git push origin v4.0.5-alpha --force # To update your fork (optional)
 git tag -s v4.0.5-alpha # write "v4.0.5-alpha" for tag message
 git push upstream v4.0.5-alpha
 ./gradlew bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY}
+./gradlew -Dorg.gradle.java.home=${PATH_TO_JDK9} -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY}
 ```
