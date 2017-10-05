@@ -43,6 +43,7 @@ git push origin v4.0.5-alpha --force # To update your fork (optional)
 git tag -s v4.0.5-alpha # write "v4.0.5-alpha" for tag message
 git push upstream v4.0.5-alpha
 ./gradlew bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY}
+# Now we still need to build and publish the Java 9 artifacts:
 ./gradlew :testfx-internal-java9:bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY} -Dorg.gradle.java.home=${PATH_TO_JDK9}
 # Use -Dorg.gradle.java.home="%ProgramFiles%\Java\jdk-9" on Windows (and make sure to use cmd.exe not powershell).
 ```
