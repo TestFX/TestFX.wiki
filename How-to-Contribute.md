@@ -12,13 +12,13 @@ will give feedback we expect to see corrected before merging.
 **Git commits:**
 
 - Target the pull request to TestFX's `master` branch.
-- `git rebase` your pull request when necessary to resolve any merge conflicts that may arise (as new commits are added to master after you have opened your pull request).
+- `git rebase` your pull request when necessary to resolve any merge conflicts that may arise (if new commits are added to master after you have opened your pull request).
 - Focus your pull request on a single issue at a time. Remove unrelated changes.
 
-**Regression tests:**
+**Unit tests:**
 
 - Run the full test suite with `./gradlew test`.
-- Include regression tests for your code.
+- Include unit tests for your code if applicable.
 
 **Code style:**
 
@@ -29,8 +29,6 @@ plugin you can create a profile that uses our rules by selecting the `gradle/che
 file. You can then use the plugin to check the current file or the entire project if your
 commits span multiple files.
 - Run the full check suite with `./gradlew check`.
-- Add the license header to your files.
-
 
 ## Commit Message Format
 
