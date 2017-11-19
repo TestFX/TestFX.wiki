@@ -10,7 +10,7 @@
 
 ### Artifacts
 
-TestFX consists of modules (see next section) which are published in form of artifact files. These artifacts have unique identifiers (i.e. a group, name and version), and can be used by a project.
+TestFX consists of modules (see next section) which are published in the form of artifact files. These artifacts have unique identifiers (i.e. a group, name and version), and can be used by a project.
 
 ~~~
               Gradle ─┐  ┌─ Maven    Maven  ─┐  ┌─ jCenter   jar ─┐  ┌─ sources
@@ -24,7 +24,7 @@ TestFX consists of modules (see next section) which are published in form of art
 > Figure 1: General overview of a project that uses artifacts.
 
 - **Project:** A new or existing project.
-- **Build tool:** Is used by the project. The Java compiler gathers information which artifact files are used from it.
+- **Build tool:** Is used by the project. The Java compiler gathers information on which artifact files are used from it.
 - **Artifact hoster:** Hosts the artifact files which can be automatically (e.g. via Gradle or Maven) or manually downloaded. 
 - **Artifact:** The classes for the Java compile process are provided in `jar` artifact files. Additionally for TestFX a `sources.jar` and `javadoc.jar` is provided (e.g. to use it in an IDE).
 
@@ -34,16 +34,17 @@ TestFX is deployed to Sonatype's Maven Central, Bintray, Bintray's jCenter, and 
 
 TestFX is organized in modules, that consist of a core module and several other modules that provide additional functionality.
 
-~~~groovy
+```gradle
 // provides org.testfx.api, org.testfx.matcher to the test source set.
-testCompile(group: "org.testfx", name: "testfx-core", version: "4.1.0-beta")
+testCompile(group: "org.testfx", name: "testfx-core", version: "4.0.8-alpha")
 
 // provides org.testfx.framework.junit to the test source set.
-testCompile(group: "org.testfx", name: "testfx-junit", version: "4.1.0-beta")
-~~~
+testCompile(group: "org.testfx", name: "testfx-junit", version: "4.0.8-alpha")
+```
+
 > Figure 2: Excerpt build file for Gradle (`build.gradle`)
 
-The **core module** `testfx-core` is mandatory. It contains public API classes under the package `org.testfx.api` which cover all essentials needed to test JavaFX. The core module itself depends on the Hamcrest API and Google Guava artifacts.
+The **core module** `testfx-core` is mandatory. It contains public API classes under the package `org.testfx.api` which cover all essentials needed to test JavaFX applications. The core module itself depends on the Hamcrest API (hamcrest-core).
 
 **Framework modules** provide support classes to test JavaFX using a specific test runner and framework. The module `testfx-junit`, for instance, provides support for JUnit under the package `org.testfx.framework.junit`. This module itself also depends on the JUnit artifact.
 
@@ -51,7 +52,7 @@ The **core module** `testfx-core` is mandatory. It contains public API classes u
 
 Very simple and contrived example.
 
-~~~java
+```java
 public class ClickApplication extends Application {
     // application for acceptance tests.
     @Override public void start(Stage stage) {
@@ -71,13 +72,13 @@ public class ClickApplication extends Application {
         }
     }
 }
-~~~
+```
 
 - reference to `ClickApplication`.
 
 ## Simple TestFX application test
 
-~~~java
+```java
 public class ClickApplicationTest extends ApplicationTest {
     @Override public void start(Stage stage) {
         Parent sceneRoot = new ClickApplication.ClickPane();
@@ -99,14 +100,14 @@ public class ClickApplicationTest extends ApplicationTest {
         verifyThat(".button", hasText("clicked!"));
     }
 }
-~~~
+```
 
 ### Discussion
 
 - user interface hierarchy (spatial)
 - code structure (spatial)
 
-~~~java
+```java
 public class ClickApplication extends Application {
     // main entry point.
     public static void main(String[] args) {
@@ -120,9 +121,9 @@ public class ClickApplication extends Application {
 
     @Override public void stop() {}
 }
-~~~
+```
 
-~~~java
+```java
 // main entry point.
 @RunWith(JUnit4.class)
 public class ClickApplicationTest extends ApplicationTest {
@@ -133,12 +134,12 @@ public class ClickApplicationTest extends ApplicationTest {
 
     @Override public void stop() {}
 }
-~~~
+```
 
 - process (temporal)
 - transformation (metamorphosis)
 
-~~~java
+```java
 public class ClickApplicationTest extends ApplicationTest {
     @Override public void start(Stage stage) {
         Parent sceneRoot = new ClickApplication.ClickPane();
@@ -151,5 +152,4 @@ public class ClickApplicationTest extends ApplicationTest {
 
     @Test public void should_click_on_button() { }
 }
-~~~
-
+```
