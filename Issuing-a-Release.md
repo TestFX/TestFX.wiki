@@ -47,3 +47,8 @@ git push upstream v4.0.5-alpha
 ./gradlew :testfx-internal-java9:bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY} -Dorg.gradle.java.home=${PATH_TO_JDK9}
 # Use -Dorg.gradle.java.home="%ProgramFiles%\Java\jdk-9" on Windows (and make sure to use cmd.exe not powershell).
 ```
+
+## Sync with Maven Central
+
+Now the artifacts for each subproject need to be synced with Maven Central. This can be done
+by using the bintray.com UI but automating this process using the [bintray API](https://bintray.com/docs/api/#_sync_version_artifacts_to_maven_central) would be a nice-to-have.
