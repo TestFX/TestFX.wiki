@@ -46,22 +46,12 @@ git push upstream v4.0.5-alpha
 
 ## Uploading Artifacts to Bintray
 
-If `$JAVA_HOME` is set to Java 8:
-
 ```sh
-./gradlew bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY}
+./gradlew bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY} -Dorg.gradle.java.home=${PATH_TO_JDK8}
+# Use -Dorg.gradle.java.home="%ProgramFiles%\Java\jdk1.8.0_152" on Windows (and make sure to use cmd.exe not powershell).
 # Now we still need to build and publish the Java 9 artifact:
 ./gradlew :testfx-internal-java9:bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY} -Dorg.gradle.java.home=${PATH_TO_JDK9}
 # Use -Dorg.gradle.java.home="%ProgramFiles%\Java\jdk-9" on Windows (and make sure to use cmd.exe not powershell).
-```
-
-If `$JAVA_HOME` is set to Java 9:
-
-```sh
-./gradlew bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY}
-# Now we still need to build and publish the Java 8 artifact:
-./gradlew :testfx-internal-java8:bintray -PbintrayUsername=${BINTRAY_USERNAME} -PbintrayApiKey=${BINTRAY_API_KEY} -Dorg.gradle.java.home=${PATH_TO_JDK8}
-# Use -Dorg.gradle.java.home="%ProgramFiles%\Java\jdk1.8.0_152" on Windows (and make sure to use cmd.exe not powershell).
 ```
 
 ## Sync with Maven Central
