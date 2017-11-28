@@ -23,7 +23,7 @@ TestFX repository as a remote named "upstream" (i.e.
 that you ran `git remote add upstream https://github.com/testfx/testfx`).
 
 ```sh
-git checkout -b v4.0.5-alpha
+git checkout -b v4.0.5-release
 # bump version in `gradle.properties`
 gem install github_changelog_generator
 github_changelog_generator --token ${GITHUB_TOKEN} testfx/testfx --output CHANGES.md --no-issues --future-release v4.0.5-alpha
@@ -39,7 +39,7 @@ Next:
 ```sh
 git fetch upstream
 git rebase upstream/master
-git push origin v4.0.5-alpha --force # To update your fork (optional)
+git push origin v4.0.5-release--force # To update your fork (optional)
 git tag -s v4.0.5-alpha # write "v4.0.5-alpha" for tag message
 git push upstream v4.0.5-alpha
 ```
