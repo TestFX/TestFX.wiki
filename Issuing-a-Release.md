@@ -23,7 +23,7 @@ TestFX repository as a remote named "upstream" (i.e.
 that you ran `git remote add upstream https://github.com/testfx/testfx`).
 
 ```sh
-git checkout -b v4.0.5-release
+git checkout -b v4.0.5-alpha
 # bump version in `gradle.properties`
 gem install github_changelog_generator
 github_changelog_generator --token ${GITHUB_TOKEN} testfx/testfx --output CHANGES.md --no-issues --future-release v4.0.5-alpha
