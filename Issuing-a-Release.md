@@ -32,7 +32,7 @@ git commit -m "(release) TestFX 4.0.5-alpha"
 git push origin v4.0.5-release
 ```
 
-Now open a PR for the `v4.0.5-release` branch and if satisfied, merge it.
+Now open a PR for the `v4.0.5-alpha` branch and if satisfied, merge it.
 
 Next:
 
