@@ -4,7 +4,7 @@ TestFX is a library for simple and clean testing of JavaFX applications and comp
 
 These pages aim to tell you all you need to know to be productive with TestFX. The pages are structured so you can read them chronologically. Please [file issues](https://github.com/TestFX/TestFX/issues) if you spot errors or think something is missing.
 
- - [Getting Started with TestFX](Getting-Started-with-TestFX) &mdash; Add TestFX to an existing project and run a simple click test.
+ - [Getting Started with TestFX](Getting-Started) &mdash; Add TestFX to an existing project and run a simple click test.
  - [Stages and Applications](Stages-and-Applications) &mdash; Use a test runner to setup Stages and launch Applications.
  - [Robots and Queries](Robots-and-Queries) &mdash; Simulate user interaction of mouse and keyboard on queried Nodes.
  - [Assertions and Matchers](Assertions-and-Matchers) &mdash; Verify expected states using a rich collection of matchers.
