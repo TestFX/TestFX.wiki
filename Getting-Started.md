@@ -141,6 +141,11 @@ public class ClickApplicationTest extends ApplicationTest {
 
 ```java
 public class ClickApplicationTest extends ApplicationTest {
+    @BeforeEach
+    void setup() throws Exception {
+        ApplicationTest.launch(ClickApplication.class);
+    }
+
     @Override public void start(Stage stage) {
         Parent sceneRoot = new ClickApplication.ClickPane();
         Scene scene = new Scene(sceneRoot, 100, 100);
