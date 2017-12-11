@@ -46,7 +46,7 @@ testCompile(group: "org.testfx", name: "testfx-junit", version: "4.0.8-alpha")
 
 The **core module** `testfx-core` is mandatory. It contains public API classes under the package `org.testfx.api` which cover all essentials needed to test JavaFX applications. The core module itself depends on the Hamcrest API (hamcrest-core).
 
-**Framework modules** provide support classes to test JavaFX using a specific test runner and framework. The module `testfx-junit`, for instance, provides support for JUnit under the package `org.testfx.framework.junit`. This module itself also depends on the JUnit artifact.
+**Framework modules** provide support classes to test JavaFX using a specific test runner and framework. The module `testfx-junit`, for instance, provides support for JUnit 4 under the package `org.testfx.framework.junit`. This module itself also depends on the [JUnit 4 artifact](https://mvnrepository.com/artifact/junit/junit/4.12). There is also `testfx-junit5` which provides support for JUnit 5 under the package `org.testfx.framework.junit5`. The following example application is written for JUnit 4 only. [Here](https://github.com/TestFX/TestFX/blob/master/subprojects/testfx-junit5/src/test/java/org/testfx/framework/junit5/ApplicationRuleTest.java) is an example of a test with testfx-junit5.
 
 ## Simple JavaFX application
 
