@@ -32,7 +32,7 @@ TestFX is deployed to Sonatype's Maven Central, Bintray, Bintray's jCenter, and 
 
 ### Modules
 
-TestFX is organized in modules, that consist of a core module and several other modules that provide additional functionality.
+TestFX is organized in to modules that consist of a core module and several other modules that provide support for specific testing framework (JUnit 4, JUnit 5, and Spock).
 
 ```gradle
 testCompile(group: "org.testfx", name: "testfx-core", version: "4.0.8-alpha")
