@@ -35,11 +35,9 @@ TestFX is deployed to Sonatype's Maven Central, Bintray, Bintray's jCenter, and 
 TestFX is organized in modules, that consist of a core module and several other modules that provide additional functionality.
 
 ```gradle
-// provides core modules to the test source set
 testCompile(group: "org.testfx", name: "testfx-core", version: "4.0.8-alpha")
-
-// provides junit4 support to the test source set
 testCompile(group: "org.testfx", name: "testfx-junit", version: "4.0.8-alpha")
+testCompile(group: 'junit', name: 'junit', version: '4.12')
 ```
 
 > Figure 2: Excerpt build file for Gradle (`build.gradle`)
