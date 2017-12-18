@@ -40,7 +40,7 @@ Next:
 git fetch upstream
 git rebase upstream/master
 git push origin v4.0.5-release--force # To update your fork (optional)
-git tag -s v4.0.5-alpha # write "v4.0.5-alpha" for tag message
+git tag -s v4.0.5-alpha -m "v4.0.5-alpha"
 git push upstream v4.0.5-alpha
 ```
 
