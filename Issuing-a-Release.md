@@ -6,6 +6,8 @@ tagging TestFX releases. Here is a [good guide](https://help.github.com/articles
 for generating and/or adding a GPG key to Github. Make sure to [tell
 git about your API key](https://help.github.com/articles/telling-git-about-your-gpg-key/)
 if you created a new one specifically for TestFX releases.
+Here is a [good guide](https://help.github.com/articles/generating-a-gpg-key/)
+for generating a GPG key by Github..
 
 ## Github API token
 Next generate a Github API token [here](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token).
