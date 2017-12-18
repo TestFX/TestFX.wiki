@@ -21,6 +21,20 @@ for generating a GPG key by Github.
 Next generate a Github API token [here](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token).
 No scopes need to be checked.
 
+## Local Git Repository Setup
+
+Make sure that you have forked the TestFX git repository and that
+you have added the TestFX upstream repository as a remote. This
+can be accomplished via:
+
+```sh
+git remote add upstream https://github.com/testfx/testfx
+```
+
+This will create a remote named "upstream" that points to the
+upstream TestFX repository. You can name it anything you wish,
+the release script will find it automatically.
+
 ## Make the Release
 
 Run the `./scripts/release.sh` shell script from the root directory
