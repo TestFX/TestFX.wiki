@@ -19,67 +19,66 @@ You can download the source code either using the [`git` source code management 
 
 If you use the `git` command, clone the source code with:
 
-~~~bash
+```sh
 $ git clone https://github.com/TestFX/TestFX
 Cloning into 'TestFX'...
 ...
-~~~
+```
 
 And switch the working directory to `TestFX`:
 
-~~~bash
+```sh
 $ cd TestFX
-~~~
+```
 
 ### Build using Gradle
 
-You can build the source code either using the [`gradle` build tool](http://www.gradle.org/downloads) or directly via the `gradlew` wrapper command.
+You can build the source code either using the [`gradle` build tool](http://www.gradle.org/downloads) or directly via the `gradlew` wrapper command. It is recommended to use the gradle wrapper so that the supported gradle version is used automatically.
 
-The following commands compiles the code and copies the resources, checks the code style and license headers and runs unit and integration tests:
+The following command compiles the code and copies the resources, checks the code style and license headers and runs unit and integration tests:
 
-~~~bash
+```sh
 $ ./gradlew clean assemble check test
 ...
 BUILD SUCCESSFUL
-~~~~
+```
 
 ## Project binaries
 
 ### Assemble
 
-~~~bash
+```sh
 $ ./gradlew clean jar sourceJar javadocJar
 ...
 BUILD SUCCESSFUL
-~~~
+```
 
-~~~bash
+```sh
 $ ls subprojects/testfx-core/build/libs/
 testfx-core-4.0.0-SNAPSHOT.jar
 testfx-core-4.0.0-SNAPSHOT-javadoc.jar
 testfx-core-4.0.0-SNAPSHOT-sources.jar
-~~~~
+```
 
 ### Publish to the users local Maven repository
 
-~~~bash
+```sh
 $ ./gradlew publishToMavenLocal
 ...
 BUILD SUCCESSFUL
-~~~
-
-~~~bash
+```
+```sh
 $ ls ~/.m2/repository/org/testfx/testfx-core/4.0.0-SNAPSHOT/
 maven-metadata-local.xml
 testfx-core-4.0.0-SNAPSHOT.jar
 testfx-core-4.0.0-SNAPSHOT.pom
 testfx-core-4.0.0-SNAPSHOT-javadoc.jar
 testfx-core-4.0.0-SNAPSHOT-sources.jar
-~~~
+```
 
 ### Publish to a remote Maven repository
 
-~~~properties
+```properties
 // gradle.properties
 group = org.testfx
 version = 4.0.0-SNAPSHOT
@@ -87,19 +86,19 @@ version = 4.0.0-SNAPSHOT
 sonatypeUrl = https://oss.sonatype.org/content/repositories/snapshots
 sonatypeUsername = username
 sonatypePassword = password
-~~~
+```
 
-~~~bash
+```sh
 $ ./gradlew clean publish
 ...
 BUILD SUCCESSFUL
-~~~
+```
 
 https://oss.sonatype.org/content/repositories/snapshots/org/testfx/testfx-core/4.0.0-SNAPSHOT/
 
 Error when `sonatypeUrl`, `sonatypeUsername` or `sonatypePassword` is incorrect:
 
-~~~
+```sh
 $ ./gradlew clean publish
 ...
 * What went wrong:
@@ -107,14 +106,4 @@ Execution failed for task ':testfx-core:publishMavenJavaPublicationToMavenReposi
 > Failed to publish publication 'mavenJava' to repository 'maven'
 ...
 BUILD FAILED
-~~~
-
-Error when Java version is incorrect:
-
-~~~
-$ ./gradlew clean publish
-...
-* What went wrong:
-Execution failed for task ':testfx-core:compileJava'.
-> invalid source release: 1.8
-~~~
+```
