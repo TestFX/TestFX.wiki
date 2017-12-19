@@ -13,7 +13,7 @@ Asserting in TestFX supports Hamcrest Matchers as well as Lambda expressions (Ja
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
-| `verifyThat("People Age Table", containsRowAtIndex(1, "[alice, 30]"))` | Hamcrest [Matcher](Matchers) |
+| `verifyThat("Age Table", containsRowAtIndex(1, "[alice, 30]"))` | Hamcrest [Matcher](Matchers) |
 | `verifyThat(myNode, contains("#back-button" ))` | Hamcrest [Matcher](Matchers) |
 | `verifyThat(".dialog .button", (Button b) -> b.isDefaultButton())` |  Lambda expression         |
 
