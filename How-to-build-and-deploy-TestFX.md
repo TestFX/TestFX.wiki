@@ -1,5 +1,3 @@
-_This wiki page is work in progress._
-
 ## Overview
 
 TestFX uses the Gradle build system 
