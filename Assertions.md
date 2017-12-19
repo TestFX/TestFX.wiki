@@ -13,9 +13,9 @@ Asserting in TestFX supports Hamcrest Matchers as well as Lambda expressions (Ja
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
-| `verifyThat( "My folder", contains( 3, ".file" ) )` | Hamcrest [Matcher](Matchers) |
-| `verifyThat( myNode, contains( "#back-button" ) )` | Hamcrest [Matcher](Matchers) |
-| `verifyThat( ".dialog .button", (Button b) -> b.isDefaultButton() )` |  Lambda expression         |
+| `verifyThat("My folder", contains(3, ".file"))` | Hamcrest [Matcher](Matchers) |
+| `verifyThat(myNode, contains("#back-button" ))` | Hamcrest [Matcher](Matchers) |
+| `verifyThat(".dialog .button", (Button b) -> b.isDefaultButton())` |  Lambda expression         |
 
 The method `verifyThat` is identical to JUnit's `assertThat`, except that `verifyThat` documents a failed test with a screenshot.
 
