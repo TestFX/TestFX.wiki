@@ -9,7 +9,7 @@ FxAssert.verifyThat(".button", hasText("clicked!"));
 ```
 
 ## Assertions
-Asserting in TestFX supports Hamcrest Matchers as well as Lambda expressions (Java 8 only). Some handy Node matchers, such as `hasText(String)` are bundled with TestFX.
+Asserting in TestFX supports Hamcrest Matchers as well as Lambda expressions (Java 8 only). Matchers for many of the JavaFX Nodes and Controls are bundled with TestFX. See, for example, `ButtonMatchers`, `ComboBoxMatchers`, `TableViewMatchers`, `NodeMatchers`, etc.
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
