@@ -42,8 +42,7 @@ of your TestFX fork git repository. The script is interactive and will
 automate the release process. The last step of the release script is
 pushing a new tagged release commit to the TestFX repository.
 
-## CI Magic
-
+## Travis CI Auto-Deployment
 Travis CI will see that the new release commit has a version tag
 and will take care of uploading the release artifacts to Bintray
 and syncing them to Maven Central.
