@@ -1,4 +1,5 @@
-To run TestFX as part of your Travis CI build (Ubuntu Precise, Ubuntu Trusty, and macOS environments):
+To run TestFX tests as part of your Travis CI build on Ubuntu and/or macOS
+take the following steps:
 
 1. Ensure that your unit tests are triggered as part of your build script.
 2. If you wish to test in a headless environment your must add Monocle as a test dependency:
