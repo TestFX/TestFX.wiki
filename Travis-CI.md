@@ -1,6 +1,3 @@
-Travis CI
----------
-
 To run TestFX as part of your Travis CI build (Ubuntu Precise, Ubuntu Trusty, and macOS environments):
 
 1. Ensure that your unit tests are triggered as part of your build script.
