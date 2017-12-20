@@ -11,7 +11,7 @@ These pages aim to tell you all you need to know to be productive with TestFX. T
 
 ### Continuous Integration
 
- - [Travis CI](Continuous-Integration) &mdash; Run TestFX tests as part of your Travis CI build.
+ - [Travis CI](Travis-CI) &mdash; Run TestFX tests as part of your Travis CI build.
 
 ### TestFX Developers
 
