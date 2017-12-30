@@ -38,9 +38,9 @@ the release script will find it automatically.
 ## Make the Release
 
 Run the `./scripts/release.sh` shell script from the root directory
-of your TestFX fork git repository. The script is interactive and will
-automate the release process. The last step of the release script is
-pushing a new tagged release commit to the TestFX repository.
+of your local TestFX fork git repository. The script is interactive and will
+automate the release process. The result of the release script is
+pushing a new tagged release commit to the upstream TestFX repository.
 
 ## Travis CI Auto-Deployment
 Travis CI will see that the new release commit has a version tag
