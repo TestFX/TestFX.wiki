@@ -18,7 +18,7 @@ for generating a GPG key by Github.
 
 ## Create Github API Token
 
-Next generate a Github API token [here](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token).
+Next [generate a Github API token](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token).
 No scopes need to be checked.
 
 ## Local Git Repository Setup
