@@ -15,7 +15,7 @@ These pages aim to tell you all you need to know to be productive with TestFX. T
 
 ### TestFX Developers
 
-- [Issuing a Release](Issuing-a-Release)
+- [Issuing a Release](Issuing-a-Release) &mdash; How to issue a new release of TestFX.
 -----
 
 **Glossary:**
