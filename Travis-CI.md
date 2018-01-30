@@ -53,15 +53,12 @@ addons:
       - oracle-java8-installer
 
 before_install:
-  - if [[ "${TRAVIS_OS_NAME}" == osx ]]; then
-  -   brew update
-  -   brew cask reinstall caskroom/versions/java8
-  - fi
+  - if [[ "${TRAVIS_OS_NAME}" == linux ]]; then export DISPLAY=:99.0; sh -e /etc/init.d/xvfb start; fi
 
 install: true
 
 before_script:
-  - if [[ "${TRAVIS_OS_NAME}" == linux ]]; then export DISPLAY=:99.0; sh -e /etc/init.d/xvfb start; fi
+  - if [[ "${TRAVIS_OS_NAME}" == osx ]]; then brew update; brew cask reinstall caskroom/versions/java8; fi
 
 script:
   - ./gradlew check
