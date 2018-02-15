@@ -9,6 +9,9 @@ These pages aim to tell you all you need to know to be productive with TestFX. T
  - [Robots and Queries](Robots-and-Queries) &mdash; Simulate user interaction of mouse and keyboard on queried Nodes.
  - [Assertions and Matchers](Assertions-and-Matchers) &mdash; Verify expected states using a rich collection of matchers.
 
+### Example Projects Using TestFX
+- [RichTextFX's Integration Tests](https://github.com/FXMisc/RichTextFX/tree/master/richtextfx/src/integrationTest/java/org/fxmisc/richtext)
+
 ### Continuous Integration
 
  - [Travis CI](Travis-CI) &mdash; Run TestFX tests as part of your Travis CI build.
