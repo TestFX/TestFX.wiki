@@ -11,6 +11,7 @@ These pages aim to tell you all you need to know to be productive with TestFX. T
 
 ### Example Projects Using TestFX
 - [RichTextFX's Integration Tests](https://github.com/FXMisc/RichTextFX/tree/master/richtextfx/src/integrationTest/java/org/fxmisc/richtext)
+- [TodomvcFX's Tests](https://github.com/lestard/todomvcFX/blob/master/tests/src/main/java/todomvcfx/AbstractTest.java)
 
 ### Continuous Integration
 
