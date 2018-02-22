@@ -39,15 +39,10 @@ the release script will find it automatically.
 
 Run the `./scripts/release.sh` shell script from the root directory
 of your local TestFX fork git repository. The script is interactive and will
-automate the release process. The script will open a PR for the release
-commit.
+automatically guide you through the release process. The script will
+ultimately add a release commit to the upstream TestFX repository.
 
 ## Travis CI Auto-Deployment
-After merging the PR containing the release commit, push the tag:
-
-```sh
-git push upstream v4.0.11-alpha
-```
 
 Travis CI will see that the new release commit has a version tag
 and will take care of uploading the release artifacts to Bintray
