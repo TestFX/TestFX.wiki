@@ -37,7 +37,7 @@ FxToolkit.cleanupStages();
 
 ## Discussion.
 
-General approach integration and unit testing.
+### General approach for integration and unit testing
 
 ~~~java
 public class ClickApplicationTest {
@@ -58,11 +58,11 @@ public class ClickApplicationTest {
     @After public void cleanup() {}
 
     @Test public void test_one() {}
-    @Test public void test_one() {}
+    @Test public void test_two() {}
 }
 ~~~
 
-// using class inheritance.
+### Class inheritance approach
 ~~~java
 public class ClickApplicationTest extends ApplicationTest {
     @Override public void start(Stage stage) throws Exception {
@@ -72,11 +72,11 @@ public class ClickApplicationTest extends ApplicationTest {
     @Override public void stop() {}
 
     @Test public void test_one() {}
-    @Test public void test_one() {}
+    @Test public void test_two() {}
 }
 ~~~
 
-// using object composition.
+### Object composition approach
 ~~~java
 public class ClickApplicationTest {
     @Rule public ApplicationRule robot = new ApplicationRule(() -> {
@@ -84,8 +84,8 @@ public class ClickApplicationTest {
     });
 
     @Test public void test_one() {}
-    @Test public void test_one() {}
+    @Test public void test_two() {}
 }
 ~~~
 
-Advances use-cases.
+### Advanced use-cases
