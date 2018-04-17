@@ -77,6 +77,9 @@ public class ClickApplication extends Application {
 ## Simple TestFX application test
 
 ```java
+import static org.testfx.api.FxAssert.verifyThat;
+import static org.testfx.matcher.control.LabeledMatchers.hasText;
+
 public class ClickApplicationTest extends ApplicationTest {
     @Override public void start(Stage stage) {
         Parent sceneRoot = new ClickApplication.ClickPane();
