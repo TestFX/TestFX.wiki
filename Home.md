@@ -7,7 +7,7 @@ These pages aim to tell you all you need to know to be productive with TestFX. T
  - [Getting Started](Getting-Started) &mdash; Add TestFX to an existing project and run a simple click test.
  - [Stages and Applications](Stages-and-Applications) &mdash; Use a test runner to setup Stages and launch Applications.
  - [Robots and Queries](Robots-and-Queries) &mdash; Simulate user interaction of mouse and keyboard on queried Nodes.
- - [Assertions and Matchers](Assertions-and-Matchers) &mdash; Verify expected states using a rich collection of matchers.
+ - [Assertions and Matchers](Assertions) &mdash; Verify expected states using a rich collection of matchers.
 
 ### Example Projects Using TestFX
 - [RichTextFX's Integration Tests](https://github.com/FXMisc/RichTextFX/tree/master/richtextfx/src/integrationTest/java/org/fxmisc/richtext)
