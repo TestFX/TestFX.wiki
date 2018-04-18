@@ -35,14 +35,14 @@ TestFX is deployed to Sonatype's Maven Central, Bintray, Bintray's jCenter, and 
 TestFX is organized in to modules that consist of a core module and several other modules that provide support for specific testing framework (JUnit 4, JUnit 5, and Spock).
 
 ```gradle
-testCompile(group: "org.testfx", name: "testfx-core", version: "4.0.8-alpha")
-testCompile(group: "org.testfx", name: "testfx-junit", version: "4.0.8-alpha")
+testCompile(group: "org.testfx", name: "testfx-core", version: "4.0.13-alpha")
+testCompile(group: "org.testfx", name: "testfx-junit", version: "4.0.13-alpha")
 testCompile(group: 'junit', name: 'junit', version: '4.12')
 ```
 
 > Figure 2: Excerpt build file for Gradle (`build.gradle`)
 
-The **core module** `testfx-core` is mandatory. It contains public API classes under the package `org.testfx.api` which cover all essentials needed to test JavaFX applications. The core module itself depends on the Hamcrest API (hamcrest-core).
+The **core module** `testfx-core` is mandatory. It contains public API classes under the package `org.testfx.api` which cover all essentials needed to test JavaFX applications. The core module itself depends on the Hamcrest (hamcrest-core) and AssertJ APIs.
 
 **Framework modules** provide support classes to test JavaFX using a specific test runner and framework. The module `testfx-junit`, for instance, provides support for JUnit 4 under the package `org.testfx.framework.junit`. This module itself also depends on the [JUnit 4 artifact](https://mvnrepository.com/artifact/junit/junit/4.12). There is also `testfx-junit5` which provides support for JUnit 5 under the package `org.testfx.framework.junit5`.
 
