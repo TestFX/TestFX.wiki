@@ -1,5 +1,3 @@
-> [Wiki](Home) ▸ [[Documentation]] ▸ **Robots and Queries**
-
 _On the [previous page](Applications-and-Stages) we discovered how to let the test runner launch applications and setup stages with nodes. You can refer to it, if you want to know more about test runners, applications, stages and nodes._
 
 <!-- This paragraph describes the objective of this page and acts as a "unit test". First expand this paragraph and then improve the content of the page to let it "pass the test". Repeat after that. -->
