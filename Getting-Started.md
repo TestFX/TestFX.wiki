@@ -1,5 +1,3 @@
-> [Wiki](Home) ▸ [[Documentation]] ▸ **Getting Started with TestFX**
-
 ## Goals
 
 - [x] Provide TestFX classes in a JavaFX project.
