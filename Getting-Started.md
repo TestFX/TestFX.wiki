@@ -105,7 +105,7 @@ public class ClickApplicationTest extends ApplicationTest {
 
     @Test public void should_click_on_button() {
         // when:
-        clickOn(".button");
+        clickOn(".button", Motion.DIRECT);
 
         // then:
         verifyThat(".button", hasText("clicked!"));
