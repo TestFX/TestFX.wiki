@@ -70,8 +70,6 @@ public class ClickApplication extends Application {
 }
 ```
 
-- reference to `ClickApplication`.
-
 ## Simple TestFX application test
 
 ```java
