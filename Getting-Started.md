@@ -42,7 +42,7 @@ testCompile(group: 'junit', name: 'junit', version: '4.12')
 
 > Figure 2: Excerpt build file for Gradle (`build.gradle`)
 
-The **core module** `testfx-core` is mandatory. It contains public API classes under the package `org.testfx.api` which cover all essentials needed to test JavaFX applications. The core module itself depends on the Hamcrest (hamcrest-core) and AssertJ APIs.
+The **core module** `testfx-core` is mandatory. It contains public API classes under the package `org.testfx.api` which cover all essentials needed to test JavaFX applications. The core module itself depends on the [Hamcrest](http://hamcrest.org/) ([hamcrest-core](https://mvnrepository.com/artifact/org.hamcrest/hamcrest-core)) and [AssertJ](http://joel-costigliola.github.io/assertj/) ([assertj-core](https://mvnrepository.com/artifact/org.assertj/assertj-core)) APIs.
 
 **Framework modules** provide support classes to test JavaFX using a specific test runner and framework. The module `testfx-junit`, for instance, provides support for JUnit 4 under the package `org.testfx.framework.junit`. This module itself also depends on the [JUnit 4 artifact](https://mvnrepository.com/artifact/junit/junit/4.12). There is also `testfx-junit5` which provides support for JUnit 5 under the package `org.testfx.framework.junit5`.
 
