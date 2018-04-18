@@ -16,7 +16,7 @@ TestFX consists of modules (see next section) which are published in the form of
               Gradle ─┐  ┌─ Maven    Maven  ─┐  ┌─ jCenter   jar ─┐  ┌─ sources
                       │  │          Central  │  │                 │  │
 ╔═════════╗      ╔════════════╗      ╔═════════════════╗      ╔══════════╗
-║ Project ║╌╌╌╌╌╌║ Build tool ║╌╌╌╌╌╌║ Artifact hoster ║╌╌╌╌╌╌║ Artifact ║
+║ Project ║╌╌╌╌╌╌║ Build tool ║╌╌╌╌╌╌║  Artifact Repo  ║╌╌╌╌╌╌║ Artifact ║
 ╚═════════╝      ╚════════════╝      ╚═════════════════╝      ╚══════════╝
                       │  │                   │  │                    │
                  Ant ─┘  └─ IDE     Bintray ─┘  └─ GitHub            └─ javadoc
@@ -105,62 +105,10 @@ public class ClickApplicationTest extends ApplicationTest {
 
     @Test public void should_click_on_button() {
         // when:
-        clickOn(".button", Motion.DIRECT);
+        clickOn(".button");
 
         // then:
         verifyThat(".button", hasText("clicked!"));
     }
-}
-```
-
-### Discussion
-
-- user interface hierarchy (spatial)
-- code structure (spatial)
-
-```java
-public class ClickApplication extends Application {
-    // main entry point.
-    public static void main(String[] args) {
-        Application.launch(ClickApplication.class);
-    }
-
-    // application life-cycle.
-    @Override public void init() {}
-
-    @Override public void start(Stage stage) { }
-
-    @Override public void stop() {}
-}
-```
-
-```java
-// main entry point.
-@RunWith(JUnit4.class)
-public class ClickApplicationTest extends ApplicationTest {
-    // application test life-cycle.
-    @Override public void init() {}
-
-    @Override public void start(Stage stage) { }
-
-    @Override public void stop() {}
-}
-```
-
-- process (temporal)
-- transformation (metamorphosis)
-
-```java
-public class ClickApplicationTest extends ApplicationTest {
-    @Override public void start(Stage stage) {
-        Parent sceneRoot = new ClickApplication.ClickPane();
-        Scene scene = new Scene(sceneRoot, 100, 100);
-        stage.setScene(scene);
-        stage.show();
-    }
-
-    @Test public void should_contain_button() { }
-
-    @Test public void should_click_on_button() { }
 }
 ```
