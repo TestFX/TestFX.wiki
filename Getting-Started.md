@@ -80,6 +80,16 @@ public class ClickApplication extends Application {
 import static org.testfx.api.FxAssert.verifyThat;
 import static org.testfx.matcher.control.LabeledMatchers.hasText;
 
+import org.testfx.framework.junit.ApplicationTest;
+import org.testfx.robot.Motion;
+
+import javafx.scene.control.Button;
+import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+
+import org.junit.Test;
+
 public class ClickApplicationTest extends ApplicationTest {
     @Override public void start(Stage stage) {
         Parent sceneRoot = new ClickApplication.ClickPane();
