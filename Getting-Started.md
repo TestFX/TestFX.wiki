@@ -14,7 +14,7 @@ TestFX consists of modules (see next section) which are published in the form of
               Gradle ─┐  ┌─ Maven    Maven  ─┐  ┌─ jCenter   jar ─┐  ┌─ sources
                       │  │          Central  │  │                 │  │
 ╔═════════╗      ╔════════════╗      ╔═════════════════╗      ╔══════════╗
-║ Project ║╌╌╌║ Build tool ║╌╌-╌║  Artifact Repo  ║╌╌╌║ Artifact ║
+║ Project ║╌╌╌║ Build tool ║╌╌╌╌║  Artifact Repo  ║╌╌╌║ Artifact ║
 ╚═════════╝      ╚════════════╝      ╚═════════════════╝      ╚══════════╝
                       │  │                   │  │                    │
                  Ant ─┘  └─ IDE     Bintray ─┘  └─ GitHub            └─ javadoc
