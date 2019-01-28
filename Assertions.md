@@ -9,12 +9,12 @@ FxAssert.verifyThat(".button", hasText("clicked!"));
 ```
 
 ## Assertions
-Asserting in TestFX supports Hamcrest Matchers as well as Lambda expressions (required Java 8+). Matchers for many of the JavaFX Nodes and Controls are bundled with TestFX. See, for example, `ButtonMatchers`, `ComboBoxMatchers`, `TableViewMatchers`, `NodeMatchers`, etc.
+Asserting in TestFX supports Hamcrest Matchers as well as Lambda expressions (requires Java 8+). Matchers for many of the JavaFX Nodes and Controls are bundled with TestFX. See, for example, `ButtonMatchers`, `ComboBoxMatchers`, `TableViewMatchers`, `NodeMatchers`, etc.
 
 | Example                                             | Description                               |
 | ----------------------------------------------------|:----------------------------------------- |
-| `FxAssert.verifyThat(myNode, Matchers.contains("#back-button" ))` | Hamcrest [Matcher](Matchers) |
-| `FxAssert.verifyThat("Age Table", TableViewMatchers.containsRow("[alice, 30]"))` | Bundled with TestFX|
+| `FxAssert.verifyThat(myNode, Matchers.contains("#back-button" ))` | Hamcrest `org.hamcrest.Matchers` |
+| `FxAssert.verifyThat("Age Table", TableViewMatchers.containsRow("[alice, 30]"))` | TestFX `org.testfx.matcher.control.TableViewMatchers` |
 | `FxAssert.verifyThat(".dialog .button", (Button b) -> b.isDefaultButton())` |  Lambda expression         |
 
 The method `verifyThat` is identical to JUnit's `assertThat`, except that `verifyThat` documents a failed test with a screenshot.
